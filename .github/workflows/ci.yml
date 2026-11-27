@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: adoptiq
+          POSTGRES_PASSWORD: adoptiq
+          POSTGRES_DB: adoptiq
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U adoptiq"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PG_URL: postgresql+psycopg2://adoptiq:adoptiq@localhost:5432/adoptiq
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt pytest ruff
+      - name: Lint (ruff)
+        run: ruff check .
+      - name: Tests (SQLite + PostgreSQL)
+        run: TEST_DATABASE_URL=$PG_URL pytest -v
+      - name: Pipeline on SQLite fallback
+        run: python -m adoptiq.pipeline --regenerate && cp metrics.json /tmp/metrics_sqlite.json
+      - name: Pipeline on PostgreSQL
+        run: DATABASE_URL=$PG_URL python -m adoptiq.pipeline
+      - name: SQLite and PostgreSQL give the same metrics
+        run: |
+          python - <<'PY'
+          import json
+          a = json.load(open("/tmp/metrics_sqlite.json")); b = json.load(open("metrics.json"))
+          a.pop("database"); b.pop("database")
+          assert a == b, "metrics differ between SQLite and PostgreSQL"
+          print("identical metrics on both engines:", b["health"]["band_counts"])
+          PY
+      - name: Committed metrics.json matches this run (informational)
+        continue-on-error: true
+        run: |
+          git show HEAD:metrics.json > /tmp/metrics_committed.json
+          python - <<'PY'
+          import json
+          a = json.load(open("/tmp/metrics_committed.json")); b = json.load(open("metrics.json"))
+          a.pop("database"); b.pop("database")
+          assert a == b, "committed metrics.json differs from the CI run (different library versions?)"
+          print("committed metrics.json reproduced exactly")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weekly-status-report
+          path: reports/*.xlsx
