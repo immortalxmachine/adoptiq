@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8.0
+ruff>=0.6
+# screenshots / demo gif / Excel image (not needed to run the pipeline)
+playwright>=1.45
+matplotlib>=3.8

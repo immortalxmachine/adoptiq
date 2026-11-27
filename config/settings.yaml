@@ -1,0 +1,19 @@
+# General pipeline settings.
+# as_of_date = the "today" of the report. Fixed so every run (and CI) gives the same numbers.
+as_of_date: "2026-11-20"
+history_days: 182          # ~26 weeks of usage history generated
+random_seed: 42
+n_accounts: 48
+
+# Key product features we track adoption for (column `feature` on usage events),
+# with the user roles each feature is meant for (adoption % uses only those users as denominator).
+key_features:
+  order_capture: [sales_rep]                 # rep books an order at the outlet
+  outlet_visit: [sales_rep]                  # rep checks in / logs a visit at an outlet
+  reports: [supervisor, admin]               # standard sales reports viewed
+  scheme_management: [sales_rep, admin]      # trade schemes / promotions applied
+  route_planning: [sales_rep, supervisor]    # beat / route plan used
+
+# A user counts as having "adopted" a feature if they used it at least once in the last 28 days.
+# A feature counts as adopted by the ACCOUNT if at least this share of its users used it.
+feature_adopted_threshold: 0.30

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+
+# Data: raw downloads/generated CSVs and local databases are rebuilt by the pipeline
+data/raw/
+data/*.db
+data/*.db-journal
+
+# Scratch output from screenshot/video capture
+scripts/_video/

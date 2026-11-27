@@ -1,0 +1,35 @@
+# AdoptIQ account health score rules — business-editable.
+# Every component is turned into 0–100 points with a straight line between
+# `worst` (0 points) and `best` (100 points). Values beyond the ends are clipped.
+# If best < worst the scale is reversed (e.g. fewer tickets is better).
+# The final score = sum(points * weight) / sum(weights). See docs/health_score.md.
+
+components:
+  seat_utilisation:          # MAU / licensed seats
+    weight: 30
+    worst: 0.20
+    best: 0.80
+  usage_trend:               # % change in events, last 4 weeks vs previous 4 weeks
+    weight: 25
+    worst: -0.30
+    best: 0.10
+  feature_breadth:           # share of key features adopted by the account (0–1)
+    weight: 20
+    worst: 0.0
+    best: 1.0
+  open_high_priority_tickets: # open P1 + P2 tickets
+    weight: 15
+    worst: 3
+    best: 0
+  days_to_renewal:           # fewer days left = less time to fix problems
+    weight: 10
+    worst: 30
+    best: 180
+
+bands:                        # score >= green -> Green, >= amber -> Amber, else Red
+  green: 70
+  amber: 45
+
+renewal_risk:
+  window_days: 90             # renewals inside this window are "upcoming"
+  risky_bands: [Amber, Red]   # upcoming renewal + one of these bands = renewal at risk

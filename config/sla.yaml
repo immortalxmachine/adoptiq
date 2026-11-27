@@ -1,0 +1,21 @@
+# Support SLA and escalation rules — business-editable.
+# Resolution targets in hours, per priority.
+sla_hours:
+  P1: 8
+  P2: 24
+  P3: 72
+  P4: 120
+
+# Escalate an OPEN ticket if ANY rule is true:
+escalation:
+  p1_open_hours: 4             # P1 open longer than this
+  escalate_red_accounts: true  # any open ticket on a Red-health account
+  breached_priorities: [P1, P2] # open ticket that already breached SLA at these priorities
+
+# Aging buckets for open tickets (upper bound in days, label)
+aging_buckets:
+  - [1, "0-1d"]
+  - [3, "1-3d"]
+  - [7, "3-7d"]
+  - [14, "7-14d"]
+  - [100000, ">14d"]
