@@ -1,0 +1,19 @@
+{
+  "name": "AdoptIQ",
+  "tagline": "Customer-success analytics for a B2B SaaS sales platform: adoption metrics, account health score, renewal risk, SLA issue log and weekly Excel status report",
+  "repo": "https://github.com/immortalxmachine/adoptiq",
+  "data": "SYNTHETIC (seeded generator) - no real customer data",
+  "tech": ["Python", "pandas", "SQL", "SQLite", "PostgreSQL", "SQLAlchemy", "openpyxl", "Streamlit", "Altair", "pytest", "ruff", "GitHub Actions", "Docker", "Power BI"],
+  "metrics_source": "metrics.json",
+  "images": [
+    "docs/screenshots/demo.gif",
+    "docs/screenshots/01-overview.png",
+    "docs/screenshots/02-account.png",
+    "docs/screenshots/03-renewal-risk.png",
+    "docs/screenshots/04-sla.png",
+    "docs/screenshots/05-excel-report.png",
+    "docs/screenshots/06-pipeline-run.png",
+    "docs/screenshots/07-ci-passing.png"
+  ],
+  "pending": ["Power BI .pbix and screenshot (must be built manually in Power BI Desktop)"]
+}
