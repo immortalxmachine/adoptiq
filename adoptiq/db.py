@@ -38,3 +38,15 @@ def read_sql(sql: str, engine: Engine, params: dict | None = None) -> pd.DataFra
     """Run a SELECT and return a DataFrame. Use :name placeholders for params."""
     with engine.connect() as conn:
         return pd.read_sql(text(sql), conn, params=params or {})
+
+
+# Flag columns written by the pipeline. SQLite has no boolean type and returns them as 0/1.
+BOOL_COLUMNS = ["renewal_in_window", "renewal_at_risk", "is_open", "sla_breached", "escalated", "adopted"]
+
+
+def fix_bools(df: pd.DataFrame) -> pd.DataFrame:
+    """Turn 0/1 flag columns back into real True/False (no-op on PostgreSQL)."""
+    for col in BOOL_COLUMNS:
+        if col in df:
+            df[col] = df[col].astype(bool)
+    return df

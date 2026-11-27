@@ -15,7 +15,7 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # make `adoptiq` importable
 from adoptiq.config import health_rules, settings, sla_rules  # noqa: E402
-from adoptiq.db import get_engine, read_sql  # noqa: E402
+from adoptiq.db import fix_bools, get_engine, read_sql  # noqa: E402
 from adoptiq.health import next_actions  # noqa: E402
 
 st.set_page_config(page_title="AdoptIQ - CSM dashboard (SYNTHETIC data)", layout="wide")
@@ -29,20 +29,15 @@ def load() -> dict[str, pd.DataFrame]:
     """Read every mart table once (cached)."""
     engine = get_engine()
     names = ["mart_account_health", "mart_weekly_usage", "mart_feature_adoption", "mart_issue_log"]
-    data = {n: read_sql(f"SELECT * FROM {n}", engine) for n in names}
-    # SQLite has no boolean type (returns 0/1), so turn flag columns back into real booleans
-    for df in data.values():
-        for col in ["renewal_in_window", "renewal_at_risk", "is_open", "sla_breached", "escalated", "adopted"]:
-            if col in df:
-                df[col] = df[col].astype(bool)
-    return data
+    # fix_bools: SQLite returns flag columns as 0/1, turn them back into True/False
+    return {n: fix_bools(read_sql(f"SELECT * FROM {n}", engine)) for n in names}
 
 
 def band_style(df: pd.DataFrame, col: str = "health_band"):
     """Colour the band column in tables."""
     colors = {"Green": "background-color:#c6efce", "Amber": "background-color:#ffeb9c",
               "Red": "background-color:#ffc7ce"}
-    return df.style.map(lambda v: colors.get(v, ""), subset=[col])
+    return df.style.format(precision=1).map(lambda v: colors.get(v, ""), subset=[col])
 
 
 def account_columns(df: pd.DataFrame) -> pd.DataFrame:
@@ -97,7 +92,7 @@ def account_view(h: pd.DataFrame, w: pd.DataFrame, f: pd.DataFrame, t: pd.DataFr
                 f"{a.renewal_date} ({a.days_to_renewal} days)**")
 
     c = st.columns(7)
-    c[0].metric("Health score", f"{a.health_score:.0f}", a.health_band, delta_color="off")
+    c[0].metric(f"Health score ({a.health_band})", f"{a.health_score:.0f}")
     c[1].metric("Seat utilisation", f"{a.seat_utilisation:.0%}")
     c[2].metric("DAU (avg)", f"{a.dau:.1f}")
     c[3].metric("WAU", int(a.wau))
@@ -186,8 +181,8 @@ def sla_view(t: pd.DataFrame) -> None:
             width="stretch")
 
     st.markdown("**Open tickets (escalated first)**")
-    cols = ["ticket_id", "account_id", "priority", "category", "subject", "opened_ts", "hours_open",
-            "sla_target_hours", "sla_breached", "aging_bucket", "escalation_reason"]
+    cols = ["ticket_id", "account_id", "priority", "escalation_reason", "sla_breached", "hours_open",
+            "sla_target_hours", "aging_bucket", "category", "subject", "opened_ts"]
     st.dataframe(open_t.sort_values(["escalated", "priority"], ascending=[False, True])[cols],
                  hide_index=True, width="stretch")
 

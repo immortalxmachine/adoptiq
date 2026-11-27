@@ -13,7 +13,7 @@ import pandas as pd
 
 from adoptiq import adoption, health, issues, load, report
 from adoptiq.config import METRICS_PATH, POWERBI_DIR, RAW_DIR, REPORTS_DIR, health_rules, settings, sla_rules
-from adoptiq.db import get_engine, read_sql, write_table
+from adoptiq.db import fix_bools, get_engine, read_sql, write_table
 from adoptiq.generate_data import generate
 
 
@@ -37,7 +37,7 @@ def export_powerbi(engine, out_dir=POWERBI_DIR) -> list[str]:
         "fact_tickets": "SELECT * FROM mart_issue_log",
     }
     for name, sql in tables.items():
-        read_sql(sql, engine).to_csv(out_dir / f"{name}.csv", index=False)
+        fix_bools(read_sql(sql, engine)).to_csv(out_dir / f"{name}.csv", index=False)
     return list(tables)
 
 
