@@ -1,0 +1,112 @@
+{
+  "data_label": "SYNTHETIC",
+  "as_of_date": "2026-11-20",
+  "database": "sqlite",
+  "data_quality": {
+    "raw_rows": {
+      "accounts": 48,
+      "users": 1317,
+      "usage_events": 349217,
+      "support_tickets": 725
+    },
+    "staged_rows": {
+      "accounts": 48,
+      "users": 1317,
+      "usage_events": 347756,
+      "support_tickets": 710
+    },
+    "quarantined_rows": 1476,
+    "quarantine_by_reason": [
+      {
+        "source_table": "support_tickets",
+        "reason": "closed before opened",
+        "rows": 3
+      },
+      {
+        "source_table": "support_tickets",
+        "reason": "duplicate ticket (same account/subject/time)",
+        "rows": 12
+      },
+      {
+        "source_table": "usage_events",
+        "reason": "exact duplicate event",
+        "rows": 25
+      },
+      {
+        "source_table": "usage_events",
+        "reason": "missing account_id",
+        "rows": 1396
+      },
+      {
+        "source_table": "usage_events",
+        "reason": "unknown account_id",
+        "rows": 40
+      }
+    ]
+  },
+  "portfolio": {
+    "accounts": 48,
+    "users": 1317,
+    "licensed_seats": 1595,
+    "usage_events": 347756,
+    "industries": {
+      "FMCG": 22,
+      "Pharma": 18,
+      "Agri-inputs": 8
+    }
+  },
+  "adoption": {
+    "median_seat_utilisation": 0.631,
+    "median_stickiness_dau_mau": 0.443,
+    "portfolio_mau": 1050,
+    "accounts_usage_declining_15pct": 11,
+    "feature_adoption_median_pct": {
+      "order_capture": 0.852,
+      "outlet_visit": 0.852,
+      "reports": 1.0,
+      "route_planning": 0.286,
+      "scheme_management": 0.247
+    }
+  },
+  "health": {
+    "band_counts": {
+      "Green": 31,
+      "Amber": 13,
+      "Red": 4
+    },
+    "mean_score": 70.9,
+    "renewals_next_90d": 16,
+    "renewals_at_risk_90d": 10,
+    "seats_at_risk_90d": 282
+  },
+  "tickets": {
+    "total": 710,
+    "open": 19,
+    "sla_breaches_total": 177,
+    "sla_breach_rate": 0.249,
+    "open_past_sla": 8,
+    "escalated_open": 4,
+    "escalations_by_reason": {
+      "Account health Red": 2,
+      "P2 SLA breached": 2
+    },
+    "median_resolution_hours_by_priority": {
+      "P1": 5.0,
+      "P2": 14.6,
+      "P3": 42.7,
+      "P4": 78.0
+    },
+    "open_by_aging_bucket": {
+      "1-3d": 6,
+      "0-1d": 5,
+      ">14d": 4,
+      "3-7d": 3,
+      "7-14d": 1
+    }
+  },
+  "report": {
+    "file": "reports/weekly_status_2026-11-20.xlsx",
+    "at_risk_account_sheets": 11
+  },
+  "logistic_regression": "skipped: SYNTHETIC data has no real churn/renewal labels"
+}
