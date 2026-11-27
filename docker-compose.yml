@@ -1,0 +1,31 @@
+# docker compose up --build   ->  dashboard on http://localhost:8560, Postgres on localhost:5460
+name: adoptiq
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-adoptiq}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-adoptiq}
+      POSTGRES_DB: ${POSTGRES_DB:-adoptiq}
+    ports:
+      - "5460:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-adoptiq}"]
+      interval: 5s
+      retries: 10
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-adoptiq}:${POSTGRES_PASSWORD:-adoptiq}@db:5432/${POSTGRES_DB:-adoptiq}
+    ports:
+      - "8560:8501"
+
+volumes:
+  pgdata:
