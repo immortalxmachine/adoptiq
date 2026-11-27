@@ -22,7 +22,7 @@ ACC-004,scheme_management,25,3,0.12,0
 ACC-005,order_capture,12,12,1.0,1
 ACC-005,outlet_visit,12,12,1.0,1
 ACC-005,reports,2,2,1.0,1
-ACC-005,route_planning,13,7,0.5384615384615384,1
+ACC-005,route_planning,13,8,0.6153846153846154,1
 ACC-005,scheme_management,13,8,0.6153846153846154,1
 ACC-006,order_capture,62,54,0.8709677419354839,1
 ACC-006,outlet_visit,62,54,0.8709677419354839,1

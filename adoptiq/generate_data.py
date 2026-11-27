@@ -182,7 +182,10 @@ def make_tickets(rng: np.random.Generator, accounts: pd.DataFrame, as_of: date, 
         n = rng.poisson(weekly_rate * n_days / 7)
         acct_start = max(first, datetime.fromisoformat(a.contract_start))
         span_h = (end - acct_start).total_seconds() / 3600
-        for _ in range(n):
+        # declining accounts get a burst of tickets in the last 3 weeks (frustration before churn)
+        n_burst = rng.poisson(3) if a.sim_profile == "declining" else 0
+        for k in range(n + n_burst):
+            burst = k >= n
             if a.sim_profile == "ramping":
                 cat = rng.choice(TICKET_CATEGORIES, p=[0.15, 0.15, 0.1, 0.35, 0.2, 0.05])
             elif a.sim_profile == "declining":
@@ -192,10 +195,12 @@ def make_tickets(rng: np.random.Generator, accounts: pd.DataFrame, as_of: date, 
             prio = rng.choice(PRIORITIES, p=PRIORITY_P)
             # declining accounts' recent tickets skew to high priority
             opened = acct_start + timedelta(hours=float(rng.uniform(0, span_h)))
+            if burst:
+                opened = end - timedelta(hours=float(rng.uniform(1, 21 * 24)))
             if a.sim_profile == "declining" and (end - opened).days < 30 and rng.random() < 0.4:
                 prio = rng.choice(["P1", "P2"])
             hours = float(rng.lognormal(np.log(TYPICAL_HOURS[prio]), 0.6))
-            stuck_p = 0.15 if a.sim_profile == "declining" else 0.06
+            stuck_p = 0.35 if burst else (0.15 if a.sim_profile == "declining" else 0.06)
             if rng.random() < stuck_p:
                 hours *= rng.uniform(3, 10)  # "waiting on customer" / stuck in engineering backlog
             closed = opened + timedelta(hours=hours)

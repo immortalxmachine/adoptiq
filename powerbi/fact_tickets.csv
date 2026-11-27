@@ -1,711 +1,769 @@
 ticket_id,account_id,category,priority,subject,opened_ts,closed_ts,is_open,hours_open,sla_target_hours,sla_breached,aging_bucket,escalation_reason,escalated
-T00004,ACC-012,login_access,P4,Password reset not received,2026-05-24 16:28:40,2026-05-26 19:17:19,0,50.8,120,0,,,0
-T00005,ACC-030,training,P1,How to use route planning,2026-05-25 06:35:35,2026-05-25 11:36:01,0,5.0,8,0,,,0
-T00006,ACC-043,billing,P4,Renewal quote request,2026-05-25 15:18:04,2026-05-30 00:42:21,0,105.4,120,0,,,0
-T00007,ACC-029,data_sync,P3,Offline data lost,2026-05-26 08:48:55,2026-05-30 21:09:47,0,108.3,72,1,,,0
-T00008,ACC-043,data_sync,P2,Orders not syncing from mobile,2026-05-26 10:03:11,2026-05-31 02:50:22,0,112.8,24,1,,,0
-T00009,ACC-029,training,P3,Supervisor app walkthrough,2026-05-26 13:34:48,2026-05-27 21:54:40,0,32.3,72,0,,,0
-T00010,ACC-036,configuration,P2,Need new price list configured,2026-05-27 02:00:42,2026-05-27 11:14:04,0,9.2,24,0,,,0
-T00011,ACC-045,report_error,P3,Sales report shows wrong totals,2026-05-27 07:46:15,2026-05-28 05:23:38,0,21.6,72,0,,,0
-T00012,ACC-041,report_error,P4,Sales report shows wrong totals,2026-05-27 10:59:13,2026-06-02 07:34:33,0,140.6,120,1,,,0
-T00013,ACC-016,billing,P4,Invoice seat count query,2026-05-28 10:41:49,2026-05-30 16:46:45,0,54.1,120,0,,,0
+T00004,ACC-046,training,P4,Training needed for new reps,2026-05-24 08:34:59,2026-05-26 09:51:02,0,49.3,120,0,,,0
+T00005,ACC-047,report_error,P4,Report export fails,2026-05-24 09:54:30,2026-05-25 12:09:30,0,26.2,120,0,,,0
+T00006,ACC-012,login_access,P4,Password reset not received,2026-05-24 16:28:40,2026-05-26 19:17:19,0,50.8,120,0,,,0
+T00007,ACC-029,report_error,P4,Sales report shows wrong totals,2026-05-25 12:16:32,2026-06-25 22:33:57,0,754.3,120,1,,,0
+T00008,ACC-037,report_error,P3,Report export fails,2026-05-25 21:05:46,2026-05-31 03:14:09,0,126.1,72,1,,,0
+T00009,ACC-046,billing,P3,Renewal quote request,2026-05-26 08:02:08,2026-05-27 18:08:16,0,34.1,72,0,,,0
+T00010,ACC-029,configuration,P3,Scheme setup help,2026-05-26 17:10:03,2026-06-06 00:45:41,0,247.6,72,1,,,0
+T00011,ACC-048,training,P3,Supervisor app walkthrough,2026-05-28 09:27:51,2026-05-29 07:46:21,0,22.3,72,0,,,0
+T00012,ACC-016,billing,P4,Invoice seat count query,2026-05-28 10:41:49,2026-05-30 16:46:45,0,54.1,120,0,,,0
+T00013,ACC-030,report_error,P3,Dashboard not loading,2026-05-28 11:53:56,2026-06-04 14:18:42,0,170.4,72,1,,,0
 T00014,ACC-012,training,P2,Training needed for new reps,2026-05-28 12:41:02,2026-05-29 06:26:22,0,17.8,24,0,,,0
-T00015,ACC-027,configuration,P3,Scheme setup help,2026-05-29 08:05:27,2026-06-03 01:34:48,0,113.5,72,1,,,0
-T00016,ACC-046,billing,P3,Renewal quote request,2026-05-30 02:04:22,2026-05-31 05:40:49,0,27.6,72,0,,,0
+T00015,ACC-029,report_error,P2,Dashboard not loading,2026-05-29 13:01:32,2026-05-30 03:59:56,0,15.0,24,0,,,0
+T00016,ACC-038,data_sync,P4,Orders not syncing from mobile,2026-05-30 19:15:29,2026-06-02 06:44:26,0,59.5,120,0,,,0
 T00017,ACC-006,report_error,P3,Dashboard not loading,2026-05-30 23:54:41,2026-06-01 01:13:19,0,25.3,72,0,,,0
-T00018,ACC-034,configuration,P2,Scheme setup help,2026-05-31 09:39:32,2026-05-31 20:23:42,0,10.7,24,0,,,0
-T00019,ACC-045,configuration,P4,Need new price list configured,2026-05-31 18:35:50,2026-06-03 22:42:35,0,76.1,120,0,,,0
-T00020,ACC-035,data_sync,P4,Outlet master not updated,2026-06-01 01:41:44,2026-06-03 12:24:34,0,58.7,120,0,,,0
-T00021,ACC-029,report_error,P3,Dashboard not loading,2026-06-01 18:21:20,2026-06-02 22:56:29,0,28.6,72,0,,,0
-T00022,ACC-003,report_error,P2,Dashboard not loading,2026-06-02 02:23:54,2026-06-02 18:40:05,0,16.3,24,0,,,0
-T00023,ACC-027,login_access,P4,New user not activated,2026-06-03 02:07:24,2026-06-05 02:38:41,0,48.5,120,0,,,0
-T00024,ACC-037,configuration,P2,Scheme setup help,2026-06-03 13:30:59,2026-06-04 07:42:49,0,18.2,24,0,,,0
+T00018,ACC-048,configuration,P3,Territory mapping wrong,2026-05-31 16:50:12,2026-06-01 04:19:26,0,11.5,72,0,,,0
+T00019,ACC-036,data_sync,P3,Orders not syncing from mobile,2026-06-01 08:38:04,2026-06-03 22:48:35,0,62.2,72,0,,,0
+T00020,ACC-029,data_sync,P1,Outlet master not updated,2026-06-01 18:28:47,2026-06-01 23:10:19,0,4.7,8,0,,,0
+T00021,ACC-003,report_error,P2,Dashboard not loading,2026-06-02 02:23:54,2026-06-02 18:40:05,0,16.3,24,0,,,0
+T00022,ACC-032,report_error,P2,Sales report shows wrong totals,2026-06-02 19:04:30,2026-06-03 10:21:26,0,15.3,24,0,,,0
+T00023,ACC-046,report_error,P3,Sales report shows wrong totals,2026-06-03 12:09:28,2026-06-04 09:13:00,0,21.1,72,0,,,0
+T00024,ACC-035,configuration,P2,Scheme setup help,2026-06-03 13:30:59,2026-06-04 07:42:49,0,18.2,24,0,,,0
 T00025,ACC-016,configuration,P4,Territory mapping wrong,2026-06-03 17:20:42,2026-06-07 01:47:56,0,80.5,120,0,,,0
-T00026,ACC-047,data_sync,P3,Orders not syncing from mobile,2026-06-04 13:31:49,2026-06-05 11:33:10,0,22.0,72,0,,,0
-T00027,ACC-011,configuration,P2,Scheme setup help,2026-06-05 15:49:15,2026-06-06 05:42:43,0,13.9,24,0,,,0
-T00028,ACC-045,training,P3,Training needed for new reps,2026-06-05 16:20:24,2026-06-06 10:44:44,0,18.4,72,0,,,0
-T00029,ACC-011,login_access,P2,Rep cannot log in,2026-06-06 04:03:21,2026-06-06 19:37:48,0,15.6,24,0,,,0
-T00030,ACC-046,training,P4,Training needed for new reps,2026-06-06 21:03:49,2026-06-11 04:20:57,0,103.3,120,0,,,0
-T00031,ACC-019,data_sync,P4,Outlet master not updated,2026-06-07 01:13:55,2026-06-11 12:07:06,0,106.9,120,0,,,0
-T00032,ACC-041,billing,P3,Invoice seat count query,2026-06-07 10:40:35,2026-06-08 10:03:31,0,23.4,72,0,,,0
-T00033,ACC-018,configuration,P3,Scheme setup help,2026-06-07 15:55:49,2026-06-12 04:14:12,0,108.3,72,1,,,0
-T00034,ACC-029,configuration,P3,Scheme setup help,2026-06-07 23:36:24,2026-06-09 07:15:27,0,31.7,72,0,,,0
-T00035,ACC-030,configuration,P2,Territory mapping wrong,2026-06-07 23:37:28,2026-06-08 04:48:56,0,5.2,24,0,,,0
-T00036,ACC-043,data_sync,P1,Outlet master not updated,2026-06-08 21:28:23,2026-06-08 23:45:31,0,2.3,8,0,,,0
-T00037,ACC-041,data_sync,P3,Offline data lost,2026-06-09 02:10:00,2026-06-09 13:51:35,0,11.7,72,0,,,0
-T00038,ACC-043,report_error,P3,Dashboard not loading,2026-06-09 04:43:24,2026-06-10 21:50:24,0,41.1,72,0,,,0
-T00039,ACC-047,data_sync,P1,Orders not syncing from mobile,2026-06-09 11:14:53,2026-06-09 13:14:32,0,2.0,8,0,,,0
-T00040,ACC-044,login_access,P4,New user not activated,2026-06-09 12:42:19,2026-06-10 02:41:50,0,14.0,120,0,,,0
-T00041,ACC-006,login_access,P3,Password reset not received,2026-06-09 23:04:39,2026-06-10 18:41:55,0,19.6,72,0,,,0
-T00042,ACC-003,configuration,P4,Need new price list configured,2026-06-10 01:19:54,2026-06-27 11:57:33,0,418.6,120,1,,,0
-T00043,ACC-030,configuration,P4,Territory mapping wrong,2026-06-10 08:39:09,2026-06-11 18:15:23,0,33.6,120,0,,,0
-T00044,ACC-029,data_sync,P2,Offline data lost,2026-06-11 04:24:13,2026-06-13 14:59:00,0,58.6,24,1,,,0
-T00045,ACC-028,data_sync,P3,Outlet master not updated,2026-06-11 06:29:07,2026-06-11 19:58:17,0,13.5,72,0,,,0
-T00046,ACC-037,login_access,P3,New user not activated,2026-06-11 08:26:38,2026-06-12 21:38:10,0,37.2,72,0,,,0
-T00047,ACC-007,login_access,P2,Rep cannot log in,2026-06-11 12:02:50,2026-06-12 04:51:14,0,16.8,24,0,,,0
-T00048,ACC-034,billing,P2,Renewal quote request,2026-06-12 10:17:50,2026-06-14 13:12:29,0,50.9,24,1,,,0
-T00049,ACC-016,training,P2,Training needed for new reps,2026-06-12 15:57:07,2026-06-12 23:56:24,0,8.0,24,0,,,0
-T00050,ACC-023,training,P2,Supervisor app walkthrough,2026-06-13 02:26:36,2026-06-13 05:20:40,0,2.9,24,0,,,0
-T00051,ACC-002,login_access,P2,New user not activated,2026-06-13 06:50:58,2026-06-13 14:17:49,0,7.4,24,0,,,0
-T00052,ACC-048,training,P4,How to use route planning,2026-06-13 23:03:17,2026-06-17 07:25:53,0,80.4,120,0,,,0
-T00053,ACC-047,configuration,P4,Need new price list configured,2026-06-14 16:50:57,2026-06-17 19:43:06,0,74.9,120,0,,,0
-T00054,ACC-038,report_error,P3,Dashboard not loading,2026-06-14 17:17:07,2026-06-15 09:17:04,0,16.0,72,0,,,0
-T00055,ACC-028,login_access,P4,Password reset not received,2026-06-14 22:28:35,2026-06-18 15:58:50,0,89.5,120,0,,,0
-T00056,ACC-028,data_sync,P3,Offline data lost,2026-06-15 08:55:53,2026-06-16 12:57:10,0,28.0,72,0,,,0
-T00057,ACC-012,configuration,P3,Territory mapping wrong,2026-06-15 11:05:57,2026-06-18 13:46:17,0,74.7,72,1,,,0
-T00058,ACC-026,training,P3,Training needed for new reps,2026-06-16 05:29:16,2026-06-21 07:11:24,0,121.7,72,1,,,0
-T00059,ACC-046,report_error,P2,Sales report shows wrong totals,2026-06-16 10:35:42,2026-06-16 21:12:40,0,10.6,24,0,,,0
-T00060,ACC-041,configuration,P2,Territory mapping wrong,2026-06-18 13:26:09,2026-07-01 20:52:45,0,319.4,24,1,,,0
-T00061,ACC-015,report_error,P3,Sales report shows wrong totals,2026-06-19 05:57:21,2026-06-22 19:02:08,0,85.1,72,1,,,0
-T00062,ACC-016,report_error,P2,Report export fails,2026-06-19 15:53:23,2026-06-19 22:56:49,0,7.1,24,0,,,0
-T00063,ACC-011,training,P1,Supervisor app walkthrough,2026-06-19 23:33:09,2026-06-20 01:00:02,0,1.4,8,0,,,0
-T00064,ACC-044,report_error,P3,Report export fails,2026-06-20 12:38:43,2026-06-23 20:18:55,0,79.7,72,1,,,0
-T00065,ACC-005,login_access,P3,Rep cannot log in,2026-06-20 23:47:41,2026-06-24 01:54:24,0,74.1,72,1,,,0
-T00066,ACC-001,training,P3,Supervisor app walkthrough,2026-06-21 01:44:34,2026-06-21 19:22:54,0,17.6,72,0,,,0
-T00067,ACC-030,data_sync,P2,Offline data lost,2026-06-21 11:34:49,2026-06-21 17:00:29,0,5.4,24,0,,,0
-T00068,ACC-030,training,P3,Training needed for new reps,2026-06-21 21:30:32,2026-06-23 04:01:44,0,30.5,72,0,,,0
-T00069,ACC-034,report_error,P3,Sales report shows wrong totals,2026-06-22 10:08:00,2026-06-23 23:54:01,0,37.8,72,0,,,0
-T00070,ACC-019,billing,P3,Renewal quote request,2026-06-22 10:45:07,2026-06-24 20:11:41,0,57.4,72,0,,,0
-T00071,ACC-029,report_error,P2,Dashboard not loading,2026-06-22 11:40:43,2026-06-23 02:20:25,0,14.7,24,0,,,0
-T00072,ACC-024,report_error,P3,Report export fails,2026-06-23 01:59:34,2026-06-25 18:45:44,0,64.8,72,0,,,0
-T00073,ACC-043,report_error,P3,Dashboard not loading,2026-06-23 06:51:32,2026-06-24 11:46:14,0,28.9,72,0,,,0
-T00074,ACC-041,training,P4,Supervisor app walkthrough,2026-06-23 13:24:40,2026-06-26 06:56:21,0,65.5,120,0,,,0
-T00075,ACC-027,login_access,P4,Rep cannot log in,2026-06-23 16:29:23,2026-07-06 05:22:12,0,300.9,120,1,,,0
-T00076,ACC-026,configuration,P3,Need new price list configured,2026-06-23 21:28:44,2026-06-24 21:05:25,0,23.6,72,0,,,0
-T00077,ACC-043,data_sync,P3,Outlet master not updated,2026-06-23 23:28:14,2026-06-26 11:24:50,0,59.9,72,0,,,0
-T00078,ACC-012,billing,P3,Invoice seat count query,2026-06-24 04:03:43,2026-06-27 17:54:48,0,85.9,72,1,,,0
-T00079,ACC-019,configuration,P3,Need new price list configured,2026-06-24 04:19:56,2026-06-27 15:26:08,0,83.1,72,1,,,0
-T00080,ACC-035,billing,P3,Add more licences,2026-06-24 08:39:26,2026-06-27 21:32:11,0,84.9,72,1,,,0
-T00081,ACC-029,report_error,P3,Dashboard not loading,2026-06-24 10:57:25,2026-06-26 19:43:33,0,56.8,72,0,,,0
-T00082,ACC-001,training,P4,How to use route planning,2026-06-25 00:26:25,2026-06-27 00:18:34,0,47.9,120,0,,,0
-T00083,ACC-041,login_access,P4,New user not activated,2026-06-25 09:03:12,2026-06-26 18:03:55,0,33.0,120,0,,,0
-T00084,ACC-047,training,P3,How to use route planning,2026-06-25 16:56:57,2026-06-26 13:08:15,0,20.2,72,0,,,0
-T00085,ACC-029,report_error,P2,Dashboard not loading,2026-06-26 03:32:49,2026-06-29 02:54:04,0,71.4,24,1,,,0
-T00086,ACC-037,login_access,P3,New user not activated,2026-06-26 11:26:12,2026-06-27 21:34:27,0,34.1,72,0,,,0
-T00087,ACC-043,report_error,P4,Dashboard not loading,2026-06-26 18:35:47,2026-06-29 21:00:04,0,74.4,120,0,,,0
-T00088,ACC-038,data_sync,P4,Outlet master not updated,2026-06-26 21:16:19,2026-06-29 09:43:13,0,60.4,120,0,,,0
-T00089,ACC-032,billing,P1,Add more licences,2026-06-27 08:35:38,2026-06-27 15:03:50,0,6.5,8,0,,,0
-T00090,ACC-035,configuration,P2,Need new price list configured,2026-06-28 08:32:19,2026-06-29 03:05:37,0,18.6,24,0,,,0
-T00091,ACC-035,report_error,P4,Sales report shows wrong totals,2026-06-29 00:16:28,2026-07-01 08:11:38,0,55.9,120,0,,,0
-T00092,ACC-027,billing,P3,Add more licences,2026-06-29 03:52:53,2026-06-30 06:44:04,0,26.9,72,0,,,0
-T00093,ACC-046,data_sync,P4,Orders not syncing from mobile,2026-06-29 10:11:53,2026-07-03 07:38:14,0,93.4,120,0,,,0
-T00094,ACC-001,login_access,P4,New user not activated,2026-06-29 10:29:33,2026-07-01 07:28:02,0,45.0,120,0,,,0
-T00095,ACC-041,report_error,P4,Dashboard not loading,2026-06-30 00:29:36,2026-07-03 13:29:12,0,85.0,120,0,,,0
-T00096,ACC-005,data_sync,P3,Orders not syncing from mobile,2026-06-30 14:39:23,2026-07-02 21:13:17,0,54.6,72,0,,,0
-T00097,ACC-001,data_sync,P3,Offline data lost,2026-07-01 05:10:52,2026-07-02 02:01:44,0,20.8,72,0,,,0
-T00098,ACC-043,report_error,P4,Dashboard not loading,2026-07-01 07:45:33,2026-07-04 13:06:03,0,77.3,120,0,,,0
-T00099,ACC-011,data_sync,P4,Orders not syncing from mobile,2026-07-01 20:33:29,2026-07-06 20:09:39,0,119.6,120,0,,,0
-T00100,ACC-027,data_sync,P2,Outlet master not updated,2026-07-02 02:51:19,2026-07-03 15:34:52,0,36.7,24,1,,,0
-T00101,ACC-012,login_access,P3,Rep cannot log in,2026-07-02 05:30:36,2026-07-04 23:51:48,0,66.4,72,0,,,0
-T00102,ACC-026,configuration,P3,Need new price list configured,2026-07-02 13:05:47,2026-07-04 12:11:21,0,47.1,72,0,,,0
-T00103,ACC-028,data_sync,P2,Orders not syncing from mobile,2026-07-02 20:32:38,2026-07-03 09:50:35,0,13.3,24,0,,,0
-T00104,ACC-028,data_sync,P4,Offline data lost,2026-07-02 23:17:16,2026-07-06 14:54:38,0,87.6,120,0,,,0
-T00105,ACC-023,report_error,P2,Report export fails,2026-07-03 08:30:21,2026-07-04 12:06:18,0,27.6,24,1,,,0
-T00106,ACC-041,training,P3,Supervisor app walkthrough,2026-07-03 16:15:43,2026-07-05 09:05:03,0,40.8,72,0,,,0
-T00107,ACC-048,login_access,P4,Password reset not received,2026-07-03 21:16:33,2026-07-06 12:22:12,0,63.1,120,0,,,0
-T00108,ACC-041,data_sync,P3,Offline data lost,2026-07-04 07:14:10,2026-07-04 20:47:51,0,13.6,72,0,,,0
-T00109,ACC-028,report_error,P3,Sales report shows wrong totals,2026-07-05 11:03:00,2026-07-07 04:56:57,0,41.9,72,0,,,0
-T00110,ACC-041,report_error,P4,Report export fails,2026-07-05 18:16:57,2026-07-08 13:56:03,0,67.7,120,0,,,0
+T00026,ACC-037,report_error,P4,Sales report shows wrong totals,2026-06-04 15:14:01,2026-06-07 13:19:12,0,70.1,120,0,,,0
+T00027,ACC-041,data_sync,P3,Orders not syncing from mobile,2026-06-05 01:31:23,2026-06-07 02:40:55,0,49.2,72,0,,,0
+T00028,ACC-047,billing,P3,Add more licences,2026-06-05 08:32:45,2026-06-06 10:44:55,0,26.2,72,0,,,0
+T00029,ACC-029,data_sync,P4,Outlet master not updated,2026-06-05 09:08:11,2026-06-15 01:27:17,0,232.3,120,1,,,0
+T00030,ACC-011,configuration,P2,Scheme setup help,2026-06-05 15:49:15,2026-06-06 05:42:43,0,13.9,24,0,,,0
+T00031,ACC-011,login_access,P2,Rep cannot log in,2026-06-06 04:03:21,2026-06-06 19:37:48,0,15.6,24,0,,,0
+T00032,ACC-035,training,P3,Training needed for new reps,2026-06-06 15:32:24,2026-06-09 10:29:24,0,67.0,72,0,,,0
+T00033,ACC-029,report_error,P3,Sales report shows wrong totals,2026-06-06 21:47:29,2026-06-07 20:16:15,0,22.5,72,0,,,0
+T00034,ACC-043,billing,P2,Renewal quote request,2026-06-06 22:06:22,2026-06-07 09:12:34,0,11.1,24,0,,,0
+T00035,ACC-045,data_sync,P3,Outlet master not updated,2026-06-07 00:27:16,2026-06-08 02:50:01,0,26.4,72,0,,,0
+T00036,ACC-019,data_sync,P4,Outlet master not updated,2026-06-07 01:13:55,2026-06-11 12:07:06,0,106.9,120,0,,,0
+T00037,ACC-024,data_sync,P4,Orders not syncing from mobile,2026-06-07 05:50:44,2026-06-08 12:47:07,0,30.9,120,0,,,0
+T00038,ACC-018,configuration,P3,Scheme setup help,2026-06-07 15:55:49,2026-06-12 04:14:12,0,108.3,72,1,,,0
+T00039,ACC-048,data_sync,P3,Outlet master not updated,2026-06-08 10:47:06,2026-06-09 15:53:02,0,29.1,72,0,,,0
+T00040,ACC-037,report_error,P4,Dashboard not loading,2026-06-09 08:08:13,2026-06-14 18:44:35,0,130.6,120,1,,,0
+T00041,ACC-036,login_access,P4,Password reset not received,2026-06-09 10:04:28,2026-06-13 18:22:26,0,104.3,120,0,,,0
+T00042,ACC-006,login_access,P3,Password reset not received,2026-06-09 23:04:39,2026-06-10 18:41:55,0,19.6,72,0,,,0
+T00043,ACC-003,configuration,P4,Need new price list configured,2026-06-10 01:19:54,2026-06-27 11:57:33,0,418.6,120,1,,,0
+T00044,ACC-047,login_access,P4,New user not activated,2026-06-10 02:27:07,2026-06-11 19:52:41,0,41.4,120,0,,,0
+T00045,ACC-027,data_sync,P3,Offline data lost,2026-06-10 18:50:09,2026-06-13 07:51:13,0,61.0,72,0,,,0
+T00046,ACC-034,login_access,P4,Rep cannot log in,2026-06-11 00:52:22,2026-06-12 22:59:44,0,46.1,120,0,,,0
+T00047,ACC-028,data_sync,P3,Outlet master not updated,2026-06-11 06:29:07,2026-06-11 19:58:17,0,13.5,72,0,,,0
+T00048,ACC-007,login_access,P2,Rep cannot log in,2026-06-11 12:02:50,2026-06-12 04:51:14,0,16.8,24,0,,,0
+T00049,ACC-047,report_error,P2,Sales report shows wrong totals,2026-06-11 13:40:19,2026-06-12 01:40:46,0,12.0,24,0,,,0
+T00050,ACC-038,login_access,P4,New user not activated,2026-06-11 22:12:46,2026-06-12 20:55:25,0,22.7,120,0,,,0
+T00051,ACC-037,data_sync,P3,Orders not syncing from mobile,2026-06-12 12:50:06,2026-06-26 09:37:40,0,332.8,72,1,,,0
+T00052,ACC-036,training,P2,How to use route planning,2026-06-12 13:58:17,2026-06-12 20:06:27,0,6.1,24,0,,,0
+T00053,ACC-016,training,P2,Training needed for new reps,2026-06-12 15:57:07,2026-06-12 23:56:24,0,8.0,24,0,,,0
+T00054,ACC-047,data_sync,P2,Orders not syncing from mobile,2026-06-12 16:55:00,2026-06-13 01:11:54,0,8.3,24,0,,,0
+T00055,ACC-002,login_access,P2,New user not activated,2026-06-13 06:50:58,2026-06-13 14:17:49,0,7.4,24,0,,,0
+T00056,ACC-043,configuration,P4,Scheme setup help,2026-06-14 16:50:57,2026-06-17 19:43:06,0,74.9,120,0,,,0
+T00057,ACC-028,login_access,P4,Password reset not received,2026-06-14 22:28:35,2026-06-18 15:58:50,0,89.5,120,0,,,0
+T00058,ACC-029,data_sync,P4,Outlet master not updated,2026-06-15 00:02:56,2026-06-16 07:14:39,0,31.2,120,0,,,0
+T00059,ACC-047,report_error,P2,Report export fails,2026-06-15 08:01:36,2026-06-15 20:50:37,0,12.8,24,0,,,0
+T00060,ACC-028,data_sync,P3,Offline data lost,2026-06-15 08:55:53,2026-06-16 12:57:10,0,28.0,72,0,,,0
+T00061,ACC-047,data_sync,P4,Orders not syncing from mobile,2026-06-15 09:03:10,2026-06-16 21:51:50,0,36.8,120,0,,,0
+T00062,ACC-012,configuration,P3,Territory mapping wrong,2026-06-15 11:05:57,2026-06-18 13:46:17,0,74.7,72,1,,,0
+T00063,ACC-043,login_access,P3,Rep cannot log in,2026-06-16 05:18:28,2026-06-17 11:57:49,0,30.7,72,0,,,0
+T00064,ACC-041,report_error,P3,Dashboard not loading,2026-06-16 14:26:37,2026-06-18 11:23:12,0,44.9,72,0,,,0
+T00065,ACC-029,training,P3,Supervisor app walkthrough,2026-06-17 01:32:12,2026-06-18 05:36:26,0,28.1,72,0,,,0
+T00066,ACC-032,billing,P4,Invoice seat count query,2026-06-18 06:23:33,2026-06-24 23:16:10,0,160.9,120,1,,,0
+T00067,ACC-030,login_access,P2,Password reset not received,2026-06-18 08:26:34,2026-06-18 19:15:02,0,10.8,24,0,,,0
+T00068,ACC-015,report_error,P3,Sales report shows wrong totals,2026-06-19 05:57:21,2026-06-22 19:02:08,0,85.1,72,1,,,0
+T00069,ACC-016,report_error,P2,Report export fails,2026-06-19 15:53:23,2026-06-19 22:56:49,0,7.1,24,0,,,0
+T00070,ACC-011,training,P1,Supervisor app walkthrough,2026-06-19 23:33:09,2026-06-20 01:00:02,0,1.4,8,0,,,0
+T00071,ACC-005,login_access,P3,Rep cannot log in,2026-06-20 23:47:41,2026-06-24 01:54:24,0,74.1,72,1,,,0
+T00072,ACC-001,training,P3,Supervisor app walkthrough,2026-06-21 01:44:34,2026-06-21 19:22:54,0,17.6,72,0,,,0
+T00073,ACC-043,report_error,P3,Report export fails,2026-06-21 14:23:47,2026-06-22 10:10:01,0,19.8,72,0,,,0
+T00074,ACC-044,billing,P2,Add more licences,2026-06-21 16:36:16,2026-06-23 14:26:29,0,45.8,24,1,,,0
+T00075,ACC-019,billing,P3,Renewal quote request,2026-06-22 10:45:07,2026-06-24 20:11:41,0,57.4,72,0,,,0
+T00076,ACC-043,data_sync,P3,Orders not syncing from mobile,2026-06-22 13:56:39,2026-06-23 15:36:34,0,25.7,72,0,,,0
+T00077,ACC-023,login_access,P3,New user not activated,2026-06-22 20:31:03,2026-06-23 13:18:35,0,16.8,72,0,,,0
+T00078,ACC-024,report_error,P3,Report export fails,2026-06-23 01:59:34,2026-06-25 18:45:44,0,64.8,72,0,,,0
+T00079,ACC-032,login_access,P2,Password reset not received,2026-06-23 13:36:05,2026-06-24 05:25:45,0,15.8,24,0,,,0
+T00080,ACC-026,configuration,P3,Need new price list configured,2026-06-23 21:28:44,2026-06-24 21:05:25,0,23.6,72,0,,,0
+T00081,ACC-012,billing,P3,Invoice seat count query,2026-06-24 04:03:43,2026-06-27 17:54:48,0,85.9,72,1,,,0
+T00082,ACC-019,configuration,P3,Need new price list configured,2026-06-24 04:19:56,2026-06-27 15:26:08,0,83.1,72,1,,,0
+T00083,ACC-001,training,P4,How to use route planning,2026-06-25 00:26:25,2026-06-27 00:18:34,0,47.9,120,0,,,0
+T00084,ACC-035,login_access,P3,New user not activated,2026-06-26 11:26:12,2026-06-27 21:34:27,0,34.1,72,0,,,0
+T00085,ACC-027,data_sync,P3,Orders not syncing from mobile,2026-06-26 17:18:48,2026-06-30 00:11:43,0,78.9,72,1,,,0
+T00086,ACC-027,configuration,P4,Scheme setup help,2026-06-27 02:46:04,2026-06-30 21:25:40,0,90.7,120,0,,,0
+T00087,ACC-048,data_sync,P4,Orders not syncing from mobile,2026-06-27 10:37:29,2026-07-03 14:55:08,0,148.3,120,1,,,0
+T00088,ACC-041,report_error,P3,Report export fails,2026-06-27 16:59:24,2026-06-30 10:07:42,0,65.1,72,0,,,0
+T00089,ACC-029,billing,P3,Renewal quote request,2026-06-28 11:35:01,2026-07-10 12:02:22,0,288.5,72,1,,,0
+T00090,ACC-037,report_error,P3,Report export fails,2026-06-29 01:51:33,2026-07-01 11:26:43,0,57.6,72,0,,,0
+T00091,ACC-001,login_access,P4,New user not activated,2026-06-29 10:29:33,2026-07-01 07:28:02,0,45.0,120,0,,,0
+T00092,ACC-005,data_sync,P3,Orders not syncing from mobile,2026-06-30 14:39:23,2026-07-02 21:13:17,0,54.6,72,0,,,0
+T00093,ACC-001,data_sync,P3,Offline data lost,2026-07-01 05:10:52,2026-07-02 02:01:44,0,20.8,72,0,,,0
+T00094,ACC-011,data_sync,P4,Orders not syncing from mobile,2026-07-01 20:33:29,2026-07-06 20:09:39,0,119.6,120,0,,,0
+T00095,ACC-012,login_access,P3,Rep cannot log in,2026-07-02 05:30:36,2026-07-04 23:51:48,0,66.4,72,0,,,0
+T00096,ACC-023,login_access,P4,New user not activated,2026-07-02 06:33:45,2026-07-12 11:03:59,0,244.5,120,1,,,0
+T00097,ACC-037,training,P3,How to use route planning,2026-07-02 09:10:42,2026-07-03 00:15:12,0,15.1,72,0,,,0
+T00098,ACC-046,login_access,P3,Rep cannot log in,2026-07-02 10:28:48,2026-07-03 10:25:00,0,23.9,72,0,,,0
+T00099,ACC-045,billing,P3,Invoice seat count query,2026-07-02 21:40:06,2026-07-04 14:08:50,0,40.5,72,0,,,0
+T00100,ACC-041,billing,P3,Renewal quote request,2026-07-02 22:15:23,2026-07-04 09:16:49,0,35.0,72,0,,,0
+T00101,ACC-047,report_error,P4,Report export fails,2026-07-03 09:44:34,2026-07-04 00:08:00,0,14.4,120,0,,,0
+T00102,ACC-037,configuration,P3,Territory mapping wrong,2026-07-03 13:17:45,2026-07-04 04:18:54,0,15.0,72,0,,,0
+T00103,ACC-032,data_sync,P3,Offline data lost,2026-07-03 15:27:59,2026-07-04 23:00:05,0,31.5,72,0,,,0
+T00104,ACC-047,report_error,P3,Dashboard not loading,2026-07-03 23:59:09,2026-07-06 07:46:51,0,55.8,72,0,,,0
+T00105,ACC-028,report_error,P3,Sales report shows wrong totals,2026-07-05 11:03:00,2026-07-07 04:56:57,0,41.9,72,0,,,0
+T00106,ACC-045,report_error,P4,Sales report shows wrong totals,2026-07-06 01:57:54,2026-07-09 04:20:35,0,74.4,120,0,,,0
+T00107,ACC-046,data_sync,P3,Offline data lost,2026-07-06 06:29:50,2026-07-11 01:57:30,0,115.5,72,1,,,0
+T00108,ACC-037,report_error,P3,Report export fails,2026-07-06 16:55:58,2026-07-07 21:26:44,0,28.5,72,0,,,0
+T00109,ACC-046,billing,P3,Add more licences,2026-07-06 17:35:59,2026-07-07 20:49:27,0,27.2,72,0,,,0
+T00110,ACC-041,data_sync,P2,Outlet master not updated,2026-07-07 10:29:32,2026-07-07 16:01:46,0,5.5,24,0,,,0
 T00111,ACC-028,data_sync,P3,Outlet master not updated,2026-07-07 14:57:56,2026-07-09 13:06:30,0,46.1,72,0,,,0
-T00112,ACC-044,training,P2,Training needed for new reps,2026-07-07 18:42:46,2026-07-10 06:43:41,0,60.0,24,1,,,0
-T00113,ACC-028,report_error,P3,Dashboard not loading,2026-07-08 09:05:48,2026-07-09 03:47:17,0,18.7,72,0,,,0
-T00114,ACC-041,report_error,P3,Sales report shows wrong totals,2026-07-08 12:30:24,2026-07-09 19:59:38,0,31.5,72,0,,,0
-T00115,ACC-043,data_sync,P4,Outlet master not updated,2026-07-08 13:56:48,2026-07-17 00:03:42,0,202.1,120,1,,,0
-T00116,ACC-043,billing,P3,Add more licences,2026-07-09 00:10:13,2026-07-10 15:01:44,0,38.9,72,0,,,0
-T00117,ACC-021,report_error,P2,Report export fails,2026-07-09 02:20:56,2026-07-09 14:10:03,0,11.8,24,0,,,0
-T00118,ACC-029,data_sync,P1,Orders not syncing from mobile,2026-07-09 05:00:12,2026-07-09 09:52:34,0,4.9,8,0,,,0
-T00119,ACC-021,billing,P3,Add more licences,2026-07-09 11:51:03,2026-07-13 03:29:21,0,87.6,72,1,,,0
-T00120,ACC-021,report_error,P4,Report export fails,2026-07-10 05:09:59,2026-07-13 12:09:25,0,79.0,120,0,,,0
-T00121,ACC-001,billing,P4,Add more licences,2026-07-10 12:08:09,2026-07-14 20:14:03,0,104.1,120,0,,,0
-T00122,ACC-030,login_access,P2,Password reset not received,2026-07-10 22:15:26,2026-07-11 11:20:22,0,13.1,24,0,,,0
-T00123,ACC-006,login_access,P4,Password reset not received,2026-07-10 22:25:28,2026-07-15 01:08:44,0,98.7,120,0,,,0
-T00124,ACC-029,report_error,P2,Report export fails,2026-07-11 03:59:40,2026-07-11 09:55:23,0,5.9,24,0,,,0
-T00125,ACC-007,report_error,P3,Sales report shows wrong totals,2026-07-11 11:38:47,2026-07-12 22:31:33,0,34.9,72,0,,,0
-T00126,ACC-029,configuration,P2,Scheme setup help,2026-07-11 11:47:24,2026-07-11 17:04:09,0,5.3,24,0,,,0
-T00127,ACC-012,configuration,P3,Territory mapping wrong,2026-07-11 12:30:21,2026-07-12 16:46:29,0,28.3,72,0,,,0
-T00128,ACC-037,login_access,P3,Password reset not received,2026-07-12 09:01:27,2026-07-13 22:17:08,0,37.3,72,0,,,0
-T00129,ACC-028,data_sync,P1,Outlet master not updated,2026-07-12 15:41:40,2026-07-12 18:40:27,0,3.0,8,0,,,0
-T00130,ACC-032,billing,P3,Add more licences,2026-07-12 18:18:25,2026-07-13 15:33:45,0,21.3,72,0,,,0
-T00131,ACC-018,report_error,P3,Report export fails,2026-07-12 20:19:33,2026-07-13 13:50:44,0,17.5,72,0,,,0
+T00112,ACC-041,data_sync,P2,Orders not syncing from mobile,2026-07-07 18:42:46,2026-07-10 06:43:41,0,60.0,24,1,,,0
+T00113,ACC-030,login_access,P4,Password reset not received,2026-07-08 03:04:55,2026-07-13 16:13:18,0,133.1,120,1,,,0
+T00114,ACC-037,billing,P2,Add more licences,2026-07-08 21:55:00,2026-07-09 06:22:25,0,8.5,24,0,,,0
+T00115,ACC-045,login_access,P4,Password reset not received,2026-07-10 01:27:30,2026-07-11 11:54:40,0,34.5,120,0,,,0
+T00116,ACC-001,billing,P4,Add more licences,2026-07-10 12:08:09,2026-07-14 20:14:03,0,104.1,120,0,,,0
+T00117,ACC-023,data_sync,P4,Orders not syncing from mobile,2026-07-10 12:26:13,2026-07-15 00:11:29,0,107.8,120,0,,,0
+T00118,ACC-006,login_access,P4,Password reset not received,2026-07-10 22:25:28,2026-07-15 01:08:44,0,98.7,120,0,,,0
+T00119,ACC-026,billing,P4,Renewal quote request,2026-07-11 02:29:50,2026-07-12 14:55:16,0,36.4,120,0,,,0
+T00120,ACC-021,configuration,P2,Need new price list configured,2026-07-11 05:36:28,2026-07-11 12:49:51,0,7.2,24,0,,,0
+T00121,ACC-021,report_error,P3,Dashboard not loading,2026-07-11 08:09:03,2026-07-12 03:57:55,0,19.8,72,0,,,0
+T00122,ACC-027,configuration,P3,Need new price list configured,2026-07-11 11:06:39,2026-07-16 23:30:50,0,132.4,72,1,,,0
+T00123,ACC-007,report_error,P3,Sales report shows wrong totals,2026-07-11 11:38:47,2026-07-12 22:31:33,0,34.9,72,0,,,0
+T00124,ACC-012,configuration,P3,Territory mapping wrong,2026-07-11 12:30:21,2026-07-12 16:46:29,0,28.3,72,0,,,0
+T00125,ACC-021,data_sync,P1,Orders not syncing from mobile,2026-07-11 22:17:00,2026-07-12 00:55:47,0,2.6,8,0,,,0
+T00126,ACC-037,configuration,P2,Need new price list configured,2026-07-12 04:43:08,2026-07-12 21:34:32,0,16.9,24,0,,,0
+T00127,ACC-038,report_error,P4,Dashboard not loading,2026-07-12 08:48:12,2026-07-17 05:49:43,0,117.0,120,0,,,0
+T00128,ACC-035,login_access,P3,Password reset not received,2026-07-12 09:01:27,2026-07-13 22:17:08,0,37.3,72,0,,,0
+T00129,ACC-018,report_error,P3,Report export fails,2026-07-12 20:19:33,2026-07-13 13:50:44,0,17.5,72,0,,,0
+T00130,ACC-027,training,P4,Supervisor app walkthrough,2026-07-13 16:22:12,2026-07-18 20:36:13,0,124.2,120,1,,,0
+T00131,ACC-043,report_error,P2,Report export fails,2026-07-13 16:23:56,2026-07-14 02:59:21,0,10.6,24,0,,,0
 T00132,ACC-028,billing,P3,Add more licences,2026-07-13 16:35:56,2026-07-19 10:22:35,0,137.8,72,1,,,0
-T00133,ACC-044,configuration,P3,Need new price list configured,2026-07-14 02:27:05,2026-07-15 03:42:31,0,25.3,72,0,,,0
-T00134,ACC-023,data_sync,P4,Orders not syncing from mobile,2026-07-14 10:28:22,2026-07-17 08:36:57,0,70.1,120,0,,,0
-T00135,ACC-030,login_access,P3,Password reset not received,2026-07-14 22:28:14,2026-07-15 17:58:39,0,19.5,72,0,,,0
-T00136,ACC-023,report_error,P4,Sales report shows wrong totals,2026-07-15 17:11:05,2026-07-19 17:49:34,0,96.6,120,0,,,0
-T00137,ACC-045,billing,P2,Invoice seat count query,2026-07-16 08:45:55,2026-07-18 02:54:03,0,42.1,24,1,,,0
-T00138,ACC-001,configuration,P3,Need new price list configured,2026-07-16 14:16:08,2026-07-17 19:09:11,0,28.9,72,0,,,0
-T00139,ACC-036,configuration,P4,Territory mapping wrong,2026-07-16 19:23:51,2026-07-19 00:50:18,0,53.4,120,0,,,0
-T00140,ACC-041,report_error,P3,Report export fails,2026-07-16 19:44:21,2026-07-21 10:56:52,0,111.2,72,1,,,0
+T00133,ACC-032,report_error,P3,Dashboard not loading,2026-07-14 04:10:15,2026-07-15 03:26:08,0,23.3,72,0,,,0
+T00134,ACC-027,configuration,P3,Territory mapping wrong,2026-07-14 07:45:17,2026-07-17 08:32:36,0,72.8,72,1,,,0
+T00135,ACC-027,login_access,P2,Password reset not received,2026-07-14 19:54:45,2026-07-15 09:03:35,0,13.1,24,0,,,0
+T00136,ACC-038,report_error,P3,Report export fails,2026-07-14 20:12:06,2026-07-15 06:53:40,0,10.7,72,0,,,0
+T00137,ACC-034,billing,P3,Renewal quote request,2026-07-15 02:59:40,2026-07-16 07:44:51,0,28.8,72,0,,,0
+T00138,ACC-021,data_sync,P3,Outlet master not updated,2026-07-15 16:59:00,2026-07-17 05:44:00,0,36.8,72,0,,,0
+T00139,ACC-034,report_error,P3,Sales report shows wrong totals,2026-07-15 20:17:10,2026-07-16 21:57:19,0,25.7,72,0,,,0
+T00140,ACC-001,configuration,P3,Need new price list configured,2026-07-16 14:16:08,2026-07-17 19:09:11,0,28.9,72,0,,,0
 T00141,ACC-005,login_access,P3,New user not activated,2026-07-16 20:38:06,2026-07-21 09:59:10,0,109.4,72,1,,,0
-T00142,ACC-028,data_sync,P3,Offline data lost,2026-07-17 07:29:26,2026-07-19 06:50:47,0,47.4,72,0,,,0
-T00143,ACC-045,login_access,P4,Rep cannot log in,2026-07-17 12:19:51,2026-07-29 01:19:45,0,277.0,120,1,,,0
+T00142,ACC-046,training,P4,Supervisor app walkthrough,2026-07-17 03:47:44,2026-07-19 15:18:05,0,59.5,120,0,,,0
+T00143,ACC-047,data_sync,P3,Orders not syncing from mobile,2026-07-17 11:12:17,2026-07-19 11:52:32,0,48.7,72,0,,,0
 T00144,ACC-028,data_sync,P4,Orders not syncing from mobile,2026-07-17 15:30:32,2026-07-20 15:41:42,0,72.2,120,0,,,0
-T00145,ACC-021,data_sync,P3,Offline data lost,2026-07-17 21:43:44,2026-07-30 01:38:36,0,291.9,72,1,,,0
-T00146,ACC-037,data_sync,P2,Outlet master not updated,2026-07-18 00:12:02,2026-07-18 20:34:23,0,20.4,24,0,,,0
-T00147,ACC-039,configuration,P3,Territory mapping wrong,2026-07-19 00:12:56,2026-07-24 06:21:19,0,126.1,72,1,,,0
-T00148,ACC-019,report_error,P4,Sales report shows wrong totals,2026-07-19 02:46:32,2026-07-21 02:20:03,0,47.6,120,0,,,0
-T00149,ACC-038,billing,P2,Renewal quote request,2026-07-19 03:47:21,2026-07-19 13:58:34,0,10.2,24,0,,,0
-T00150,ACC-023,billing,P3,Add more licences,2026-07-19 06:40:34,2026-07-20 09:17:49,0,26.6,72,0,,,0
-T00151,ACC-032,billing,P4,Invoice seat count query,2026-07-20 07:29:25,2026-07-23 17:27:27,0,82.0,120,0,,,0
-T00152,ACC-027,data_sync,P4,Outlet master not updated,2026-07-20 12:15:19,2026-07-22 06:51:14,0,42.6,120,0,,,0
-T00153,ACC-027,report_error,P3,Sales report shows wrong totals,2026-07-21 04:02:41,2026-07-23 20:54:44,0,64.9,72,0,,,0
-T00154,ACC-002,configuration,P4,Need new price list configured,2026-07-21 07:34:06,2026-07-25 09:00:51,0,97.4,120,0,,,0
-T00155,ACC-013,billing,P3,Add more licences,2026-07-21 11:01:05,2026-07-23 16:05:40,0,53.1,72,0,,,0
-T00156,ACC-011,training,P1,Supervisor app walkthrough,2026-07-21 11:39:35,2026-07-21 16:56:22,0,5.3,8,0,,,0
-T00157,ACC-027,report_error,P3,Sales report shows wrong totals,2026-07-21 12:33:45,2026-08-01 02:31:59,0,254.0,72,1,,,0
-T00158,ACC-023,data_sync,P4,Offline data lost,2026-07-22 12:17:43,2026-07-23 21:02:08,0,32.7,120,0,,,0
-T00159,ACC-035,data_sync,P3,Orders not syncing from mobile,2026-07-22 12:45:23,2026-07-25 01:43:40,0,61.0,72,0,,,0
-T00160,ACC-032,report_error,P2,Report export fails,2026-07-22 19:13:28,2026-07-23 00:39:07,0,5.4,24,0,,,0
-T00161,ACC-024,report_error,P4,Sales report shows wrong totals,2026-07-22 19:52:54,2026-07-25 03:24:37,0,55.5,120,0,,,0
-T00162,ACC-015,report_error,P2,Dashboard not loading,2026-07-24 07:19:58,2026-07-24 13:30:07,0,6.2,24,0,,,0
-T00163,ACC-039,data_sync,P4,Offline data lost,2026-07-24 23:10:13,2026-07-27 16:53:23,0,65.7,120,0,,,0
-T00164,ACC-029,configuration,P4,Scheme setup help,2026-07-25 17:56:25,2026-08-22 04:43:51,0,658.8,120,1,,,0
-T00165,ACC-039,configuration,P4,Need new price list configured,2026-07-25 19:35:50,2026-07-28 17:41:01,0,70.1,120,0,,,0
-T00166,ACC-020,billing,P4,Invoice seat count query,2026-07-26 03:41:24,2026-07-28 02:15:18,0,46.6,120,0,,,0
-T00167,ACC-045,billing,P3,Renewal quote request,2026-07-27 02:00:10,2026-07-29 08:28:16,0,54.5,72,0,,,0
-T00168,ACC-047,data_sync,P3,Outlet master not updated,2026-07-27 02:35:40,2026-07-28 15:06:37,0,36.5,72,0,,,0
-T00169,ACC-019,configuration,P2,Need new price list configured,2026-07-27 04:57:07,2026-07-27 21:12:04,0,16.2,24,0,,,0
-T00170,ACC-002,report_error,P3,Report export fails,2026-07-27 11:02:58,2026-07-28 04:32:43,0,17.5,72,0,,,0
-T00171,ACC-016,report_error,P3,Sales report shows wrong totals,2026-07-27 18:57:50,2026-07-29 13:06:35,0,42.1,72,0,,,0
-T00172,ACC-005,billing,P3,Invoice seat count query,2026-07-28 10:22:31,2026-07-31 17:07:55,0,78.8,72,1,,,0
-T00173,ACC-044,data_sync,P2,Offline data lost,2026-07-28 14:33:43,2026-07-29 01:51:04,0,11.3,24,0,,,0
-T00174,ACC-035,data_sync,P3,Orders not syncing from mobile,2026-07-28 19:35:18,2026-08-12 03:24:20,0,343.8,72,1,,,0
-T00175,ACC-019,training,P4,How to use route planning,2026-07-30 08:11:09,2026-08-03 20:12:58,0,108.0,120,0,,,0
-T00176,ACC-022,report_error,P4,Report export fails,2026-07-30 13:35:37,2026-08-06 03:51:13,0,158.3,120,1,,,0
-T00177,ACC-038,data_sync,P4,Offline data lost,2026-07-30 14:46:04,2026-08-02 15:53:40,0,73.1,120,0,,,0
-T00178,ACC-039,data_sync,P3,Orders not syncing from mobile,2026-07-31 07:54:05,2026-08-02 08:28:50,0,48.6,72,0,,,0
-T00179,ACC-027,report_error,P4,Sales report shows wrong totals,2026-07-31 18:10:05,2026-08-02 17:17:01,0,47.1,120,0,,,0
-T00180,ACC-036,training,P2,How to use route planning,2026-08-02 05:20:10,2026-08-02 10:53:31,0,5.6,24,0,,,0
-T00181,ACC-019,billing,P3,Add more licences,2026-08-02 07:35:13,2026-08-04 09:36:41,0,50.0,72,0,,,0
-T00182,ACC-021,report_error,P4,Dashboard not loading,2026-08-02 11:37:20,2026-08-04 23:00:53,0,59.4,120,0,,,0
-T00183,ACC-037,data_sync,P3,Offline data lost,2026-08-02 12:18:27,2026-08-05 00:07:23,0,59.8,72,0,,,0
-T00184,ACC-047,data_sync,P4,Offline data lost,2026-08-03 00:04:17,2026-08-06 01:43:30,0,73.7,120,0,,,0
-T00185,ACC-030,data_sync,P3,Offline data lost,2026-08-03 04:51:50,2026-08-08 11:45:04,0,126.9,72,1,,,0
-T00186,ACC-043,report_error,P3,Sales report shows wrong totals,2026-08-03 08:31:41,2026-08-04 22:39:56,0,38.1,72,0,,,0
-T00187,ACC-007,training,P3,Supervisor app walkthrough,2026-08-03 10:13:31,2026-08-05 06:46:28,0,44.5,72,0,,,0
-T00188,ACC-047,data_sync,P2,Offline data lost,2026-08-03 16:17:02,2026-08-04 17:35:13,0,25.3,24,1,,,0
-T00189,ACC-043,billing,P3,Renewal quote request,2026-08-03 22:15:22,2026-08-04 09:06:19,0,10.8,72,0,,,0
-T00190,ACC-047,data_sync,P2,Offline data lost,2026-08-04 03:13:58,2026-08-06 10:51:16,0,55.6,24,1,,,0
-T00191,ACC-021,data_sync,P4,Orders not syncing from mobile,2026-08-04 07:16:26,2026-08-11 00:18:58,0,161.0,120,1,,,0
-T00192,ACC-001,billing,P2,Renewal quote request,2026-08-04 11:34:54,2026-08-05 03:28:42,0,15.9,24,0,,,0
-T00193,ACC-008,data_sync,P4,Offline data lost,2026-08-04 12:03:10,2026-08-07 22:06:14,0,82.1,120,0,,,0
-T00194,ACC-008,billing,P2,Add more licences,2026-08-04 15:25:49,2026-08-05 13:19:45,0,21.9,24,0,,,0
-T00195,ACC-047,report_error,P4,Dashboard not loading,2026-08-04 21:20:14,2026-08-06 18:43:02,0,45.4,120,0,,,0
-T00196,ACC-027,billing,P4,Add more licences,2026-08-04 22:06:54,2026-08-09 19:55:35,0,117.8,120,0,,,0
-T00197,ACC-013,data_sync,P3,Outlet master not updated,2026-08-05 01:45:43,2026-08-07 03:52:16,0,50.1,72,0,,,0
-T00198,ACC-008,configuration,P3,Scheme setup help,2026-08-05 19:12:09,2026-08-07 19:53:48,0,48.7,72,0,,,0
-T00199,ACC-013,report_error,P3,Sales report shows wrong totals,2026-08-06 01:34:23,2026-08-06 19:04:59,0,17.5,72,0,,,0
-T00200,ACC-045,training,P4,Training needed for new reps,2026-08-06 06:01:22,2026-08-13 21:55:43,0,183.9,120,1,,,0
-T00201,ACC-027,data_sync,P3,Outlet master not updated,2026-08-06 09:17:55,2026-08-09 16:00:19,0,78.7,72,1,,,0
-T00202,ACC-028,data_sync,P4,Offline data lost,2026-08-06 11:36:04,2026-08-07 09:43:02,0,22.1,120,0,,,0
-T00203,ACC-008,configuration,P3,Territory mapping wrong,2026-08-06 15:36:30,2026-08-08 10:24:05,0,42.8,72,0,,,0
-T00204,ACC-039,configuration,P3,Need new price list configured,2026-08-07 00:49:48,2026-08-30 06:35:13,0,557.8,72,1,,,0
-T00205,ACC-006,training,P4,How to use route planning,2026-08-07 02:28:53,2026-08-14 10:35:39,0,176.1,120,1,,,0
-T00206,ACC-015,billing,P3,Add more licences,2026-08-07 03:23:49,2026-08-09 03:03:27,0,47.7,72,0,,,0
-T00207,ACC-029,data_sync,P3,Offline data lost,2026-08-07 19:10:16,2026-08-09 15:44:27,0,44.6,72,0,,,0
-T00208,ACC-035,data_sync,P2,Orders not syncing from mobile,2026-08-08 04:27:29,2026-08-08 21:57:13,0,17.5,24,0,,,0
-T00209,ACC-006,data_sync,P4,Offline data lost,2026-08-08 11:51:33,2026-08-11 13:22:28,0,73.5,120,0,,,0
-T00210,ACC-006,billing,P2,Invoice seat count query,2026-08-08 15:42:57,2026-08-10 09:43:13,0,42.0,24,1,,,0
-T00211,ACC-047,data_sync,P3,Offline data lost,2026-08-09 01:56:51,2026-08-09 22:18:09,0,20.4,72,0,,,0
-T00212,ACC-027,data_sync,P4,Outlet master not updated,2026-08-09 06:03:23,2026-08-11 14:18:01,0,56.2,120,0,,,0
-T00213,ACC-019,login_access,P1,New user not activated,2026-08-09 13:18:56,2026-08-09 21:23:12,0,8.1,8,1,,,0
-T00214,ACC-047,report_error,P3,Dashboard not loading,2026-08-09 14:28:12,2026-08-11 00:50:50,0,34.4,72,0,,,0
-T00215,ACC-026,report_error,P4,Sales report shows wrong totals,2026-08-09 20:35:19,2026-08-12 12:18:06,0,63.7,120,0,,,0
-T00216,ACC-043,data_sync,P4,Orders not syncing from mobile,2026-08-09 21:47:22,2026-08-14 06:57:35,0,105.2,120,0,,,0
-T00217,ACC-048,data_sync,P3,Orders not syncing from mobile,2026-08-10 13:09:58,2026-08-13 18:46:31,0,77.6,72,1,,,0
-T00218,ACC-008,configuration,P3,Need new price list configured,2026-08-10 14:21:57,2026-08-13 07:14:49,0,64.9,72,0,,,0
-T00219,ACC-038,data_sync,P3,Orders not syncing from mobile,2026-08-10 19:25:28,2026-08-11 17:15:55,0,21.8,72,0,,,0
-T00220,ACC-028,login_access,P3,Rep cannot log in,2026-08-10 20:24:06,2026-08-16 01:15:04,0,124.8,72,1,,,0
-T00221,ACC-018,training,P2,Training needed for new reps,2026-08-10 21:56:00,2026-08-11 05:35:25,0,7.7,24,0,,,0
-T00222,ACC-028,login_access,P2,Password reset not received,2026-08-12 02:40:36,2026-08-13 00:50:14,0,22.2,24,0,,,0
-T00223,ACC-039,training,P2,How to use route planning,2026-08-12 07:14:20,2026-08-12 20:31:04,0,13.3,24,0,,,0
-T00224,ACC-037,login_access,P4,New user not activated,2026-08-12 15:40:44,2026-08-13 19:23:22,0,27.7,120,0,,,0
-T00225,ACC-002,billing,P2,Invoice seat count query,2026-08-12 17:14:06,2026-08-13 05:21:44,0,12.1,24,0,,,0
-T00226,ACC-023,training,P3,Supervisor app walkthrough,2026-08-12 23:49:41,2026-08-14 15:20:05,0,39.5,72,0,,,0
-T00227,ACC-001,report_error,P2,Report export fails,2026-08-13 06:29:45,2026-08-13 15:43:08,0,9.2,24,0,,,0
-T00228,ACC-045,login_access,P4,Password reset not received,2026-08-13 13:19:36,2026-08-21 10:14:22,0,188.9,120,1,,,0
-T00229,ACC-018,configuration,P4,Scheme setup help,2026-08-13 16:31:15,2026-08-21 23:02:43,0,198.5,120,1,,,0
-T00230,ACC-037,login_access,P3,Rep cannot log in,2026-08-13 23:04:58,2026-08-17 13:21:34,0,86.3,72,1,,,0
-T00231,ACC-029,billing,P3,Invoice seat count query,2026-08-14 11:46:19,2026-08-21 22:55:19,0,179.2,72,1,,,0
-T00232,ACC-021,billing,P3,Renewal quote request,2026-08-15 06:00:42,2026-09-13 15:54:48,0,705.9,72,1,,,0
-T00233,ACC-047,report_error,P4,Dashboard not loading,2026-08-15 07:32:21,2026-08-17 16:54:06,0,57.4,120,0,,,0
-T00234,ACC-041,data_sync,P1,Outlet master not updated,2026-08-15 12:58:30,2026-08-15 15:11:57,0,2.2,8,0,,,0
-T00235,ACC-008,login_access,P4,Password reset not received,2026-08-15 19:15:54,2026-08-19 04:13:14,0,81.0,120,0,,,0
-T00236,ACC-018,login_access,P4,Password reset not received,2026-08-15 23:51:56,2026-08-18 19:49:40,0,68.0,120,0,,,0
-T00237,ACC-023,data_sync,P4,Offline data lost,2026-08-16 03:36:31,2026-08-19 21:38:37,0,90.0,120,0,,,0
-T00238,ACC-039,login_access,P4,Rep cannot log in,2026-08-16 04:38:25,2026-08-30 15:53:56,0,347.3,120,1,,,0
-T00239,ACC-041,data_sync,P3,Outlet master not updated,2026-08-17 02:14:35,2026-08-19 05:55:24,0,51.7,72,0,,,0
-T00240,ACC-047,report_error,P3,Sales report shows wrong totals,2026-08-17 02:18:29,2026-09-04 01:21:41,0,431.1,72,1,,,0
-T00241,ACC-039,configuration,P3,Territory mapping wrong,2026-08-17 04:41:42,2026-08-18 09:12:28,0,28.5,72,0,,,0
-T00242,ACC-001,configuration,P4,Need new price list configured,2026-08-17 19:06:27,2026-08-20 15:36:06,0,68.5,120,0,,,0
-T00243,ACC-043,report_error,P4,Dashboard not loading,2026-08-17 19:17:30,2026-08-19 01:38:55,0,30.4,120,0,,,0
-T00244,ACC-018,report_error,P3,Report export fails,2026-08-18 05:02:34,2026-08-19 04:04:00,0,23.0,72,0,,,0
-T00245,ACC-004,report_error,P3,Dashboard not loading,2026-08-18 13:24:18,2026-08-20 05:36:33,0,40.2,72,0,,,0
-T00246,ACC-041,report_error,P4,Report export fails,2026-08-18 14:41:35,2026-08-24 00:44:55,0,130.1,120,1,,,0
-T00247,ACC-004,configuration,P1,Scheme setup help,2026-08-19 22:58:35,2026-08-20 10:04:18,0,11.1,8,1,,,0
-T00248,ACC-021,report_error,P2,Report export fails,2026-08-20 15:38:50,2026-08-21 02:34:55,0,10.9,24,0,,,0
-T00249,ACC-032,configuration,P4,Scheme setup help,2026-08-20 23:30:35,2026-08-25 17:46:06,0,114.3,120,0,,,0
-T00250,ACC-007,configuration,P3,Need new price list configured,2026-08-21 06:43:59,2026-08-22 19:46:05,0,37.0,72,0,,,0
-T00251,ACC-030,login_access,P3,Password reset not received,2026-08-21 12:05:03,2026-09-02 02:09:24,0,278.1,72,1,,,0
-T00252,ACC-047,data_sync,P4,Orders not syncing from mobile,2026-08-21 14:06:42,2026-08-26 13:41:41,0,119.6,120,0,,,0
-T00253,ACC-047,report_error,P4,Report export fails,2026-08-21 15:49:57,2026-08-26 03:10:09,0,107.3,120,0,,,0
-T00254,ACC-041,login_access,P3,Password reset not received,2026-08-22 12:57:19,2026-08-23 07:04:06,0,18.1,72,0,,,0
-T00255,ACC-034,data_sync,P4,Outlet master not updated,2026-08-22 17:54:53,2026-08-24 16:15:18,0,46.3,120,0,,,0
-T00256,ACC-041,training,P3,How to use route planning,2026-08-23 07:17:22,2026-08-24 15:32:59,0,32.3,72,0,,,0
-T00257,ACC-004,training,P3,Supervisor app walkthrough,2026-08-23 09:29:54,2026-08-24 00:43:59,0,15.2,72,0,,,0
-T00258,ACC-027,data_sync,P4,Orders not syncing from mobile,2026-08-23 15:44:19,2026-09-03 05:47:56,0,254.1,120,1,,,0
-T00259,ACC-008,configuration,P3,Territory mapping wrong,2026-08-23 17:09:51,2026-08-26 02:42:25,0,57.5,72,0,,,0
-T00260,ACC-024,training,P4,How to use route planning,2026-08-23 18:49:05,2026-08-24 11:57:44,0,17.1,120,0,,,0
-T00261,ACC-026,report_error,P2,Dashboard not loading,2026-08-23 19:01:13,2026-08-24 02:45:38,0,7.7,24,0,,,0
-T00262,ACC-013,login_access,P2,Rep cannot log in,2026-08-25 09:42:14,2026-08-26 21:09:12,0,35.4,24,1,,,0
-T00263,ACC-002,report_error,P3,Dashboard not loading,2026-08-26 01:37:10,2026-08-28 09:45:50,0,56.1,72,0,,,0
-T00264,ACC-027,data_sync,P3,Offline data lost,2026-08-26 01:41:03,2026-08-26 19:51:22,0,18.2,72,0,,,0
-T00265,ACC-010,report_error,P4,Dashboard not loading,2026-08-26 16:33:44,2026-08-30 09:16:44,0,88.7,120,0,,,0
-T00266,ACC-004,login_access,P2,Password reset not received,2026-08-26 20:14:41,2026-08-27 09:11:21,0,12.9,24,0,,,0
-T00267,ACC-044,configuration,P4,Territory mapping wrong,2026-08-27 01:57:28,2026-09-01 02:28:33,0,120.5,120,1,,,0
-T00268,ACC-041,billing,P4,Invoice seat count query,2026-08-27 04:10:12,2026-09-10 23:52:59,0,355.7,120,1,,,0
-T00269,ACC-029,report_error,P3,Sales report shows wrong totals,2026-08-27 04:19:35,2026-08-29 15:03:46,0,58.7,72,0,,,0
-T00270,ACC-029,data_sync,P3,Outlet master not updated,2026-08-28 12:12:46,2026-08-30 18:26:47,0,54.2,72,0,,,0
-T00271,ACC-005,configuration,P3,Territory mapping wrong,2026-08-28 13:31:17,2026-08-29 17:18:09,0,27.8,72,0,,,0
-T00272,ACC-011,report_error,P3,Dashboard not loading,2026-08-28 14:48:30,2026-09-01 13:37:57,0,94.8,72,1,,,0
-T00273,ACC-004,training,P3,Supervisor app walkthrough,2026-08-28 18:51:57,2026-08-30 17:20:26,0,46.5,72,0,,,0
-T00274,ACC-028,data_sync,P4,Offline data lost,2026-08-29 03:34:21,2026-09-05 06:14:00,0,170.7,120,1,,,0
-T00275,ACC-021,login_access,P3,Password reset not received,2026-08-29 18:43:13,2026-08-30 12:12:35,0,17.5,72,0,,,0
-T00276,ACC-037,data_sync,P3,Orders not syncing from mobile,2026-08-30 02:41:45,2026-09-02 11:52:20,0,81.2,72,1,,,0
-T00277,ACC-039,login_access,P3,Rep cannot log in,2026-08-30 04:39:54,2026-08-30 22:53:29,0,18.2,72,0,,,0
-T00278,ACC-024,training,P3,Supervisor app walkthrough,2026-08-30 12:41:54,2026-09-02 13:29:44,0,72.8,72,1,,,0
-T00279,ACC-006,login_access,P1,Rep cannot log in,2026-08-30 16:31:05,2026-09-01 05:57:29,0,37.4,8,1,,,0
-T00280,ACC-006,training,P3,How to use route planning,2026-08-31 04:32:05,2026-09-01 02:19:51,0,21.8,72,0,,,0
-T00281,ACC-007,training,P2,Supervisor app walkthrough,2026-08-31 05:07:07,2026-09-01 04:19:52,0,23.2,24,0,,,0
-T00282,ACC-046,training,P4,Supervisor app walkthrough,2026-08-31 11:51:41,2026-09-03 17:49:11,0,78.0,120,0,,,0
-T00283,ACC-035,data_sync,P3,Outlet master not updated,2026-08-31 19:18:29,2026-09-07 07:19:19,0,156.0,72,1,,,0
-T00284,ACC-041,report_error,P1,Report export fails,2026-08-31 23:28:51,2026-09-01 00:58:09,0,1.5,8,0,,,0
-T00285,ACC-010,data_sync,P3,Outlet master not updated,2026-08-31 23:29:37,2026-09-01 21:51:24,0,22.4,72,0,,,0
-T00286,ACC-022,report_error,P3,Dashboard not loading,2026-09-01 00:12:59,2026-09-02 21:57:24,0,45.7,72,0,,,0
-T00287,ACC-008,configuration,P4,Scheme setup help,2026-09-01 13:27:18,2026-09-02 19:12:07,0,29.7,120,0,,,0
-T00288,ACC-039,configuration,P3,Need new price list configured,2026-09-01 22:09:58,2026-09-02 23:08:52,0,25.0,72,0,,,0
-T00289,ACC-039,configuration,P2,Need new price list configured,2026-09-01 22:59:43,2026-09-02 04:27:43,0,5.5,24,0,,,0
-T00290,ACC-015,training,P3,Supervisor app walkthrough,2026-09-02 05:10:39,2026-09-27 00:36:31,0,595.4,72,1,,,0
-T00291,ACC-041,data_sync,P4,Outlet master not updated,2026-09-02 06:04:12,2026-09-05 09:32:21,0,75.5,120,0,,,0
-T00292,ACC-010,login_access,P2,New user not activated,2026-09-02 07:29:24,2026-09-02 15:39:54,0,8.2,24,0,,,0
-T00293,ACC-010,report_error,P3,Report export fails,2026-09-02 07:36:49,2026-09-04 05:33:24,0,45.9,72,0,,,0
-T00294,ACC-008,configuration,P3,Scheme setup help,2026-09-02 15:42:45,2026-09-04 07:58:39,0,40.3,72,0,,,0
-T00295,ACC-007,configuration,P4,Need new price list configured,2026-09-03 02:13:29,2026-09-09 18:39:41,0,160.4,120,1,,,0
-T00296,ACC-028,configuration,P4,Scheme setup help,2026-09-03 11:34:43,2026-09-05 07:02:15,0,43.5,120,0,,,0
-T00297,ACC-035,login_access,P4,New user not activated,2026-09-03 12:51:54,2026-09-07 23:04:58,0,106.2,120,0,,,0
-T00298,ACC-036,login_access,P3,Rep cannot log in,2026-09-04 02:56:50,2026-09-05 03:09:10,0,24.2,72,0,,,0
-T00299,ACC-010,login_access,P4,Password reset not received,2026-09-04 06:01:16,2026-09-07 20:18:26,0,86.3,120,0,,,0
-T00300,ACC-042,report_error,P3,Report export fails,2026-09-04 10:51:26,2026-09-05 01:31:53,0,14.7,72,0,,,0
-T00301,ACC-046,training,P3,Supervisor app walkthrough,2026-09-04 11:47:34,2026-09-05 12:00:57,0,24.2,72,0,,,0
-T00302,ACC-035,data_sync,P4,Outlet master not updated,2026-09-04 17:27:21,2026-09-05 14:09:31,0,20.7,120,0,,,0
-T00303,ACC-048,login_access,P3,Rep cannot log in,2026-09-04 18:16:00,2026-09-06 10:34:57,0,40.3,72,0,,,0
-T00304,ACC-043,report_error,P3,Sales report shows wrong totals,2026-09-05 04:13:09,2026-09-06 13:50:30,0,33.6,72,0,,,0
-T00305,ACC-039,data_sync,P4,Orders not syncing from mobile,2026-09-05 14:39:50,2026-09-07 08:10:14,0,41.5,120,0,,,0
-T00306,ACC-004,training,P1,Training needed for new reps,2026-09-06 02:18:02,2026-09-06 07:38:07,0,5.3,8,0,,,0
-T00307,ACC-004,configuration,P2,Territory mapping wrong,2026-09-06 08:10:37,2026-09-06 16:54:05,0,8.7,24,0,,,0
-T00308,ACC-048,data_sync,P4,Outlet master not updated,2026-09-06 17:27:29,2026-09-12 16:22:47,0,142.9,120,1,,,0
-T00309,ACC-041,data_sync,P2,Outlet master not updated,2026-09-07 15:04:47,2026-09-11 05:16:01,0,86.2,24,1,,,0
-T00310,ACC-028,billing,P1,Add more licences,2026-09-07 20:07:03,2026-09-07 22:14:55,0,2.1,8,0,,,0
-T00311,ACC-032,data_sync,P4,Offline data lost,2026-09-08 00:10:23,2026-09-11 15:45:20,0,87.6,120,0,,,0
-T00312,ACC-037,report_error,P3,Dashboard not loading,2026-09-08 04:09:19,2026-09-11 02:46:26,0,70.6,72,0,,,0
-T00313,ACC-002,login_access,P3,Rep cannot log in,2026-09-08 07:00:58,2026-09-09 02:31:03,0,19.5,72,0,,,0
-T00314,ACC-043,data_sync,P3,Outlet master not updated,2026-09-08 15:29:47,2026-09-09 18:30:01,0,27.0,72,0,,,0
-T00315,ACC-046,login_access,P4,New user not activated,2026-09-09 01:06:14,2026-09-13 18:02:00,0,112.9,120,0,,,0
-T00316,ACC-004,report_error,P4,Dashboard not loading,2026-09-10 09:03:33,2026-09-12 17:33:55,0,56.5,120,0,,,0
-T00317,ACC-010,training,P4,Training needed for new reps,2026-09-10 20:28:53,2026-09-18 15:16:54,0,186.8,120,1,,,0
-T00318,ACC-004,report_error,P2,Report export fails,2026-09-10 20:58:43,2026-09-12 09:22:59,0,36.4,24,1,,,0
-T00319,ACC-044,billing,P3,Renewal quote request,2026-09-11 03:27:55,2026-09-13 00:48:45,0,45.3,72,0,,,0
-T00320,ACC-030,configuration,P4,Scheme setup help,2026-09-11 13:24:29,2026-09-15 05:32:57,0,88.1,120,0,,,0
-T00321,ACC-002,data_sync,P2,Orders not syncing from mobile,2026-09-11 13:35:53,2026-09-12 12:11:47,0,22.6,24,0,,,0
-T00322,ACC-047,data_sync,P3,Offline data lost,2026-09-11 23:12:43,2026-09-13 13:35:41,0,38.4,72,0,,,0
-T00323,ACC-004,login_access,P4,Rep cannot log in,2026-09-12 02:41:44,2026-09-17 05:16:45,0,122.6,120,1,,,0
-T00324,ACC-003,login_access,P3,New user not activated,2026-09-12 11:54:26,2026-09-12 21:51:27,0,10.0,72,0,,,0
-T00325,ACC-018,login_access,P3,New user not activated,2026-09-12 14:13:50,2026-09-14 06:23:31,0,40.2,72,0,,,0
-T00326,ACC-043,data_sync,P2,Outlet master not updated,2026-09-12 21:47:16,2026-09-17 05:14:22,0,103.5,24,1,,,0
-T00327,ACC-008,training,P3,Training needed for new reps,2026-09-13 02:54:20,2026-09-13 17:52:51,0,15.0,72,0,,,0
-T00328,ACC-032,report_error,P2,Dashboard not loading,2026-09-13 06:24:30,2026-09-13 18:45:10,0,12.3,24,0,,,0
-T00329,ACC-039,training,P4,Training needed for new reps,2026-09-13 13:50:46,2026-09-17 20:15:13,0,102.4,120,0,,,0
-T00330,ACC-001,training,P4,How to use route planning,2026-09-13 16:57:38,2026-09-19 23:56:53,0,151.0,120,1,,,0
-T00331,ACC-002,training,P3,Training needed for new reps,2026-09-13 21:00:16,2026-09-17 02:50:27,0,77.8,72,1,,,0
-T00332,ACC-006,report_error,P4,Report export fails,2026-09-13 22:36:22,2026-09-15 03:40:17,0,29.1,120,0,,,0
-T00333,ACC-042,data_sync,P3,Outlet master not updated,2026-09-13 22:58:02,2026-09-19 04:41:54,0,125.7,72,1,,,0
-T00334,ACC-048,data_sync,P3,Outlet master not updated,2026-09-14 00:44:32,2026-09-14 23:15:47,0,22.5,72,0,,,0
-T00335,ACC-035,configuration,P3,Scheme setup help,2026-09-14 03:14:26,2026-09-15 14:51:52,0,35.6,72,0,,,0
-T00336,ACC-013,data_sync,P4,Orders not syncing from mobile,2026-09-14 05:28:13,2026-09-18 14:03:15,0,104.6,120,0,,,0
-T00337,ACC-005,training,P4,Supervisor app walkthrough,2026-09-14 12:54:42,2026-09-19 03:46:00,0,110.9,120,0,,,0
-T00338,ACC-014,configuration,P1,Need new price list configured,2026-09-15 08:19:52,2026-09-15 10:46:25,0,2.4,8,0,,,0
-T00339,ACC-043,report_error,P2,Report export fails,2026-09-15 08:42:52,2026-09-15 20:53:18,0,12.2,24,0,,,0
-T00340,ACC-010,login_access,P3,Rep cannot log in,2026-09-15 09:09:18,2026-09-17 11:35:38,0,50.4,72,0,,,0
-T00341,ACC-046,billing,P4,Renewal quote request,2026-09-15 16:11:02,2026-09-19 17:50:04,0,97.7,120,0,,,0
-T00342,ACC-045,data_sync,P3,Orders not syncing from mobile,2026-09-15 22:50:32,2026-09-17 04:20:16,0,29.5,72,0,,,0
-T00343,ACC-027,data_sync,P4,Offline data lost,2026-09-15 22:53:15,2026-09-21 22:36:15,0,143.7,120,1,,,0
-T00344,ACC-021,data_sync,P2,Orders not syncing from mobile,2026-09-16 00:53:49,2026-09-18 09:15:02,0,56.4,24,1,,,0
-T00345,ACC-029,configuration,P4,Need new price list configured,2026-09-16 00:58:35,2026-09-17 20:00:15,0,43.0,120,0,,,0
-T00346,ACC-031,configuration,P3,Need new price list configured,2026-09-16 02:15:00,2026-09-18 12:28:31,0,58.2,72,0,,,0
-T00347,ACC-014,configuration,P4,Scheme setup help,2026-09-16 04:40:54,2026-09-17 21:26:11,0,40.8,120,0,,,0
-T00348,ACC-014,configuration,P4,Territory mapping wrong,2026-09-16 07:41:36,2026-09-18 17:24:05,0,57.7,120,0,,,0
-T00349,ACC-029,billing,P2,Invoice seat count query,2026-09-16 13:56:54,2026-09-18 10:32:14,0,44.6,24,1,,,0
-T00350,ACC-008,login_access,P4,Rep cannot log in,2026-09-16 15:33:09,2026-09-18 07:00:35,0,39.5,120,0,,,0
-T00351,ACC-004,data_sync,P2,Orders not syncing from mobile,2026-09-16 20:53:01,2026-09-17 10:29:51,0,13.6,24,0,,,0
-T00352,ACC-043,login_access,P3,New user not activated,2026-09-16 22:31:00,2026-09-19 02:17:45,0,51.8,72,0,,,0
-T00353,ACC-035,billing,P4,Renewal quote request,2026-09-17 03:57:42,2026-09-20 14:04:29,0,82.1,120,0,,,0
-T00354,ACC-035,billing,P4,Add more licences,2026-09-17 04:33:49,2026-09-19 18:03:57,0,61.5,120,0,,,0
-T00355,ACC-032,billing,P2,Invoice seat count query,2026-09-18 08:16:25,2026-09-18 20:48:34,0,12.5,24,0,,,0
-T00356,ACC-021,billing,P2,Renewal quote request,2026-09-18 09:15:22,2026-09-18 16:03:16,0,6.8,24,0,,,0
-T00357,ACC-039,configuration,P4,Need new price list configured,2026-09-18 15:50:10,2026-09-23 07:52:03,0,112.0,120,0,,,0
-T00358,ACC-047,data_sync,P2,Outlet master not updated,2026-09-18 19:14:27,2026-09-19 04:47:32,0,9.6,24,0,,,0
-T00359,ACC-020,billing,P3,Add more licences,2026-09-18 21:59:20,2026-09-20 15:19:44,0,41.3,72,0,,,0
-T00360,ACC-037,report_error,P3,Report export fails,2026-09-18 23:21:20,2026-10-04 19:16:44,0,379.9,72,1,,,0
-T00361,ACC-026,billing,P4,Invoice seat count query,2026-09-19 01:27:13,2026-09-24 03:30:35,0,122.1,120,1,,,0
-T00362,ACC-026,data_sync,P1,Orders not syncing from mobile,2026-09-19 14:42:33,2026-09-19 19:04:21,0,4.4,8,0,,,0
-T00363,ACC-027,report_error,P3,Dashboard not loading,2026-09-19 14:59:15,2026-09-22 04:43:33,0,61.7,72,0,,,0
-T00364,ACC-021,report_error,P2,Dashboard not loading,2026-09-19 20:33:49,2026-09-20 08:44:27,0,12.2,24,0,,,0
-T00365,ACC-005,billing,P3,Renewal quote request,2026-09-19 23:07:30,2026-09-23 14:20:48,0,87.2,72,1,,,0
-T00366,ACC-039,report_error,P1,Sales report shows wrong totals,2026-09-20 00:14:30,2026-09-20 04:52:29,0,4.6,8,0,,,0
-T00367,ACC-031,training,P2,How to use route planning,2026-09-21 02:11:51,2026-09-23 06:55:54,0,52.7,24,1,,,0
-T00368,ACC-010,billing,P3,Invoice seat count query,2026-09-21 07:37:57,2026-09-22 07:51:36,0,24.2,72,0,,,0
-T00369,ACC-021,data_sync,P2,Orders not syncing from mobile,2026-09-21 07:46:52,2026-09-22 01:13:11,0,17.4,24,0,,,0
-T00370,ACC-043,data_sync,P4,Offline data lost,2026-09-21 09:50:48,2026-09-24 10:38:38,0,72.8,120,0,,,0
-T00371,ACC-033,configuration,P2,Scheme setup help,2026-09-21 11:49:48,2026-09-21 18:20:43,0,6.5,24,0,,,0
-T00372,ACC-026,login_access,P4,Rep cannot log in,2026-09-21 13:13:21,2026-09-24 02:14:51,0,61.0,120,0,,,0
-T00373,ACC-028,data_sync,P2,Offline data lost,2026-09-22 01:39:45,2026-09-23 09:22:00,0,31.7,24,1,,,0
-T00374,ACC-004,training,P4,Training needed for new reps,2026-09-22 14:05:57,2026-09-26 01:59:52,0,83.9,120,0,,,0
-T00375,ACC-021,billing,P4,Add more licences,2026-09-22 15:32:18,2026-09-26 07:10:29,0,87.6,120,0,,,0
-T00376,ACC-023,configuration,P3,Need new price list configured,2026-09-22 19:02:30,2026-09-27 17:32:51,0,118.5,72,1,,,0
-T00377,ACC-029,report_error,P4,Dashboard not loading,2026-09-23 07:31:41,2026-09-28 17:30:59,0,130.0,120,1,,,0
-T00378,ACC-013,report_error,P3,Sales report shows wrong totals,2026-09-23 07:42:28,2026-09-24 08:39:28,0,25.0,72,0,,,0
-T00379,ACC-008,report_error,P4,Report export fails,2026-09-23 08:58:50,2026-09-28 01:25:48,0,112.4,120,0,,,0
-T00380,ACC-020,report_error,P3,Report export fails,2026-09-23 16:11:33,2026-09-27 20:17:40,0,100.1,72,1,,,0
-T00381,ACC-027,report_error,P4,Sales report shows wrong totals,2026-09-23 18:26:38,2026-09-26 04:47:49,0,58.4,120,0,,,0
-T00382,ACC-009,data_sync,P3,Orders not syncing from mobile,2026-09-23 18:27:54,2026-09-25 00:51:23,0,30.4,72,0,,,0
-T00383,ACC-045,training,P2,Training needed for new reps,2026-09-23 22:42:19,2026-09-24 09:18:52,0,10.6,24,0,,,0
-T00384,ACC-014,configuration,P1,Scheme setup help,2026-09-24 01:01:10,2026-09-25 22:49:54,0,45.8,8,1,,,0
-T00385,ACC-009,training,P1,Training needed for new reps,2026-09-24 13:47:17,2026-09-26 03:25:49,0,37.6,8,1,,,0
-T00386,ACC-014,data_sync,P4,Orders not syncing from mobile,2026-09-24 19:21:59,2026-09-27 05:39:31,0,58.3,120,0,,,0
-T00387,ACC-043,data_sync,P4,Offline data lost,2026-09-24 23:03:43,2026-09-25 16:40:45,0,17.6,120,0,,,0
-T00388,ACC-033,report_error,P3,Sales report shows wrong totals,2026-09-25 00:36:12,2026-09-25 19:56:48,0,19.3,72,0,,,0
-T00389,ACC-024,configuration,P2,Scheme setup help,2026-09-25 01:05:08,2026-09-25 08:57:36,0,7.9,24,0,,,0
-T00390,ACC-003,report_error,P4,Sales report shows wrong totals,2026-09-25 02:45:24,2026-09-28 10:36:09,0,79.8,120,0,,,0
-T00391,ACC-012,login_access,P3,Rep cannot log in,2026-09-25 03:16:47,2026-09-28 06:03:15,0,74.8,72,1,,,0
-T00392,ACC-014,training,P4,Supervisor app walkthrough,2026-09-25 05:08:27,2026-09-29 06:37:56,0,97.5,120,0,,,0
-T00393,ACC-020,report_error,P2,Dashboard not loading,2026-09-25 18:43:10,2026-09-26 10:01:54,0,15.3,24,0,,,0
-T00394,ACC-042,training,P4,How to use route planning,2026-09-25 20:09:45,2026-09-29 04:09:54,0,80.0,120,0,,,0
-T00395,ACC-037,configuration,P2,Territory mapping wrong,2026-09-26 03:42:29,2026-09-26 10:22:36,0,6.7,24,0,,,0
-T00396,ACC-041,report_error,P4,Report export fails,2026-09-26 04:26:12,2026-10-02 04:49:19,0,144.4,120,1,,,0
-T00397,ACC-020,billing,P3,Invoice seat count query,2026-09-26 11:58:41,2026-09-28 04:34:05,0,40.6,72,0,,,0
-T00398,ACC-014,data_sync,P1,Orders not syncing from mobile,2026-09-26 18:25:05,2026-09-27 01:24:48,0,7.0,8,0,,,0
-T00399,ACC-008,report_error,P3,Report export fails,2026-09-26 20:36:00,2026-09-28 18:56:09,0,46.3,72,0,,,0
-T00400,ACC-014,login_access,P3,Password reset not received,2026-09-27 02:47:23,2026-09-30 17:37:25,0,86.8,72,1,,,0
-T00401,ACC-008,data_sync,P3,Outlet master not updated,2026-09-27 03:46:55,2026-09-30 18:53:44,0,87.1,72,1,,,0
-T00402,ACC-032,data_sync,P3,Outlet master not updated,2026-09-27 13:34:58,2026-09-28 18:23:13,0,28.8,72,0,,,0
-T00403,ACC-019,billing,P3,Add more licences,2026-09-27 17:38:00,2026-10-02 10:44:03,0,113.1,72,1,,,0
-T00404,ACC-004,login_access,P3,New user not activated,2026-09-27 19:50:36,2026-09-29 13:01:50,0,41.2,72,0,,,0
-T00405,ACC-031,configuration,P4,Need new price list configured,2026-09-27 20:19:43,2026-09-29 14:36:50,0,42.3,120,0,,,0
-T00406,ACC-005,data_sync,P4,Offline data lost,2026-09-27 23:39:38,2026-10-01 08:10:24,0,80.5,120,0,,,0
-T00407,ACC-039,training,P2,How to use route planning,2026-09-28 19:35:41,2026-09-29 13:09:00,0,17.6,24,0,,,0
-T00408,ACC-039,data_sync,P3,Offline data lost,2026-09-28 21:54:30,2026-10-02 09:19:28,0,83.4,72,1,,,0
-T00409,ACC-038,billing,P3,Renewal quote request,2026-09-29 06:18:08,2026-10-03 07:10:22,0,96.9,72,1,,,0
-T00410,ACC-040,login_access,P4,New user not activated,2026-09-29 07:13:36,2026-10-04 19:00:41,0,131.8,120,1,,,0
-T00411,ACC-008,configuration,P3,Need new price list configured,2026-09-29 09:23:45,2026-10-02 10:57:44,0,73.6,72,1,,,0
-T00412,ACC-033,report_error,P2,Dashboard not loading,2026-09-29 11:50:08,2026-09-30 09:57:26,0,22.1,24,0,,,0
-T00413,ACC-027,data_sync,P3,Outlet master not updated,2026-09-29 23:00:51,2026-10-01 15:26:39,0,40.4,72,0,,,0
-T00414,ACC-035,data_sync,P4,Offline data lost,2026-09-30 02:01:33,2026-10-01 01:18:46,0,23.3,120,0,,,0
-T00415,ACC-030,training,P3,Training needed for new reps,2026-09-30 12:24:55,2026-10-02 14:00:18,0,49.6,72,0,,,0
-T00416,ACC-040,login_access,P4,Rep cannot log in,2026-09-30 12:35:15,2026-10-03 17:19:03,0,76.7,120,0,,,0
-T00417,ACC-022,login_access,P3,Rep cannot log in,2026-09-30 15:38:21,2026-10-03 11:48:44,0,68.2,72,0,,,0
-T00418,ACC-047,data_sync,P4,Outlet master not updated,2026-10-01 00:05:21,2026-10-10 18:00:47,0,233.9,120,1,,,0
-T00419,ACC-033,configuration,P3,Scheme setup help,2026-10-01 02:46:53,2026-10-02 10:08:47,0,31.4,72,0,,,0
-T00420,ACC-018,training,P3,How to use route planning,2026-10-01 03:05:31,2026-10-06 13:43:57,0,130.6,72,1,,,0
-T00421,ACC-004,configuration,P3,Need new price list configured,2026-10-01 11:39:15,2026-10-04 10:28:04,0,70.8,72,0,,,0
-T00422,ACC-040,login_access,P4,New user not activated,2026-10-01 11:47:08,2026-10-04 07:39:04,0,67.9,120,0,,,0
-T00423,ACC-038,training,P2,How to use route planning,2026-10-01 16:25:24,2026-10-02 03:30:15,0,11.1,24,0,,,0
-T00424,ACC-031,login_access,P3,Password reset not received,2026-10-02 05:06:51,2026-10-05 22:20:20,0,89.2,72,1,,,0
-T00425,ACC-028,billing,P3,Renewal quote request,2026-10-02 15:03:35,2026-10-04 03:44:20,0,36.7,72,0,,,0
-T00426,ACC-015,configuration,P4,Territory mapping wrong,2026-10-02 17:40:42,2026-10-06 15:31:40,0,93.8,120,0,,,0
-T00427,ACC-036,data_sync,P3,Orders not syncing from mobile,2026-10-02 19:27:14,2026-10-09 16:27:24,0,165.0,72,1,,,0
-T00428,ACC-014,login_access,P4,Password reset not received,2026-10-03 07:00:52,2026-10-07 04:21:27,0,93.3,120,0,,,0
-T00429,ACC-035,report_error,P3,Report export fails,2026-10-03 10:27:40,2026-10-04 12:03:44,0,25.6,72,0,,,0
-T00430,ACC-014,training,P1,Supervisor app walkthrough,2026-10-03 10:46:54,2026-10-03 13:35:57,0,2.8,8,0,,,0
-T00431,ACC-033,login_access,P1,Rep cannot log in,2026-10-03 12:58:15,2026-10-03 17:12:12,0,4.2,8,0,,,0
-T00432,ACC-041,training,P3,Training needed for new reps,2026-10-03 15:51:34,2026-10-04 23:13:22,0,31.4,72,0,,,0
-T00433,ACC-004,data_sync,P3,Orders not syncing from mobile,2026-10-03 16:33:01,2026-10-05 22:02:56,0,53.5,72,0,,,0
-T00434,ACC-027,data_sync,P2,Outlet master not updated,2026-10-04 00:38:44,2026-10-04 13:57:46,0,13.3,24,0,,,0
-T00435,ACC-037,report_error,P4,Report export fails,2026-10-04 02:14:32,2026-10-07 06:31:40,0,76.3,120,0,,,0
-T00436,ACC-021,configuration,P3,Scheme setup help,2026-10-04 04:53:15,2026-10-05 18:11:51,0,37.3,72,0,,,0
-T00437,ACC-014,data_sync,P3,Offline data lost,2026-10-04 10:55:16,2026-10-06 03:47:16,0,40.9,72,0,,,0
-T00438,ACC-014,training,P2,Supervisor app walkthrough,2026-10-04 12:17:23,2026-10-04 23:52:08,0,11.6,24,0,,,0
-T00439,ACC-047,report_error,P4,Report export fails,2026-10-04 12:42:26,2026-10-06 10:01:01,0,45.3,120,0,,,0
-T00440,ACC-021,data_sync,P4,Outlet master not updated,2026-10-04 13:22:36,,1,1138.6,120,1,>14d,,0
-T00441,ACC-022,configuration,P3,Territory mapping wrong,2026-10-04 14:07:58,2026-10-07 03:40:22,0,61.5,72,0,,,0
-T00442,ACC-043,report_error,P4,Report export fails,2026-10-04 15:47:48,2026-10-06 23:09:38,0,55.4,120,0,,,0
-T00443,ACC-033,login_access,P3,Password reset not received,2026-10-04 18:11:01,2026-10-22 08:15:35,0,422.1,72,1,,,0
-T00444,ACC-021,billing,P2,Invoice seat count query,2026-10-04 23:50:15,2026-10-06 02:31:23,0,26.7,24,1,,,0
-T00445,ACC-020,login_access,P1,Password reset not received,2026-10-05 01:19:14,2026-10-05 03:54:43,0,2.6,8,0,,,0
-T00446,ACC-035,data_sync,P3,Orders not syncing from mobile,2026-10-05 01:54:32,2026-10-06 20:37:31,0,42.7,72,0,,,0
-T00447,ACC-021,report_error,P3,Sales report shows wrong totals,2026-10-05 04:01:15,2026-10-08 06:36:02,0,74.6,72,1,,,0
-T00448,ACC-005,configuration,P3,Scheme setup help,2026-10-05 10:53:04,2026-10-07 08:22:38,0,45.5,72,0,,,0
-T00449,ACC-041,training,P3,Supervisor app walkthrough,2026-10-05 13:09:00,2026-10-08 14:28:47,0,73.3,72,1,,,0
-T00450,ACC-027,report_error,P2,Report export fails,2026-10-05 13:45:13,2026-10-06 19:48:36,0,30.1,24,1,,,0
-T00451,ACC-014,training,P3,Supervisor app walkthrough,2026-10-05 23:47:26,2026-10-08 16:21:19,0,64.6,72,0,,,0
-T00452,ACC-031,data_sync,P4,Outlet master not updated,2026-10-07 06:49:37,2026-10-10 04:05:10,0,69.3,120,0,,,0
-T00453,ACC-019,data_sync,P3,Orders not syncing from mobile,2026-10-08 06:57:55,2026-10-10 03:47:15,0,44.8,72,0,,,0
-T00454,ACC-014,login_access,P2,Rep cannot log in,2026-10-08 07:27:14,2026-10-08 18:15:18,0,10.8,24,0,,,0
-T00455,ACC-029,data_sync,P4,Offline data lost,2026-10-08 12:07:28,2026-11-02 19:39:46,0,607.5,120,1,,,0
-T00456,ACC-039,login_access,P3,New user not activated,2026-10-08 13:05:46,2026-10-10 14:28:39,0,49.4,72,0,,,0
-T00457,ACC-029,report_error,P4,Report export fails,2026-10-09 02:33:21,2026-10-10 07:28:53,0,28.9,120,0,,,0
-T00458,ACC-043,report_error,P3,Sales report shows wrong totals,2026-10-09 05:09:46,2026-10-11 08:36:37,0,51.4,72,0,,,0
-T00459,ACC-027,data_sync,P2,Outlet master not updated,2026-10-09 05:45:08,2026-10-09 19:40:44,0,13.9,24,0,,,0
-T00460,ACC-009,training,P2,Training needed for new reps,2026-10-09 06:02:37,2026-10-10 05:24:38,0,23.4,24,0,,,0
-T00461,ACC-040,login_access,P2,Rep cannot log in,2026-10-09 11:41:22,2026-10-10 03:25:51,0,15.7,24,0,,,0
-T00462,ACC-026,login_access,P2,Rep cannot log in,2026-10-09 15:49:59,2026-10-10 07:10:53,0,15.3,24,0,,,0
-T00463,ACC-040,billing,P4,Renewal quote request,2026-10-09 19:06:55,2026-10-12 18:10:25,0,71.1,120,0,,,0
-T00464,ACC-012,report_error,P4,Dashboard not loading,2026-10-09 21:14:20,2026-10-11 08:55:30,0,35.7,120,0,,,0
-T00465,ACC-008,configuration,P3,Need new price list configured,2026-10-10 03:12:23,2026-10-11 17:41:28,0,38.5,72,0,,,0
-T00466,ACC-001,billing,P4,Renewal quote request,2026-10-10 06:34:06,2026-10-12 22:23:19,0,63.8,120,0,,,0
-T00467,ACC-046,configuration,P2,Scheme setup help,2026-10-10 17:56:18,2026-10-11 02:26:50,0,8.5,24,0,,,0
-T00468,ACC-039,report_error,P3,Sales report shows wrong totals,2026-10-10 18:55:18,2026-10-12 07:33:29,0,36.6,72,0,,,0
-T00469,ACC-032,training,P2,Training needed for new reps,2026-10-11 10:30:44,2026-10-11 17:42:37,0,7.2,24,0,,,0
-T00470,ACC-014,configuration,P3,Territory mapping wrong,2026-10-11 16:52:40,2026-10-13 08:16:02,0,39.4,72,0,,,0
-T00471,ACC-024,data_sync,P3,Outlet master not updated,2026-10-11 20:05:41,2026-10-12 21:11:46,0,25.1,72,0,,,0
-T00472,ACC-034,configuration,P4,Need new price list configured,2026-10-12 00:19:40,2026-10-18 02:11:38,0,145.9,120,1,,,0
-T00473,ACC-009,data_sync,P2,Offline data lost,2026-10-12 02:37:24,2026-10-13 17:22:01,0,38.7,24,1,,,0
-T00474,ACC-040,configuration,P4,Need new price list configured,2026-10-12 04:44:00,2026-10-17 08:20:15,0,123.6,120,1,,,0
-T00475,ACC-038,report_error,P4,Sales report shows wrong totals,2026-10-12 06:48:52,2026-10-13 05:49:34,0,23.0,120,0,,,0
-T00476,ACC-001,report_error,P3,Sales report shows wrong totals,2026-10-12 13:20:08,2026-10-13 16:31:29,0,27.2,72,0,,,0
-T00477,ACC-037,login_access,P4,Rep cannot log in,2026-10-12 19:45:59,2026-10-15 01:22:32,0,53.6,120,0,,,0
-T00478,ACC-047,billing,P3,Add more licences,2026-10-12 21:11:28,2026-10-16 07:58:10,0,82.8,72,1,,,0
-T00479,ACC-001,training,P4,Training needed for new reps,2026-10-12 21:44:31,2026-10-15 04:37:16,0,54.9,120,0,,,0
-T00480,ACC-040,login_access,P3,Rep cannot log in,2026-10-12 21:57:15,2026-10-14 10:41:09,0,36.7,72,0,,,0
-T00481,ACC-047,data_sync,P2,Outlet master not updated,2026-10-13 00:20:35,2026-10-14 11:53:17,0,35.5,24,1,,,0
-T00482,ACC-021,data_sync,P4,Orders not syncing from mobile,2026-10-13 03:59:28,2026-10-16 13:13:35,0,81.2,120,0,,,0
-T00483,ACC-014,configuration,P3,Scheme setup help,2026-10-13 10:23:28,2026-10-17 16:47:43,0,102.4,72,1,,,0
-T00484,ACC-010,billing,P3,Add more licences,2026-10-13 15:17:14,2026-10-14 21:54:15,0,30.6,72,0,,,0
-T00485,ACC-041,data_sync,P2,Offline data lost,2026-10-13 20:35:01,2026-10-14 12:59:27,0,16.4,24,0,,,0
-T00486,ACC-026,billing,P3,Add more licences,2026-10-14 12:53:25,2026-10-15 17:29:49,0,28.6,72,0,,,0
-T00487,ACC-033,configuration,P3,Need new price list configured,2026-10-14 13:34:29,2026-10-19 21:25:53,0,127.9,72,1,,,0
-T00488,ACC-037,training,P4,Training needed for new reps,2026-10-14 14:41:14,2026-10-22 04:09:28,0,181.5,120,1,,,0
-T00489,ACC-004,training,P3,Supervisor app walkthrough,2026-10-14 19:18:59,2026-11-08 13:03:31,0,593.7,72,1,,,0
-T00490,ACC-028,configuration,P3,Territory mapping wrong,2026-10-14 21:35:40,2026-10-16 22:59:02,0,49.4,72,0,,,0
-T00491,ACC-014,data_sync,P3,Offline data lost,2026-10-15 05:24:08,2026-10-18 19:12:36,0,85.8,72,1,,,0
-T00492,ACC-013,login_access,P1,Password reset not received,2026-10-15 06:20:43,2026-10-15 09:01:41,0,2.7,8,0,,,0
-T00493,ACC-028,report_error,P3,Report export fails,2026-10-15 11:18:15,2026-10-16 18:43:44,0,31.4,72,0,,,0
-T00494,ACC-016,training,P4,Training needed for new reps,2026-10-15 16:51:38,2026-10-17 01:37:56,0,32.8,120,0,,,0
-T00495,ACC-026,data_sync,P4,Orders not syncing from mobile,2026-10-15 17:11:54,2026-10-18 00:17:54,0,55.1,120,0,,,0
-T00496,ACC-022,configuration,P3,Territory mapping wrong,2026-10-15 20:03:22,2026-10-27 23:00:56,0,291.0,72,1,,,0
-T00497,ACC-008,billing,P3,Renewal quote request,2026-10-15 20:04:40,2026-11-05 20:17:51,0,504.2,72,1,,,0
-T00498,ACC-028,report_error,P4,Dashboard not loading,2026-10-15 23:41:37,2026-11-05 23:04:14,0,503.4,120,1,,,0
-T00499,ACC-031,configuration,P4,Territory mapping wrong,2026-10-16 02:57:54,2026-10-22 20:30:33,0,161.5,120,1,,,0
-T00500,ACC-010,login_access,P4,Password reset not received,2026-10-16 03:27:37,2026-10-22 00:21:41,0,140.9,120,1,,,0
-T00501,ACC-006,report_error,P1,Sales report shows wrong totals,2026-10-16 05:22:31,2026-10-16 07:31:07,0,2.1,8,0,,,0
-T00502,ACC-046,training,P2,How to use route planning,2026-10-16 14:12:59,2026-10-16 20:38:55,0,6.4,24,0,,,0
-T00503,ACC-031,report_error,P3,Sales report shows wrong totals,2026-10-16 18:06:10,2026-10-17 14:38:47,0,20.5,72,0,,,0
-T00504,ACC-043,login_access,P3,Password reset not received,2026-10-16 23:17:39,2026-10-20 13:26:12,0,86.1,72,1,,,0
-T00505,ACC-008,training,P3,Supervisor app walkthrough,2026-10-16 23:30:56,2026-10-17 17:47:12,0,18.3,72,0,,,0
-T00506,ACC-040,configuration,P1,Need new price list configured,2026-10-17 00:12:52,2026-10-17 02:14:59,0,2.0,8,0,,,0
-T00507,ACC-023,configuration,P3,Scheme setup help,2026-10-17 07:41:32,2026-10-19 00:54:41,0,41.2,72,0,,,0
-T00508,ACC-037,data_sync,P1,Offline data lost,2026-10-18 01:55:16,2026-10-19 15:36:29,0,37.7,8,1,,,0
-T00509,ACC-035,report_error,P3,Dashboard not loading,2026-10-18 11:56:02,2026-10-20 17:23:56,0,53.5,72,0,,,0
-T00510,ACC-006,report_error,P4,Dashboard not loading,2026-10-18 12:28:06,2026-10-20 20:04:06,0,55.6,120,0,,,0
-T00511,ACC-043,login_access,P4,Rep cannot log in,2026-10-18 13:39:38,2026-10-21 20:20:11,0,78.7,120,0,,,0
-T00512,ACC-031,login_access,P3,Rep cannot log in,2026-10-19 01:32:06,2026-10-22 01:03:42,0,71.5,72,0,,,0
-T00513,ACC-046,training,P3,Supervisor app walkthrough,2026-10-19 06:26:46,2026-10-20 22:03:58,0,39.6,72,0,,,0
-T00514,ACC-014,billing,P2,Add more licences,2026-10-19 09:19:23,2026-10-22 06:16:18,0,68.9,24,1,,,0
-T00515,ACC-021,billing,P3,Add more licences,2026-10-19 10:52:06,2026-10-20 17:59:44,0,31.1,72,0,,,0
-T00516,ACC-024,billing,P2,Invoice seat count query,2026-10-19 14:27:19,2026-10-20 09:23:37,0,18.9,24,0,,,0
-T00517,ACC-001,login_access,P4,Rep cannot log in,2026-10-19 19:28:04,2026-10-22 21:10:47,0,73.7,120,0,,,0
-T00518,ACC-027,billing,P4,Invoice seat count query,2026-10-20 02:15:10,2026-10-25 07:57:53,0,125.7,120,1,,,0
-T00519,ACC-009,configuration,P4,Scheme setup help,2026-10-20 06:56:33,2026-11-06 22:19:17,0,423.4,120,1,,,0
-T00520,ACC-005,billing,P3,Add more licences,2026-10-20 08:26:21,2026-10-21 17:19:00,0,32.9,72,0,,,0
-T00521,ACC-022,login_access,P3,New user not activated,2026-10-20 13:11:30,2026-10-21 11:42:16,0,22.5,72,0,,,0
-T00522,ACC-020,configuration,P4,Territory mapping wrong,2026-10-21 01:48:02,2026-10-27 11:45:27,0,154.0,120,1,,,0
-T00523,ACC-022,training,P3,Training needed for new reps,2026-10-21 20:37:54,2026-10-22 18:28:11,0,21.8,72,0,,,0
-T00524,ACC-033,report_error,P2,Dashboard not loading,2026-10-22 02:47:55,2026-10-31 08:07:18,0,221.3,24,1,,,0
-T00525,ACC-028,report_error,P3,Report export fails,2026-10-22 03:04:56,2026-10-23 12:52:34,0,33.8,72,0,,,0
-T00526,ACC-010,login_access,P2,New user not activated,2026-10-22 18:04:51,2026-10-23 12:59:55,0,18.9,24,0,,,0
-T00527,ACC-040,report_error,P2,Sales report shows wrong totals,2026-10-22 18:58:54,2026-10-23 18:09:30,0,23.2,24,0,,,0
-T00528,ACC-004,data_sync,P3,Offline data lost,2026-10-22 22:51:38,2026-10-24 05:21:06,0,30.5,72,0,,,0
-T00529,ACC-042,data_sync,P2,Orders not syncing from mobile,2026-10-22 23:04:49,2026-10-23 06:12:11,0,7.1,24,0,,,0
-T00530,ACC-009,data_sync,P3,Outlet master not updated,2026-10-23 02:32:59,2026-10-24 03:40:07,0,25.1,72,0,,,0
-T00531,ACC-026,report_error,P3,Report export fails,2026-10-23 05:27:17,2026-10-25 21:32:44,0,64.1,72,0,,,0
-T00532,ACC-034,configuration,P3,Territory mapping wrong,2026-10-23 06:58:49,2026-10-25 08:50:42,0,49.9,72,0,,,0
-T00533,ACC-009,data_sync,P2,Orders not syncing from mobile,2026-10-23 12:19:11,2026-10-25 04:52:53,0,40.6,24,1,,,0
-T00534,ACC-048,login_access,P3,Password reset not received,2026-10-23 14:56:56,2026-10-24 22:49:33,0,31.9,72,0,,,0
-T00535,ACC-042,billing,P3,Invoice seat count query,2026-10-23 18:31:15,2026-10-26 20:27:42,0,73.9,72,1,,,0
-T00536,ACC-004,training,P3,Training needed for new reps,2026-10-23 23:39:56,2026-10-25 09:32:18,0,33.9,72,0,,,0
-T00537,ACC-022,report_error,P2,Sales report shows wrong totals,2026-10-24 05:41:50,2026-10-25 06:08:09,0,24.4,24,1,,,0
-T00538,ACC-032,data_sync,P4,Orders not syncing from mobile,2026-10-24 06:14:04,2026-10-25 08:57:13,0,26.7,120,0,,,0
-T00539,ACC-027,data_sync,P2,Offline data lost,2026-10-24 07:33:38,2026-10-24 13:38:09,0,6.1,24,0,,,0
-T00540,ACC-013,training,P3,Training needed for new reps,2026-10-24 07:42:12,2026-10-26 20:03:00,0,60.3,72,0,,,0
-T00541,ACC-014,data_sync,P4,Orders not syncing from mobile,2026-10-24 14:39:14,2026-10-29 10:19:07,0,115.7,120,0,,,0
-T00542,ACC-039,login_access,P3,Password reset not received,2026-10-24 19:05:46,2026-10-25 09:03:48,0,14.0,72,0,,,0
-T00543,ACC-009,configuration,P4,Scheme setup help,2026-10-24 20:36:07,2026-10-27 17:47:38,0,69.2,120,0,,,0
-T00544,ACC-028,data_sync,P4,Offline data lost,2026-10-25 06:39:46,2026-11-03 03:00:00,0,212.3,120,1,,,0
-T00545,ACC-033,data_sync,P4,Outlet master not updated,2026-10-25 10:29:36,2026-10-27 14:03:37,0,51.6,120,0,,,0
-T00546,ACC-029,data_sync,P1,Outlet master not updated,2026-10-25 21:08:19,2026-10-27 22:33:17,0,49.4,8,1,,,0
-T00547,ACC-031,configuration,P3,Need new price list configured,2026-10-25 22:11:34,2026-10-27 03:38:03,0,29.4,72,0,,,0
-T00548,ACC-014,configuration,P4,Territory mapping wrong,2026-10-26 03:36:22,2026-10-26 17:36:52,0,14.0,120,0,,,0
-T00549,ACC-033,data_sync,P3,Outlet master not updated,2026-10-26 20:07:12,,1,603.9,72,1,>14d,Account health Red,1
-T00550,ACC-041,billing,P4,Invoice seat count query,2026-10-26 21:49:58,2026-10-28 23:55:22,0,50.1,120,0,,,0
-T00551,ACC-035,login_access,P4,Password reset not received,2026-10-26 23:51:30,2026-10-31 06:45:00,0,102.9,120,0,,,0
-T00552,ACC-032,configuration,P3,Territory mapping wrong,2026-10-27 02:41:39,2026-10-29 10:25:48,0,55.7,72,0,,,0
-T00553,ACC-040,configuration,P3,Need new price list configured,2026-10-27 03:50:35,2026-11-06 14:17:54,0,250.5,72,1,,,0
-T00554,ACC-020,login_access,P4,Password reset not received,2026-10-27 05:17:15,2026-10-28 14:02:10,0,32.7,120,0,,,0
-T00555,ACC-010,training,P4,Supervisor app walkthrough,2026-10-27 06:50:19,2026-11-14 23:24:27,0,448.6,120,1,,,0
-T00556,ACC-005,login_access,P4,Rep cannot log in,2026-10-27 10:42:37,2026-10-29 11:13:02,0,48.5,120,0,,,0
-T00557,ACC-021,configuration,P1,Scheme setup help,2026-10-27 12:37:14,2026-10-27 22:47:25,0,10.2,8,1,,,0
-T00558,ACC-040,configuration,P2,Territory mapping wrong,2026-10-27 14:43:59,2026-10-27 22:27:56,0,7.7,24,0,,,0
-T00559,ACC-031,configuration,P3,Need new price list configured,2026-10-27 15:34:37,2026-10-31 15:11:22,0,95.6,72,1,,,0
-T00560,ACC-010,login_access,P4,New user not activated,2026-10-27 16:17:35,2026-10-29 15:25:39,0,47.1,120,0,,,0
-T00561,ACC-024,login_access,P4,New user not activated,2026-10-28 00:36:55,2026-10-31 19:20:54,0,90.7,120,0,,,0
-T00562,ACC-031,training,P3,Supervisor app walkthrough,2026-10-28 10:00:34,2026-10-29 22:45:22,0,36.7,72,0,,,0
-T00563,ACC-043,login_access,P1,Password reset not received,2026-10-28 13:05:00,2026-10-28 15:14:07,0,2.2,8,0,,,0
-T00564,ACC-026,report_error,P2,Dashboard not loading,2026-10-28 15:41:32,2026-10-29 01:04:22,0,9.4,24,0,,,0
-T00565,ACC-028,billing,P4,Invoice seat count query,2026-10-28 19:01:39,2026-11-09 02:41:16,0,271.7,120,1,,,0
-T00566,ACC-016,training,P3,How to use route planning,2026-10-29 04:10:41,2026-10-30 03:06:48,0,22.9,72,0,,,0
-T00567,ACC-008,training,P3,Training needed for new reps,2026-10-29 10:26:52,2026-10-30 07:57:15,0,21.5,72,0,,,0
-T00568,ACC-034,login_access,P3,Password reset not received,2026-10-29 13:29:43,2026-11-08 23:51:27,0,250.4,72,1,,,0
-T00569,ACC-013,configuration,P3,Territory mapping wrong,2026-10-30 19:05:58,2026-11-01 07:02:36,0,35.9,72,0,,,0
-T00570,ACC-009,data_sync,P2,Offline data lost,2026-10-30 23:36:15,2026-10-31 16:08:55,0,16.5,24,0,,,0
-T00571,ACC-027,report_error,P2,Dashboard not loading,2026-10-31 16:39:20,2026-10-31 22:13:27,0,5.6,24,0,,,0
-T00572,ACC-032,login_access,P2,Rep cannot log in,2026-10-31 18:07:48,2026-10-31 22:02:04,0,3.9,24,0,,,0
-T00573,ACC-014,report_error,P3,Dashboard not loading,2026-10-31 22:03:13,2026-11-10 12:40:08,0,230.6,72,1,,,0
-T00574,ACC-005,training,P2,Supervisor app walkthrough,2026-11-01 04:56:06,2026-11-01 19:06:12,0,14.2,24,0,,,0
-T00575,ACC-027,login_access,P3,Rep cannot log in,2026-11-01 14:39:04,2026-11-03 15:52:45,0,49.2,72,0,,,0
-T00576,ACC-040,data_sync,P4,Offline data lost,2026-11-01 20:06:04,2026-11-05 10:20:39,0,86.2,120,0,,,0
-T00577,ACC-031,login_access,P3,Rep cannot log in,2026-11-02 00:48:13,2026-11-04 14:24:57,0,61.6,72,0,,,0
-T00578,ACC-041,billing,P1,Add more licences,2026-11-02 04:59:25,2026-11-02 06:47:25,0,1.8,8,0,,,0
-T00579,ACC-031,training,P3,Training needed for new reps,2026-11-02 05:25:05,2026-11-08 00:53:59,0,139.5,72,1,,,0
-T00580,ACC-012,configuration,P3,Territory mapping wrong,2026-11-02 06:54:27,2026-11-04 10:58:02,0,52.1,72,0,,,0
-T00581,ACC-047,login_access,P4,New user not activated,2026-11-02 14:18:54,2026-11-04 02:16:10,0,36.0,120,0,,,0
-T00582,ACC-002,report_error,P3,Sales report shows wrong totals,2026-11-02 18:13:01,2026-11-05 03:02:23,0,56.8,72,0,,,0
-T00583,ACC-033,training,P1,How to use route planning,2026-11-02 19:30:32,2026-11-02 22:03:44,0,2.6,8,0,,,0
-T00584,ACC-045,configuration,P3,Scheme setup help,2026-11-02 20:45:07,2026-11-08 22:23:09,0,145.6,72,1,,,0
-T00585,ACC-014,configuration,P1,Scheme setup help,2026-11-02 22:12:31,2026-11-03 03:18:57,0,5.1,8,0,,,0
-T00586,ACC-024,report_error,P2,Report export fails,2026-11-03 06:44:29,2026-11-03 20:55:00,0,14.2,24,0,,,0
-T00587,ACC-026,configuration,P2,Scheme setup help,2026-11-03 14:03:09,2026-11-04 01:06:19,0,11.1,24,0,,,0
-T00588,ACC-014,configuration,P3,Scheme setup help,2026-11-03 14:48:24,2026-11-05 11:30:06,0,44.7,72,0,,,0
-T00589,ACC-025,report_error,P2,Report export fails,2026-11-03 16:51:37,2026-11-03 22:13:52,0,5.4,24,0,,,0
-T00590,ACC-033,data_sync,P2,Orders not syncing from mobile,2026-11-03 19:06:54,2026-11-04 00:58:27,0,5.9,24,0,,,0
-T00591,ACC-010,training,P4,Training needed for new reps,2026-11-03 19:36:50,2026-11-08 22:09:48,0,122.5,120,1,,,0
-T00592,ACC-025,training,P2,Training needed for new reps,2026-11-03 20:11:29,2026-11-04 00:33:02,0,4.4,24,0,,,0
-T00593,ACC-033,data_sync,P2,Orders not syncing from mobile,2026-11-04 08:10:45,2026-11-07 08:01:07,0,71.8,24,1,,,0
-T00594,ACC-040,configuration,P3,Scheme setup help,2026-11-04 11:48:14,2026-11-06 09:59:37,0,46.2,72,0,,,0
-T00595,ACC-038,training,P3,Training needed for new reps,2026-11-04 13:48:15,2026-11-05 21:37:36,0,31.8,72,0,,,0
-T00596,ACC-009,billing,P4,Renewal quote request,2026-11-04 17:03:17,2026-11-08 01:19:14,0,80.3,120,0,,,0
-T00597,ACC-044,data_sync,P3,Offline data lost,2026-11-04 20:04:49,2026-11-07 10:51:43,0,62.8,72,0,,,0
-T00598,ACC-001,data_sync,P2,Outlet master not updated,2026-11-04 22:33:38,2026-11-05 13:19:32,0,14.8,24,0,,,0
-T00599,ACC-041,billing,P2,Renewal quote request,2026-11-04 22:37:47,2026-11-05 08:57:17,0,10.3,24,0,,,0
-T00600,ACC-021,login_access,P3,Password reset not received,2026-11-05 01:40:28,2026-11-18 11:07:04,0,321.4,72,1,,,0
-T00601,ACC-033,configuration,P4,Need new price list configured,2026-11-05 05:08:10,2026-11-10 19:31:05,0,134.4,120,1,,,0
-T00602,ACC-031,configuration,P3,Scheme setup help,2026-11-05 07:23:28,2026-11-06 01:55:17,0,18.5,72,0,,,0
-T00603,ACC-030,billing,P3,Invoice seat count query,2026-11-05 09:59:50,2026-11-06 11:29:31,0,25.5,72,0,,,0
-T00604,ACC-021,report_error,P2,Dashboard not loading,2026-11-05 23:27:28,2026-11-07 05:39:41,0,30.2,24,1,,,0
-T00605,ACC-029,report_error,P4,Sales report shows wrong totals,2026-11-06 03:56:44,2026-11-08 18:56:17,0,63.0,120,0,,,0
-T00606,ACC-033,data_sync,P2,Outlet master not updated,2026-11-06 05:12:52,2026-11-06 19:49:27,0,14.6,24,0,,,0
-T00607,ACC-014,training,P2,Supervisor app walkthrough,2026-11-06 05:14:11,2026-11-06 11:56:39,0,6.7,24,0,,,0
-T00608,ACC-047,report_error,P4,Report export fails,2026-11-06 06:44:38,2026-11-13 06:41:03,0,167.9,120,1,,,0
-T00609,ACC-021,report_error,P3,Sales report shows wrong totals,2026-11-06 08:12:51,2026-11-06 20:23:59,0,12.2,72,0,,,0
-T00610,ACC-029,report_error,P4,Report export fails,2026-11-06 13:07:57,,1,346.9,120,1,>14d,Account health Red,1
-T00611,ACC-010,login_access,P4,Password reset not received,2026-11-06 13:50:34,,1,346.2,120,1,>14d,,0
-T00612,ACC-040,configuration,P2,Scheme setup help,2026-11-06 16:56:12,2026-11-07 03:16:35,0,10.3,24,0,,,0
-T00613,ACC-044,report_error,P2,Report export fails,2026-11-06 18:48:14,2026-11-07 06:06:21,0,11.3,24,0,,,0
-T00614,ACC-018,login_access,P2,New user not activated,2026-11-07 01:41:59,2026-11-07 05:21:56,0,3.7,24,0,,,0
-T00615,ACC-040,training,P3,Training needed for new reps,2026-11-07 04:01:20,2026-11-09 20:42:12,0,64.7,72,0,,,0
-T00616,ACC-041,login_access,P2,New user not activated,2026-11-07 04:37:46,2026-11-07 08:18:57,0,3.7,24,0,,,0
-T00617,ACC-025,training,P2,How to use route planning,2026-11-07 05:03:38,2026-11-13 12:15:46,0,151.2,24,1,,,0
-T00618,ACC-033,data_sync,P3,Outlet master not updated,2026-11-07 11:03:00,2026-11-08 04:30:42,0,17.5,72,0,,,0
-T00619,ACC-047,data_sync,P2,Orders not syncing from mobile,2026-11-07 16:30:25,2026-11-08 09:26:44,0,16.9,24,0,,,0
-T00620,ACC-041,configuration,P4,Scheme setup help,2026-11-07 20:51:01,2026-11-11 19:20:55,0,94.5,120,0,,,0
-T00621,ACC-008,configuration,P2,Scheme setup help,2026-11-07 22:48:51,2026-11-09 03:21:22,0,28.5,24,1,,,0
-T00622,ACC-040,login_access,P3,New user not activated,2026-11-08 01:11:21,2026-11-12 09:16:35,0,104.1,72,1,,,0
-T00623,ACC-017,data_sync,P4,Outlet master not updated,2026-11-08 06:33:22,2026-11-13 07:19:23,0,120.8,120,1,,,0
-T00624,ACC-002,report_error,P3,Report export fails,2026-11-08 11:17:57,2026-11-10 03:38:58,0,40.4,72,0,,,0
-T00625,ACC-017,login_access,P3,Password reset not received,2026-11-08 17:23:06,2026-11-09 17:57:11,0,24.6,72,0,,,0
-T00626,ACC-017,data_sync,P1,Orders not syncing from mobile,2026-11-08 19:12:00,2026-11-08 20:41:09,0,1.5,8,0,,,0
-T00627,ACC-035,data_sync,P1,Offline data lost,2026-11-08 21:28:44,2026-11-09 07:12:51,0,9.7,8,1,,,0
-T00628,ACC-039,configuration,P3,Territory mapping wrong,2026-11-08 21:33:50,2026-11-10 20:50:18,0,47.3,72,0,,,0
-T00629,ACC-021,data_sync,P1,Offline data lost,2026-11-08 23:36:46,2026-11-09 23:43:48,0,24.1,8,1,,,0
-T00630,ACC-040,data_sync,P4,Orders not syncing from mobile,2026-11-08 23:49:51,2026-11-11 17:06:05,0,65.3,120,0,,,0
-T00631,ACC-037,report_error,P2,Dashboard not loading,2026-11-09 00:27:46,2026-11-09 06:56:44,0,6.5,24,0,,,0
-T00632,ACC-025,billing,P2,Renewal quote request,2026-11-09 07:01:57,2026-11-10 05:01:38,0,22.0,24,0,,,0
-T00633,ACC-014,configuration,P3,Need new price list configured,2026-11-09 11:18:23,2026-11-11 12:05:30,0,48.8,72,0,,,0
-T00634,ACC-009,billing,P2,Renewal quote request,2026-11-09 11:59:20,2026-11-09 23:00:53,0,11.0,24,0,,,0
-T00635,ACC-021,training,P2,How to use route planning,2026-11-09 14:27:39,2026-11-10 07:50:35,0,17.4,24,0,,,0
-T00636,ACC-017,login_access,P2,Rep cannot log in,2026-11-09 16:52:48,2026-11-10 12:34:42,0,19.7,24,0,,,0
-T00637,ACC-016,billing,P3,Renewal quote request,2026-11-09 17:18:23,2026-11-14 19:52:02,0,122.6,72,1,,,0
-T00638,ACC-041,data_sync,P1,Orders not syncing from mobile,2026-11-09 18:14:46,2026-11-10 09:07:17,0,14.9,8,1,,,0
-T00639,ACC-015,data_sync,P3,Offline data lost,2026-11-09 20:13:18,2026-11-11 03:45:09,0,31.5,72,0,,,0
-T00640,ACC-017,training,P3,Training needed for new reps,2026-11-09 20:28:00,2026-11-12 13:21:49,0,64.9,72,0,,,0
-T00641,ACC-031,configuration,P4,Need new price list configured,2026-11-09 23:56:03,2026-11-11 11:37:45,0,35.7,120,0,,,0
-T00642,ACC-019,report_error,P2,Dashboard not loading,2026-11-10 03:44:05,2026-11-11 16:41:53,0,37.0,24,1,,,0
-T00643,ACC-017,report_error,P3,Dashboard not loading,2026-11-10 08:36:48,2026-11-12 05:54:53,0,45.3,72,0,,,0
-T00644,ACC-005,report_error,P1,Sales report shows wrong totals,2026-11-10 12:24:35,2026-11-10 18:11:01,0,5.8,8,0,,,0
-T00645,ACC-011,training,P3,Supervisor app walkthrough,2026-11-10 15:35:53,,1,248.4,72,1,7-14d,,0
-T00646,ACC-047,data_sync,P1,Offline data lost,2026-11-10 16:10:10,2026-11-10 23:02:26,0,6.9,8,0,,,0
-T00647,ACC-012,training,P4,How to use route planning,2026-11-10 17:44:02,2026-11-12 05:17:47,0,35.6,120,0,,,0
-T00648,ACC-036,billing,P3,Renewal quote request,2026-11-11 04:40:24,2026-11-12 12:30:14,0,31.8,72,0,,,0
-T00649,ACC-009,data_sync,P3,Offline data lost,2026-11-11 05:24:19,2026-11-14 03:06:19,0,69.7,72,0,,,0
-T00650,ACC-013,billing,P2,Add more licences,2026-11-11 06:10:35,2026-11-12 05:23:05,0,23.2,24,0,,,0
-T00651,ACC-016,report_error,P1,Sales report shows wrong totals,2026-11-11 12:35:46,2026-11-11 19:34:12,0,7.0,8,0,,,0
-T00652,ACC-019,data_sync,P3,Offline data lost,2026-11-11 16:14:14,2026-11-15 00:03:53,0,79.8,72,1,,,0
-T00653,ACC-017,report_error,P4,Report export fails,2026-11-11 18:33:33,2026-11-18 04:20:26,0,153.8,120,1,,,0
-T00654,ACC-047,data_sync,P2,Orders not syncing from mobile,2026-11-11 18:43:10,2026-11-12 19:49:52,0,25.1,24,1,,,0
-T00655,ACC-008,login_access,P3,New user not activated,2026-11-11 20:34:11,2026-11-13 02:20:07,0,29.8,72,0,,,0
-T00656,ACC-021,login_access,P2,Password reset not received,2026-11-12 05:43:41,2026-11-12 15:28:56,0,9.8,24,0,,,0
-T00657,ACC-028,configuration,P3,Need new price list configured,2026-11-12 12:31:54,2026-11-13 20:40:55,0,32.2,72,0,,,0
-T00658,ACC-010,configuration,P3,Territory mapping wrong,2026-11-12 13:30:03,2026-11-18 23:09:16,0,153.7,72,1,,,0
-T00659,ACC-023,report_error,P2,Sales report shows wrong totals,2026-11-12 17:36:35,2026-11-13 11:29:47,0,17.9,24,0,,,0
-T00660,ACC-014,data_sync,P3,Outlet master not updated,2026-11-13 03:08:56,2026-11-14 12:14:58,0,33.1,72,0,,,0
-T00661,ACC-014,configuration,P4,Scheme setup help,2026-11-13 03:20:28,2026-11-16 02:42:51,0,71.4,120,0,,,0
-T00662,ACC-025,billing,P3,Invoice seat count query,2026-11-13 09:55:27,2026-11-14 21:18:58,0,35.4,72,0,,,0
-T00663,ACC-044,report_error,P2,Sales report shows wrong totals,2026-11-13 21:25:54,2026-11-14 17:25:08,0,20.0,24,0,,,0
-T00664,ACC-008,report_error,P3,Report export fails,2026-11-14 07:59:55,2026-11-15 11:02:18,0,27.0,72,0,,,0
-T00665,ACC-040,configuration,P2,Scheme setup help,2026-11-14 14:15:44,2026-11-15 05:44:02,0,15.5,24,0,,,0
-T00666,ACC-025,data_sync,P4,Offline data lost,2026-11-14 14:45:27,2026-11-15 05:19:51,0,14.6,120,0,,,0
-T00667,ACC-004,configuration,P2,Need new price list configured,2026-11-14 22:27:58,2026-11-15 04:36:45,0,6.1,24,0,,,0
-T00668,ACC-025,configuration,P4,Scheme setup help,2026-11-14 23:43:16,,1,144.3,120,1,3-7d,,0
-T00669,ACC-014,data_sync,P3,Offline data lost,2026-11-15 00:13:02,2026-11-16 10:58:21,0,34.8,72,0,,,0
-T00670,ACC-033,data_sync,P1,Offline data lost,2026-11-15 06:11:10,2026-11-15 14:14:21,0,8.1,8,1,,,0
-T00671,ACC-033,data_sync,P2,Offline data lost,2026-11-15 08:12:10,2026-11-16 09:20:35,0,25.1,24,1,,,0
-T00672,ACC-047,report_error,P1,Sales report shows wrong totals,2026-11-15 14:04:38,2026-11-15 17:55:14,0,3.8,8,0,,,0
-T00673,ACC-025,training,P1,Supervisor app walkthrough,2026-11-15 14:31:54,2026-11-15 22:19:59,0,7.8,8,0,,,0
-T00674,ACC-013,billing,P4,Add more licences,2026-11-15 15:30:27,2026-11-18 14:22:03,0,70.9,120,0,,,0
-T00675,ACC-048,training,P3,Supervisor app walkthrough,2026-11-15 23:58:06,2026-11-17 05:52:18,0,29.9,72,0,,,0
-T00676,ACC-024,training,P2,Training needed for new reps,2026-11-16 00:45:37,2026-11-16 10:09:55,0,9.4,24,0,,,0
-T00677,ACC-031,login_access,P3,Password reset not received,2026-11-16 03:40:45,2026-11-17 01:00:34,0,21.3,72,0,,,0
-T00678,ACC-033,data_sync,P4,Outlet master not updated,2026-11-16 06:34:15,2026-11-19 19:06:41,0,84.5,120,0,,,0
-T00679,ACC-031,report_error,P1,Sales report shows wrong totals,2026-11-16 10:40:06,2026-11-16 17:25:46,0,6.8,8,0,,,0
-T00680,ACC-028,configuration,P2,Need new price list configured,2026-11-16 11:12:33,2026-11-17 06:00:01,0,18.8,24,0,,,0
-T00681,ACC-015,login_access,P4,Rep cannot log in,2026-11-16 13:15:47,,1,106.7,120,0,3-7d,,0
-T00682,ACC-010,data_sync,P4,Orders not syncing from mobile,2026-11-16 14:56:00,2026-11-19 14:09:28,0,71.2,120,0,,,0
-T00683,ACC-040,billing,P2,Add more licences,2026-11-16 16:59:10,2026-11-18 00:19:12,0,31.3,24,1,,,0
-T00684,ACC-025,data_sync,P3,Offline data lost,2026-11-16 21:09:00,2026-11-18 01:08:19,0,28.0,72,0,,,0
-T00685,ACC-040,training,P2,Supervisor app walkthrough,2026-11-17 01:09:38,2026-11-17 06:26:44,0,5.3,24,0,,,0
-T00686,ACC-025,training,P3,Supervisor app walkthrough,2026-11-17 01:45:10,2026-11-17 22:11:35,0,20.4,72,0,,,0
-T00687,ACC-028,report_error,P3,Sales report shows wrong totals,2026-11-17 06:38:13,2026-11-19 01:07:59,0,42.5,72,0,,,0
-T00688,ACC-039,training,P4,How to use route planning,2026-11-17 06:42:44,2026-11-20 05:58:27,0,71.3,120,0,,,0
-T00689,ACC-032,billing,P2,Add more licences,2026-11-17 12:56:21,,1,83.1,24,1,3-7d,P2 SLA breached,1
-T00690,ACC-036,data_sync,P4,Outlet master not updated,2026-11-17 14:56:34,2026-11-18 19:53:29,0,28.9,120,0,,,0
-T00691,ACC-039,training,P3,Supervisor app walkthrough,2026-11-17 14:56:57,2026-11-18 13:36:15,0,22.7,72,0,,,0
-T00692,ACC-039,configuration,P4,Scheme setup help,2026-11-17 21:06:55,2026-11-19 01:47:35,0,28.7,120,0,,,0
-T00693,ACC-009,report_error,P4,Dashboard not loading,2026-11-17 21:31:59,2026-11-19 09:39:00,0,36.1,120,0,,,0
-T00694,ACC-017,report_error,P3,Report export fails,2026-11-18 01:15:59,2026-11-20 05:30:10,0,52.2,72,0,,,0
-T00695,ACC-039,training,P3,Supervisor app walkthrough,2026-11-18 06:29:43,2026-11-20 05:02:08,0,46.5,72,0,,,0
-T00696,ACC-014,login_access,P4,Password reset not received,2026-11-18 07:10:46,,1,64.8,120,0,1-3d,,0
-T00697,ACC-017,billing,P3,Add more licences,2026-11-18 07:50:09,2026-11-20 06:32:59,0,46.7,72,0,,,0
-T00698,ACC-033,billing,P3,Renewal quote request,2026-11-18 13:59:37,2026-11-19 13:22:36,0,23.4,72,0,,,0
-T00699,ACC-004,training,P3,Supervisor app walkthrough,2026-11-18 14:29:12,,1,57.5,72,0,1-3d,,0
-T00700,ACC-009,billing,P2,Invoice seat count query,2026-11-18 15:39:04,2026-11-19 00:41:03,0,9.0,24,0,,,0
-T00701,ACC-015,billing,P4,Renewal quote request,2026-11-18 17:12:48,2026-11-19 22:01:18,0,28.8,120,0,,,0
-T00702,ACC-017,training,P3,Training needed for new reps,2026-11-18 18:24:52,2026-11-20 08:01:32,0,37.6,72,0,,,0
-T00703,ACC-010,data_sync,P2,Offline data lost,2026-11-18 20:47:05,2026-11-19 12:12:10,0,15.4,24,0,,,0
-T00704,ACC-027,data_sync,P2,Outlet master not updated,2026-11-18 21:42:40,2026-11-19 14:06:18,0,16.4,24,0,,,0
-T00705,ACC-006,data_sync,P4,Offline data lost,2026-11-19 01:28:31,,1,46.5,120,0,1-3d,,0
-T00706,ACC-025,report_error,P3,Report export fails,2026-11-19 15:00:40,,1,33.0,72,0,1-3d,,0
-T00707,ACC-021,login_access,P3,New user not activated,2026-11-19 16:42:11,,1,31.3,72,0,1-3d,,0
-T00708,ACC-014,training,P2,How to use route planning,2026-11-19 21:11:54,,1,26.8,24,1,1-3d,P2 SLA breached,1
-T00709,ACC-010,login_access,P3,Rep cannot log in,2026-11-20 00:43:17,,1,23.3,72,0,0-1d,,0
-T00710,ACC-009,data_sync,P4,Offline data lost,2026-11-20 01:40:44,,1,22.3,120,0,0-1d,,0
-T00711,ACC-043,report_error,P3,Report export fails,2026-11-20 05:29:34,,1,18.5,72,0,0-1d,,0
-T00712,ACC-002,billing,P3,Renewal quote request,2026-11-20 15:33:27,,1,8.4,72,0,0-1d,,0
-T00713,ACC-010,data_sync,P3,Outlet master not updated,2026-11-20 23:01:11,,1,1.0,72,0,0-1d,,0
+T00145,ACC-035,data_sync,P2,Outlet master not updated,2026-07-18 00:12:02,2026-07-18 20:34:23,0,20.4,24,0,,,0
+T00146,ACC-047,login_access,P3,Password reset not received,2026-07-18 05:14:37,2026-07-29 11:06:05,0,269.9,72,1,,,0
+T00147,ACC-041,billing,P4,Invoice seat count query,2026-07-18 06:52:32,2026-07-25 00:53:40,0,162.0,120,1,,,0
+T00148,ACC-039,training,P3,How to use route planning,2026-07-18 22:12:06,2026-07-25 23:17:52,0,169.1,72,1,,,0
+T00149,ACC-027,report_error,P4,Dashboard not loading,2026-07-18 23:58:21,2026-07-24 02:10:58,0,122.2,120,1,,,0
+T00150,ACC-019,report_error,P4,Sales report shows wrong totals,2026-07-19 02:46:32,2026-07-21 02:20:03,0,47.6,120,0,,,0
+T00151,ACC-029,report_error,P4,Sales report shows wrong totals,2026-07-19 18:30:49,2026-07-22 13:50:49,0,67.3,120,0,,,0
+T00152,ACC-028,report_error,P3,Sales report shows wrong totals,2026-07-21 04:02:41,2026-07-23 20:54:44,0,64.9,72,0,,,0
+T00153,ACC-002,configuration,P4,Need new price list configured,2026-07-21 07:34:06,2026-07-25 09:00:51,0,97.4,120,0,,,0
+T00154,ACC-013,billing,P3,Add more licences,2026-07-21 11:01:05,2026-07-23 16:05:40,0,53.1,72,0,,,0
+T00155,ACC-011,training,P1,Supervisor app walkthrough,2026-07-21 11:39:35,2026-07-21 16:56:22,0,5.3,8,0,,,0
+T00156,ACC-027,report_error,P3,Report export fails,2026-07-21 12:33:45,2026-08-01 02:31:59,0,254.0,72,1,,,0
+T00157,ACC-021,configuration,P2,Need new price list configured,2026-07-22 08:36:58,2026-07-23 13:31:21,0,28.9,24,1,,,0
+T00158,ACC-042,login_access,P4,Password reset not received,2026-07-22 16:25:10,2026-07-26 02:59:07,0,82.6,120,0,,,0
+T00159,ACC-047,data_sync,P3,Orders not syncing from mobile,2026-07-22 16:42:22,2026-07-24 06:18:25,0,37.6,72,0,,,0
+T00160,ACC-034,configuration,P2,Scheme setup help,2026-07-22 22:11:19,2026-07-23 05:22:58,0,7.2,24,0,,,0
+T00161,ACC-047,report_error,P3,Report export fails,2026-07-23 01:24:18,2026-07-23 18:09:23,0,16.8,72,0,,,0
+T00162,ACC-042,report_error,P3,Sales report shows wrong totals,2026-07-23 03:16:00,2026-07-25 15:52:45,0,60.6,72,0,,,0
+T00163,ACC-021,training,P2,How to use route planning,2026-07-23 20:20:28,2026-07-24 04:01:09,0,7.7,24,0,,,0
+T00164,ACC-015,report_error,P2,Dashboard not loading,2026-07-24 07:19:58,2026-07-24 13:30:07,0,6.2,24,0,,,0
+T00165,ACC-021,data_sync,P3,Offline data lost,2026-07-24 13:02:40,2026-07-26 22:44:13,0,57.7,72,0,,,0
+T00166,ACC-046,billing,P4,Invoice seat count query,2026-07-24 23:58:45,2026-07-26 16:10:54,0,40.2,120,0,,,0
+T00167,ACC-030,training,P3,Training needed for new reps,2026-07-25 12:14:10,2026-07-26 13:13:20,0,25.0,72,0,,,0
+T00168,ACC-046,data_sync,P2,Offline data lost,2026-07-25 20:05:33,2026-07-26 07:47:51,0,11.7,24,0,,,0
+T00169,ACC-020,billing,P4,Invoice seat count query,2026-07-26 03:41:24,2026-07-28 02:15:18,0,46.6,120,0,,,0
+T00170,ACC-035,data_sync,P1,Offline data lost,2026-07-26 09:04:27,2026-07-26 21:57:49,0,12.9,8,1,,,0
+T00171,ACC-046,billing,P3,Invoice seat count query,2026-07-26 10:27:19,2026-07-27 19:01:23,0,32.6,72,0,,,0
+T00172,ACC-048,login_access,P3,Rep cannot log in,2026-07-26 16:27:17,2026-07-29 10:38:57,0,66.2,72,0,,,0
+T00173,ACC-039,configuration,P3,Scheme setup help,2026-07-26 18:40:16,2026-07-27 06:50:26,0,12.2,72,0,,,0
+T00174,ACC-039,data_sync,P3,Orders not syncing from mobile,2026-07-27 02:42:54,2026-07-29 20:01:11,0,65.3,72,0,,,0
+T00175,ACC-019,configuration,P2,Need new price list configured,2026-07-27 04:57:07,2026-07-27 21:12:04,0,16.2,24,0,,,0
+T00176,ACC-021,billing,P1,Add more licences,2026-07-27 05:42:30,2026-07-27 19:05:12,0,13.4,8,1,,,0
+T00177,ACC-036,login_access,P3,Rep cannot log in,2026-07-27 06:34:51,2026-07-31 05:07:53,0,94.6,72,1,,,0
+T00178,ACC-002,report_error,P3,Report export fails,2026-07-27 11:02:58,2026-07-28 04:32:43,0,17.5,72,0,,,0
+T00179,ACC-037,report_error,P2,Sales report shows wrong totals,2026-07-27 11:42:18,2026-07-27 17:03:52,0,5.4,24,0,,,0
+T00180,ACC-021,training,P4,How to use route planning,2026-07-27 15:09:46,2026-07-29 22:00:44,0,54.8,120,0,,,0
+T00181,ACC-016,report_error,P3,Sales report shows wrong totals,2026-07-27 18:57:50,2026-07-29 13:06:35,0,42.1,72,0,,,0
+T00182,ACC-030,configuration,P3,Need new price list configured,2026-07-28 02:04:37,2026-07-28 17:05:19,0,15.0,72,0,,,0
+T00183,ACC-005,billing,P3,Invoice seat count query,2026-07-28 10:22:31,2026-07-31 17:07:55,0,78.8,72,1,,,0
+T00184,ACC-047,report_error,P3,Sales report shows wrong totals,2026-07-28 15:37:52,2026-07-29 13:58:11,0,22.3,72,0,,,0
+T00185,ACC-029,report_error,P3,Report export fails,2026-07-28 18:25:01,2026-08-13 07:25:58,0,373.0,72,1,,,0
+T00186,ACC-039,configuration,P4,Need new price list configured,2026-07-28 19:33:16,2026-07-31 01:52:02,0,54.3,120,0,,,0
+T00187,ACC-039,configuration,P3,Territory mapping wrong,2026-07-28 23:20:57,2026-07-31 23:27:09,0,72.1,72,1,,,0
+T00188,ACC-037,report_error,P2,Sales report shows wrong totals,2026-07-29 07:03:50,2026-07-29 12:31:50,0,5.5,24,0,,,0
+T00189,ACC-046,data_sync,P3,Orders not syncing from mobile,2026-07-30 05:24:21,2026-07-31 04:27:24,0,23.1,72,0,,,0
+T00190,ACC-019,training,P4,How to use route planning,2026-07-30 08:11:09,2026-08-03 20:12:58,0,108.0,120,0,,,0
+T00191,ACC-046,login_access,P3,New user not activated,2026-07-30 13:14:34,2026-08-01 07:37:40,0,42.4,72,0,,,0
+T00192,ACC-042,report_error,P2,Dashboard not loading,2026-07-31 12:45:24,2026-07-31 18:29:21,0,5.7,24,0,,,0
+T00193,ACC-037,data_sync,P3,Outlet master not updated,2026-07-31 13:00:24,2026-08-01 11:58:59,0,23.0,72,0,,,0
+T00194,ACC-047,login_access,P3,New user not activated,2026-07-31 15:49:14,2026-08-07 15:26:51,0,167.6,72,1,,,0
+T00195,ACC-019,billing,P3,Add more licences,2026-08-02 07:35:13,2026-08-04 09:36:41,0,50.0,72,0,,,0
+T00196,ACC-021,report_error,P4,Dashboard not loading,2026-08-02 11:37:20,2026-08-04 23:00:53,0,59.4,120,0,,,0
+T00197,ACC-007,training,P3,Supervisor app walkthrough,2026-08-03 10:13:31,2026-08-05 06:46:28,0,44.5,72,0,,,0
+T00198,ACC-032,configuration,P3,Territory mapping wrong,2026-08-03 18:06:39,2026-08-06 05:57:36,0,59.8,72,0,,,0
+T00199,ACC-021,report_error,P4,Report export fails,2026-08-03 20:19:06,2026-08-07 17:54:55,0,93.6,120,0,,,0
+T00200,ACC-029,data_sync,P4,Orders not syncing from mobile,2026-08-04 06:12:36,2026-08-05 18:38:45,0,36.4,120,0,,,0
+T00201,ACC-001,billing,P2,Renewal quote request,2026-08-04 11:34:54,2026-08-05 03:28:42,0,15.9,24,0,,,0
+T00202,ACC-008,data_sync,P4,Offline data lost,2026-08-04 12:03:10,2026-08-07 22:06:14,0,82.1,120,0,,,0
+T00203,ACC-008,billing,P2,Add more licences,2026-08-04 15:25:49,2026-08-05 13:19:45,0,21.9,24,0,,,0
+T00204,ACC-013,data_sync,P3,Outlet master not updated,2026-08-05 01:45:43,2026-08-07 03:52:16,0,50.1,72,0,,,0
+T00205,ACC-048,login_access,P2,Password reset not received,2026-08-05 02:47:04,2026-08-05 22:31:59,0,19.7,24,0,,,0
+T00206,ACC-030,data_sync,P3,Orders not syncing from mobile,2026-08-05 03:30:52,2026-08-05 15:14:53,0,11.7,72,0,,,0
+T00207,ACC-047,login_access,P2,New user not activated,2026-08-05 06:01:50,2026-08-05 13:48:08,0,7.8,24,0,,,0
+T00208,ACC-041,billing,P3,Add more licences,2026-08-05 12:18:18,2026-08-06 20:05:33,0,31.8,72,0,,,0
+T00209,ACC-008,configuration,P3,Scheme setup help,2026-08-05 19:12:09,2026-08-07 19:53:48,0,48.7,72,0,,,0
+T00210,ACC-036,training,P2,Supervisor app walkthrough,2026-08-05 20:59:28,2026-08-06 03:05:46,0,6.1,24,0,,,0
+T00211,ACC-013,report_error,P3,Sales report shows wrong totals,2026-08-06 01:34:23,2026-08-06 19:04:59,0,17.5,72,0,,,0
+T00212,ACC-028,data_sync,P3,Outlet master not updated,2026-08-06 09:17:55,2026-08-09 16:00:19,0,78.7,72,1,,,0
+T00213,ACC-028,data_sync,P4,Offline data lost,2026-08-06 11:36:04,2026-08-07 09:43:02,0,22.1,120,0,,,0
+T00214,ACC-008,configuration,P3,Territory mapping wrong,2026-08-06 15:36:30,2026-08-08 10:24:05,0,42.8,72,0,,,0
+T00215,ACC-006,training,P4,How to use route planning,2026-08-07 02:28:53,2026-08-14 10:35:39,0,176.1,120,1,,,0
+T00216,ACC-015,billing,P3,Add more licences,2026-08-07 03:23:49,2026-08-09 03:03:27,0,47.7,72,0,,,0
+T00217,ACC-043,login_access,P3,Password reset not received,2026-08-07 16:21:54,2026-08-10 12:44:46,0,68.4,72,0,,,0
+T00218,ACC-034,login_access,P2,Rep cannot log in,2026-08-08 04:27:29,2026-08-08 21:57:13,0,17.5,24,0,,,0
+T00219,ACC-006,data_sync,P4,Offline data lost,2026-08-08 11:51:33,2026-08-11 13:22:28,0,73.5,120,0,,,0
+T00220,ACC-006,billing,P2,Invoice seat count query,2026-08-08 15:42:57,2026-08-10 09:43:13,0,42.0,24,1,,,0
+T00221,ACC-043,data_sync,P3,Outlet master not updated,2026-08-09 01:56:51,2026-08-09 22:18:09,0,20.4,72,0,,,0
+T00222,ACC-019,login_access,P1,New user not activated,2026-08-09 13:18:56,2026-08-09 21:23:12,0,8.1,8,1,,,0
+T00223,ACC-030,billing,P2,Invoice seat count query,2026-08-09 16:01:03,2026-08-10 15:36:37,0,23.6,24,0,,,0
+T00224,ACC-008,configuration,P3,Need new price list configured,2026-08-10 14:21:57,2026-08-13 07:14:49,0,64.9,72,0,,,0
+T00225,ACC-047,data_sync,P2,Outlet master not updated,2026-08-10 16:59:01,2026-08-11 00:46:27,0,7.8,24,0,,,0
+T00226,ACC-047,report_error,P4,Sales report shows wrong totals,2026-08-10 18:32:42,2026-08-12 20:47:16,0,50.2,120,0,,,0
+T00227,ACC-028,login_access,P3,Rep cannot log in,2026-08-10 20:24:06,2026-08-16 01:15:04,0,124.8,72,1,,,0
+T00228,ACC-018,training,P2,Training needed for new reps,2026-08-10 21:56:00,2026-08-11 05:35:25,0,7.7,24,0,,,0
+T00229,ACC-027,data_sync,P4,Outlet master not updated,2026-08-12 01:18:27,2026-08-13 07:17:31,0,30.0,120,0,,,0
+T00230,ACC-028,login_access,P2,Password reset not received,2026-08-12 02:40:36,2026-08-13 00:50:14,0,22.2,24,0,,,0
+T00231,ACC-035,login_access,P4,New user not activated,2026-08-12 15:40:44,2026-08-13 19:23:22,0,27.7,120,0,,,0
+T00232,ACC-002,billing,P2,Invoice seat count query,2026-08-12 17:14:06,2026-08-13 05:21:44,0,12.1,24,0,,,0
+T00233,ACC-001,report_error,P2,Report export fails,2026-08-13 06:29:45,2026-08-13 15:43:08,0,9.2,24,0,,,0
+T00234,ACC-039,login_access,P2,Rep cannot log in,2026-08-13 07:53:15,2026-08-15 03:29:07,0,43.6,24,1,,,0
+T00235,ACC-041,report_error,P1,Report export fails,2026-08-13 16:11:37,2026-08-13 19:14:34,0,3.0,8,0,,,0
+T00236,ACC-018,configuration,P4,Scheme setup help,2026-08-13 16:31:15,2026-08-21 23:02:43,0,198.5,120,1,,,0
+T00237,ACC-035,login_access,P3,Rep cannot log in,2026-08-13 23:04:58,2026-08-17 13:21:34,0,86.3,72,1,,,0
+T00238,ACC-021,report_error,P3,Report export fails,2026-08-13 23:45:00,2026-08-14 21:39:15,0,21.9,72,0,,,0
+T00239,ACC-027,report_error,P3,Report export fails,2026-08-14 03:46:09,2026-08-14 16:19:05,0,12.5,72,0,,,0
+T00240,ACC-046,configuration,P4,Scheme setup help,2026-08-14 06:25:07,2026-08-27 15:02:19,0,320.6,120,1,,,0
+T00241,ACC-029,billing,P3,Renewal quote request,2026-08-14 11:46:19,2026-08-21 22:55:19,0,179.2,72,1,,,0
+T00242,ACC-022,configuration,P2,Scheme setup help,2026-08-14 15:09:30,2026-08-15 06:50:14,0,15.7,24,0,,,0
+T00243,ACC-047,report_error,P4,Report export fails,2026-08-14 18:21:49,2026-09-19 06:13:31,0,851.9,120,1,,,0
+T00244,ACC-039,login_access,P3,Rep cannot log in,2026-08-15 05:29:18,2026-08-16 15:26:40,0,34.0,72,0,,,0
+T00245,ACC-021,billing,P4,Invoice seat count query,2026-08-15 12:04:02,2026-08-18 04:22:59,0,64.3,120,0,,,0
+T00246,ACC-038,training,P3,Supervisor app walkthrough,2026-08-15 18:59:51,2026-08-17 01:15:28,0,30.3,72,0,,,0
+T00247,ACC-008,login_access,P4,Password reset not received,2026-08-15 19:15:54,2026-08-19 04:13:14,0,81.0,120,0,,,0
+T00248,ACC-021,login_access,P4,Rep cannot log in,2026-08-15 21:54:14,2026-08-18 02:08:22,0,52.2,120,0,,,0
+T00249,ACC-018,login_access,P4,Password reset not received,2026-08-15 23:51:56,2026-08-18 19:49:40,0,68.0,120,0,,,0
+T00250,ACC-027,report_error,P4,Sales report shows wrong totals,2026-08-16 08:36:30,2026-08-19 12:38:19,0,76.0,120,0,,,0
+T00251,ACC-047,report_error,P4,Dashboard not loading,2026-08-16 18:15:56,2026-08-20 14:53:25,0,92.6,120,0,,,0
+T00252,ACC-043,report_error,P3,Report export fails,2026-08-17 02:18:29,2026-09-04 01:21:41,0,431.1,72,1,,,0
+T00253,ACC-022,data_sync,P2,Outlet master not updated,2026-08-17 03:36:26,2026-08-17 12:46:28,0,9.2,24,0,,,0
+T00254,ACC-041,report_error,P3,Sales report shows wrong totals,2026-08-17 08:24:55,2026-08-19 14:20:53,0,53.9,72,0,,,0
+T00255,ACC-021,configuration,P3,Scheme setup help,2026-08-17 13:00:31,2026-08-18 03:14:35,0,14.2,72,0,,,0
+T00256,ACC-001,configuration,P4,Need new price list configured,2026-08-17 19:06:27,2026-08-20 15:36:06,0,68.5,120,0,,,0
+T00257,ACC-018,report_error,P3,Report export fails,2026-08-18 05:02:34,2026-08-19 04:04:00,0,23.0,72,0,,,0
+T00258,ACC-004,report_error,P3,Dashboard not loading,2026-08-18 13:24:18,2026-08-20 05:36:33,0,40.2,72,0,,,0
+T00259,ACC-039,data_sync,P2,Outlet master not updated,2026-08-18 13:29:53,2026-08-20 07:59:14,0,42.5,24,1,,,0
+T00260,ACC-038,login_access,P4,Password reset not received,2026-08-18 20:07:43,2026-08-20 03:48:52,0,31.7,120,0,,,0
+T00261,ACC-037,report_error,P2,Dashboard not loading,2026-08-19 02:47:38,2026-08-19 11:11:06,0,8.4,24,0,,,0
+T00262,ACC-022,login_access,P4,Password reset not received,2026-08-19 04:56:12,2026-08-21 04:54:56,0,48.0,120,0,,,0
+T00263,ACC-004,configuration,P1,Scheme setup help,2026-08-19 22:58:35,2026-08-20 10:04:18,0,11.1,8,1,,,0
+T00264,ACC-041,data_sync,P3,Orders not syncing from mobile,2026-08-20 18:04:42,2026-08-28 08:20:44,0,182.3,72,1,,,0
+T00265,ACC-046,data_sync,P1,Outlet master not updated,2026-08-20 22:01:06,2026-08-21 03:30:21,0,5.5,8,0,,,0
+T00266,ACC-007,configuration,P3,Need new price list configured,2026-08-21 06:43:59,2026-08-22 19:46:05,0,37.0,72,0,,,0
+T00267,ACC-029,configuration,P3,Territory mapping wrong,2026-08-21 10:33:32,2026-08-23 03:21:32,0,40.8,72,0,,,0
+T00268,ACC-046,training,P3,Training needed for new reps,2026-08-21 12:02:35,2026-08-22 16:42:45,0,28.7,72,0,,,0
+T00269,ACC-029,report_error,P2,Report export fails,2026-08-22 14:49:34,2026-08-24 02:35:43,0,35.8,24,1,,,0
+T00270,ACC-029,report_error,P2,Sales report shows wrong totals,2026-08-22 18:52:11,2026-08-23 17:46:17,0,22.9,24,0,,,0
+T00271,ACC-021,report_error,P3,Dashboard not loading,2026-08-22 22:37:40,2026-08-24 01:14:10,0,26.6,72,0,,,0
+T00272,ACC-026,configuration,P1,Territory mapping wrong,2026-08-23 02:26:00,2026-08-23 06:45:23,0,4.3,8,0,,,0
+T00273,ACC-037,login_access,P3,Rep cannot log in,2026-08-23 05:46:06,2026-08-25 03:34:00,0,45.8,72,0,,,0
+T00274,ACC-004,training,P3,Supervisor app walkthrough,2026-08-23 09:29:54,2026-08-24 00:43:59,0,15.2,72,0,,,0
+T00275,ACC-008,configuration,P3,Territory mapping wrong,2026-08-23 17:09:51,2026-08-26 02:42:25,0,57.5,72,0,,,0
+T00276,ACC-026,report_error,P2,Dashboard not loading,2026-08-23 19:01:13,2026-08-24 02:45:38,0,7.7,24,0,,,0
+T00277,ACC-021,configuration,P4,Need new price list configured,2026-08-23 19:59:42,2026-08-26 16:19:05,0,68.3,120,0,,,0
+T00278,ACC-027,data_sync,P4,Orders not syncing from mobile,2026-08-24 13:29:01,2026-08-27 17:53:08,0,76.4,120,0,,,0
+T00279,ACC-029,data_sync,P1,Offline data lost,2026-08-25 03:16:35,2026-08-27 09:18:02,0,54.0,8,1,,,0
+T00280,ACC-013,login_access,P2,Rep cannot log in,2026-08-25 09:42:14,2026-08-26 21:09:12,0,35.4,24,1,,,0
+T00281,ACC-002,report_error,P3,Dashboard not loading,2026-08-26 01:37:10,2026-08-28 09:45:50,0,56.1,72,0,,,0
+T00282,ACC-010,report_error,P4,Dashboard not loading,2026-08-26 16:33:44,2026-08-30 09:16:44,0,88.7,120,0,,,0
+T00283,ACC-004,login_access,P2,Password reset not received,2026-08-26 20:14:41,2026-08-27 09:11:21,0,12.9,24,0,,,0
+T00284,ACC-022,login_access,P3,Password reset not received,2026-08-27 02:45:25,2026-08-29 06:16:12,0,51.5,72,0,,,0
+T00285,ACC-037,report_error,P3,Dashboard not loading,2026-08-27 06:27:54,2026-08-27 21:52:15,0,15.4,72,0,,,0
+T00286,ACC-043,billing,P3,Renewal quote request,2026-08-27 22:51:17,2026-08-30 14:24:22,0,63.6,72,0,,,0
+T00287,ACC-005,configuration,P3,Territory mapping wrong,2026-08-28 13:31:17,2026-08-29 17:18:09,0,27.8,72,0,,,0
+T00288,ACC-011,report_error,P3,Dashboard not loading,2026-08-28 14:48:30,2026-09-01 13:37:57,0,94.8,72,1,,,0
+T00289,ACC-004,training,P3,Supervisor app walkthrough,2026-08-28 18:51:57,2026-08-30 17:20:26,0,46.5,72,0,,,0
+T00290,ACC-028,data_sync,P4,Offline data lost,2026-08-29 03:34:21,2026-09-05 06:14:00,0,170.7,120,1,,,0
+T00291,ACC-021,report_error,P2,Dashboard not loading,2026-08-29 03:57:46,2026-08-29 09:04:49,0,5.1,24,0,,,0
+T00292,ACC-042,configuration,P4,Need new price list configured,2026-08-29 16:11:43,2026-08-31 16:49:58,0,48.6,120,0,,,0
+T00293,ACC-035,data_sync,P3,Orders not syncing from mobile,2026-08-30 02:41:45,2026-09-02 11:52:20,0,81.2,72,1,,,0
+T00294,ACC-029,configuration,P4,Territory mapping wrong,2026-08-30 04:49:50,2026-09-06 03:26:20,0,166.6,120,1,,,0
+T00295,ACC-039,data_sync,P4,Offline data lost,2026-08-30 06:25:08,2026-09-23 03:44:56,0,573.3,120,1,,,0
+T00296,ACC-037,configuration,P3,Territory mapping wrong,2026-08-30 07:16:06,2026-09-01 06:05:25,0,46.8,72,0,,,0
+T00297,ACC-024,training,P3,Supervisor app walkthrough,2026-08-30 12:41:54,2026-09-02 13:29:44,0,72.8,72,1,,,0
+T00298,ACC-047,billing,P4,Add more licences,2026-08-30 13:14:21,2026-09-01 05:10:15,0,39.9,120,0,,,0
+T00299,ACC-006,login_access,P1,Rep cannot log in,2026-08-30 16:31:05,2026-09-01 05:57:29,0,37.4,8,1,,,0
+T00300,ACC-006,training,P3,How to use route planning,2026-08-31 04:32:05,2026-09-01 02:19:51,0,21.8,72,0,,,0
+T00301,ACC-007,training,P2,Supervisor app walkthrough,2026-08-31 05:07:07,2026-09-01 04:19:52,0,23.2,24,0,,,0
+T00302,ACC-027,report_error,P2,Dashboard not loading,2026-08-31 22:30:38,2026-09-01 07:29:32,0,9.0,24,0,,,0
+T00303,ACC-010,data_sync,P3,Outlet master not updated,2026-08-31 23:29:37,2026-09-01 21:51:24,0,22.4,72,0,,,0
+T00304,ACC-027,billing,P3,Add more licences,2026-09-01 03:33:07,2026-09-03 15:05:48,0,59.5,72,0,,,0
+T00305,ACC-008,configuration,P4,Scheme setup help,2026-09-01 13:27:18,2026-09-02 19:12:07,0,29.7,120,0,,,0
+T00306,ACC-015,training,P3,Supervisor app walkthrough,2026-09-02 05:10:39,2026-09-27 00:36:31,0,595.4,72,1,,,0
+T00307,ACC-027,data_sync,P3,Orders not syncing from mobile,2026-09-02 05:45:58,2026-09-03 18:32:45,0,36.8,72,0,,,0
+T00308,ACC-029,data_sync,P3,Offline data lost,2026-09-02 07:04:16,2026-09-03 09:32:32,0,26.5,72,0,,,0
+T00309,ACC-010,login_access,P2,New user not activated,2026-09-02 07:29:24,2026-09-02 15:39:54,0,8.2,24,0,,,0
+T00310,ACC-010,report_error,P3,Report export fails,2026-09-02 07:36:49,2026-09-04 05:33:24,0,45.9,72,0,,,0
+T00311,ACC-008,configuration,P3,Scheme setup help,2026-09-02 15:42:45,2026-09-04 07:58:39,0,40.3,72,0,,,0
+T00312,ACC-032,configuration,P4,Scheme setup help,2026-09-02 16:46:02,2026-09-08 07:08:56,0,134.4,120,1,,,0
+T00313,ACC-007,configuration,P4,Need new price list configured,2026-09-03 02:13:29,2026-09-09 18:39:41,0,160.4,120,1,,,0
+T00314,ACC-028,configuration,P4,Scheme setup help,2026-09-03 11:34:43,2026-09-05 07:02:15,0,43.5,120,0,,,0
+T00315,ACC-010,login_access,P4,Password reset not received,2026-09-04 06:01:16,2026-09-07 20:18:26,0,86.3,120,0,,,0
+T00316,ACC-026,training,P2,Training needed for new reps,2026-09-04 16:23:16,2026-09-04 22:57:01,0,6.6,24,0,,,0
+T00317,ACC-027,login_access,P3,New user not activated,2026-09-05 07:45:42,2026-09-06 05:39:56,0,21.9,72,0,,,0
+T00318,ACC-037,billing,P2,Invoice seat count query,2026-09-05 18:49:15,2026-09-06 12:22:34,0,17.6,24,0,,,0
+T00319,ACC-037,data_sync,P3,Offline data lost,2026-09-05 22:08:11,2026-09-09 09:33:09,0,83.4,72,1,,,0
+T00320,ACC-026,login_access,P3,New user not activated,2026-09-05 22:53:51,2026-09-07 08:18:44,0,33.4,72,0,,,0
+T00321,ACC-004,training,P1,Training needed for new reps,2026-09-06 02:18:02,2026-09-06 07:38:07,0,5.3,8,0,,,0
+T00322,ACC-004,configuration,P2,Territory mapping wrong,2026-09-06 08:10:37,2026-09-06 16:54:05,0,8.7,24,0,,,0
+T00323,ACC-044,billing,P4,Renewal quote request,2026-09-06 11:10:55,2026-09-10 06:36:19,0,91.4,120,0,,,0
+T00324,ACC-038,report_error,P3,Sales report shows wrong totals,2026-09-07 19:24:30,2026-09-12 22:55:12,0,123.5,72,1,,,0
+T00325,ACC-002,login_access,P3,Rep cannot log in,2026-09-08 07:00:58,2026-09-09 02:31:03,0,19.5,72,0,,,0
+T00326,ACC-041,report_error,P3,Dashboard not loading,2026-09-08 22:24:45,2026-09-10 11:08:56,0,36.7,72,0,,,0
+T00327,ACC-034,training,P3,How to use route planning,2026-09-08 22:31:34,2026-09-11 09:51:10,0,59.3,72,0,,,0
+T00328,ACC-035,data_sync,P3,Outlet master not updated,2026-09-09 04:51:48,2026-09-11 19:45:14,0,62.9,72,0,,,0
+T00329,ACC-037,configuration,P4,Scheme setup help,2026-09-09 17:24:08,2026-10-09 04:24:39,0,707.0,120,1,,,0
+T00330,ACC-047,report_error,P2,Dashboard not loading,2026-09-09 23:52:28,2026-09-10 07:56:04,0,8.1,24,0,,,0
+T00331,ACC-004,report_error,P4,Dashboard not loading,2026-09-10 09:03:33,2026-09-12 17:33:55,0,56.5,120,0,,,0
+T00332,ACC-043,data_sync,P2,Orders not syncing from mobile,2026-09-10 15:52:48,2026-09-11 07:38:15,0,15.8,24,0,,,0
+T00333,ACC-032,data_sync,P4,Outlet master not updated,2026-09-10 17:25:32,2026-09-16 15:20:47,0,141.9,120,1,,,0
+T00334,ACC-035,data_sync,P3,Offline data lost,2026-09-10 17:50:10,2026-09-11 18:37:43,0,24.8,72,0,,,0
+T00335,ACC-010,training,P4,Training needed for new reps,2026-09-10 20:28:53,2026-09-18 15:16:54,0,186.8,120,1,,,0
+T00336,ACC-004,report_error,P2,Report export fails,2026-09-10 20:58:43,2026-09-12 09:22:59,0,36.4,24,1,,,0
+T00337,ACC-027,report_error,P3,Report export fails,2026-09-11 05:46:53,2026-09-12 15:53:38,0,34.1,72,0,,,0
+T00338,ACC-002,data_sync,P2,Orders not syncing from mobile,2026-09-11 13:35:53,2026-09-12 12:11:47,0,22.6,24,0,,,0
+T00339,ACC-004,login_access,P4,Rep cannot log in,2026-09-12 02:41:44,2026-09-17 05:16:45,0,122.6,120,1,,,0
+T00340,ACC-003,login_access,P3,New user not activated,2026-09-12 11:54:26,2026-09-12 21:51:27,0,10.0,72,0,,,0
+T00341,ACC-018,login_access,P3,New user not activated,2026-09-12 14:13:50,2026-09-14 06:23:31,0,40.2,72,0,,,0
+T00342,ACC-008,training,P3,Training needed for new reps,2026-09-13 02:54:20,2026-09-13 17:52:51,0,15.0,72,0,,,0
+T00343,ACC-039,report_error,P3,Sales report shows wrong totals,2026-09-13 06:16:23,2026-09-14 12:38:14,0,30.4,72,0,,,0
+T00344,ACC-001,training,P4,How to use route planning,2026-09-13 16:57:38,2026-09-19 23:56:53,0,151.0,120,1,,,0
+T00345,ACC-002,training,P3,Training needed for new reps,2026-09-13 21:00:16,2026-09-17 02:50:27,0,77.8,72,1,,,0
+T00346,ACC-044,billing,P3,Renewal quote request,2026-09-13 21:24:10,2026-09-16 09:03:13,0,59.7,72,0,,,0
+T00347,ACC-006,report_error,P4,Report export fails,2026-09-13 22:36:22,2026-09-15 03:40:17,0,29.1,120,0,,,0
+T00348,ACC-027,report_error,P4,Dashboard not loading,2026-09-14 00:35:52,2026-09-17 08:33:04,0,80.0,120,0,,,0
+T00349,ACC-013,data_sync,P4,Orders not syncing from mobile,2026-09-14 05:28:13,2026-09-18 14:03:15,0,104.6,120,0,,,0
+T00350,ACC-005,training,P4,Supervisor app walkthrough,2026-09-14 12:54:42,2026-09-19 03:46:00,0,110.9,120,0,,,0
+T00351,ACC-038,training,P3,How to use route planning,2026-09-14 22:46:07,2026-09-16 04:10:43,0,29.4,72,0,,,0
+T00352,ACC-014,configuration,P1,Need new price list configured,2026-09-15 08:19:52,2026-09-15 10:46:25,0,2.4,8,0,,,0
+T00353,ACC-010,login_access,P3,Rep cannot log in,2026-09-15 09:09:18,2026-09-17 11:35:38,0,50.4,72,0,,,0
+T00354,ACC-024,billing,P4,Add more licences,2026-09-15 10:40:51,2026-09-17 08:39:03,0,46.0,120,0,,,0
+T00355,ACC-037,data_sync,P3,Outlet master not updated,2026-09-15 10:59:11,2026-09-18 10:39:34,0,71.7,72,0,,,0
+T00356,ACC-048,data_sync,P3,Orders not syncing from mobile,2026-09-15 17:21:42,2026-09-19 02:21:53,0,81.0,72,1,,,0
+T00357,ACC-031,configuration,P3,Need new price list configured,2026-09-16 02:15:00,2026-09-18 12:28:31,0,58.2,72,0,,,0
+T00358,ACC-014,configuration,P4,Scheme setup help,2026-09-16 04:40:54,2026-09-17 21:26:11,0,40.8,120,0,,,0
+T00359,ACC-014,configuration,P4,Territory mapping wrong,2026-09-16 07:41:36,2026-09-18 17:24:05,0,57.7,120,0,,,0
+T00360,ACC-030,billing,P2,Renewal quote request,2026-09-16 13:56:54,2026-09-18 10:32:14,0,44.6,24,1,,,0
+T00361,ACC-008,login_access,P4,Rep cannot log in,2026-09-16 15:33:09,2026-09-18 07:00:35,0,39.5,120,0,,,0
+T00362,ACC-039,configuration,P2,Territory mapping wrong,2026-09-16 18:49:39,2026-09-17 07:55:56,0,13.1,24,0,,,0
+T00363,ACC-041,data_sync,P2,Offline data lost,2026-09-16 20:45:11,2026-09-19 18:30:20,0,69.8,24,1,,,0
+T00364,ACC-004,data_sync,P2,Orders not syncing from mobile,2026-09-16 20:53:01,2026-09-17 10:29:51,0,13.6,24,0,,,0
+T00365,ACC-021,data_sync,P1,Outlet master not updated,2026-09-17 00:20:01,2026-09-17 23:54:00,0,23.6,8,1,,,0
+T00366,ACC-029,report_error,P4,Sales report shows wrong totals,2026-09-17 02:52:06,2026-09-22 11:16:59,0,128.4,120,1,,,0
+T00367,ACC-047,login_access,P1,New user not activated,2026-09-17 09:14:52,2026-09-17 14:08:19,0,4.9,8,0,,,0
+T00368,ACC-043,data_sync,P2,Offline data lost,2026-09-18 19:14:27,2026-09-19 04:47:32,0,9.6,24,0,,,0
+T00369,ACC-021,data_sync,P4,Offline data lost,2026-09-18 21:16:36,2026-09-19 18:36:04,0,21.3,120,0,,,0
+T00370,ACC-020,billing,P3,Add more licences,2026-09-18 21:59:20,2026-09-20 15:19:44,0,41.3,72,0,,,0
+T00371,ACC-027,billing,P2,Renewal quote request,2026-09-19 01:14:33,2026-09-19 17:38:10,0,16.4,24,0,,,0
+T00372,ACC-039,training,P3,How to use route planning,2026-09-19 09:50:02,2026-09-20 18:05:39,0,32.3,72,0,,,0
+T00373,ACC-040,configuration,P3,Territory mapping wrong,2026-09-19 12:15:41,2026-09-20 13:01:01,0,24.8,72,0,,,0
+T00374,ACC-026,data_sync,P1,Orders not syncing from mobile,2026-09-19 14:42:33,2026-09-19 19:04:21,0,4.4,8,0,,,0
+T00375,ACC-021,report_error,P2,Dashboard not loading,2026-09-19 20:33:49,2026-09-20 08:44:27,0,12.2,24,0,,,0
+T00376,ACC-040,training,P4,How to use route planning,2026-09-19 21:54:43,2026-09-24 07:19:00,0,105.4,120,0,,,0
+T00377,ACC-005,billing,P3,Renewal quote request,2026-09-19 23:07:30,2026-09-23 14:20:48,0,87.2,72,1,,,0
+T00378,ACC-032,configuration,P3,Scheme setup help,2026-09-20 01:23:15,2026-09-23 03:36:33,0,74.2,72,1,,,0
+T00379,ACC-037,report_error,P4,Report export fails,2026-09-20 02:47:24,2026-09-23 10:45:54,0,80.0,120,0,,,0
+T00380,ACC-040,login_access,P2,Password reset not received,2026-09-20 04:24:11,2026-09-21 03:48:19,0,23.4,24,0,,,0
+T00381,ACC-040,configuration,P3,Territory mapping wrong,2026-09-20 05:41:01,2026-09-22 01:46:49,0,44.1,72,0,,,0
+T00382,ACC-033,billing,P4,Add more licences,2026-09-20 07:46:35,2026-09-21 23:29:44,0,39.7,120,0,,,0
+T00383,ACC-031,training,P2,How to use route planning,2026-09-21 02:11:51,2026-09-23 06:55:54,0,52.7,24,1,,,0
+T00384,ACC-040,training,P4,Supervisor app walkthrough,2026-09-21 03:16:09,2026-09-23 01:52:42,0,46.6,120,0,,,0
+T00385,ACC-010,billing,P3,Invoice seat count query,2026-09-21 07:37:57,2026-09-22 07:51:36,0,24.2,72,0,,,0
+T00386,ACC-033,configuration,P2,Scheme setup help,2026-09-21 11:49:48,2026-09-21 18:20:43,0,6.5,24,0,,,0
+T00387,ACC-026,login_access,P4,Rep cannot log in,2026-09-21 13:13:21,2026-09-24 02:14:51,0,61.0,120,0,,,0
+T00388,ACC-028,data_sync,P2,Offline data lost,2026-09-22 01:39:45,2026-09-23 09:22:00,0,31.7,24,1,,,0
+T00389,ACC-004,training,P4,Training needed for new reps,2026-09-22 14:05:57,2026-09-26 01:59:52,0,83.9,120,0,,,0
+T00390,ACC-033,data_sync,P3,Outlet master not updated,2026-09-22 15:20:07,2026-09-23 10:06:05,0,18.8,72,0,,,0
+T00391,ACC-021,billing,P4,Add more licences,2026-09-22 15:32:18,2026-09-26 07:10:29,0,87.6,120,0,,,0
+T00392,ACC-013,report_error,P3,Sales report shows wrong totals,2026-09-23 07:42:28,2026-09-24 08:39:28,0,25.0,72,0,,,0
+T00393,ACC-008,report_error,P4,Report export fails,2026-09-23 08:58:50,2026-09-28 01:25:48,0,112.4,120,0,,,0
+T00394,ACC-020,report_error,P3,Report export fails,2026-09-23 16:11:33,2026-09-27 20:17:40,0,100.1,72,1,,,0
+T00395,ACC-047,report_error,P4,Sales report shows wrong totals,2026-09-23 17:57:41,2026-09-30 04:58:45,0,155.0,120,1,,,0
+T00396,ACC-009,data_sync,P3,Orders not syncing from mobile,2026-09-23 18:27:54,2026-09-25 00:51:23,0,30.4,72,0,,,0
+T00397,ACC-014,configuration,P1,Scheme setup help,2026-09-24 01:01:10,2026-09-25 22:49:54,0,45.8,8,1,,,0
+T00398,ACC-039,configuration,P4,Territory mapping wrong,2026-09-24 06:30:41,2026-09-26 08:36:04,0,50.1,120,0,,,0
+T00399,ACC-027,training,P1,Training needed for new reps,2026-09-24 10:40:22,2026-09-24 18:31:43,0,7.9,8,0,,,0
+T00400,ACC-009,training,P1,Training needed for new reps,2026-09-24 13:47:17,2026-09-26 03:25:49,0,37.6,8,1,,,0
+T00401,ACC-036,report_error,P3,Report export fails,2026-09-24 17:07:52,2026-09-27 12:18:13,0,67.2,72,0,,,0
+T00402,ACC-014,data_sync,P4,Orders not syncing from mobile,2026-09-24 19:21:59,2026-09-27 05:39:31,0,58.3,120,0,,,0
+T00403,ACC-039,data_sync,P3,Orders not syncing from mobile,2026-09-24 21:54:27,2026-09-26 00:18:14,0,26.4,72,0,,,0
+T00404,ACC-003,report_error,P4,Sales report shows wrong totals,2026-09-25 02:45:24,2026-09-28 10:36:09,0,79.8,120,0,,,0
+T00405,ACC-012,login_access,P3,Rep cannot log in,2026-09-25 03:16:47,2026-09-28 06:03:15,0,74.8,72,1,,,0
+T00406,ACC-014,training,P4,Supervisor app walkthrough,2026-09-25 05:08:27,2026-09-29 06:37:56,0,97.5,120,0,,,0
+T00407,ACC-040,data_sync,P4,Offline data lost,2026-09-25 07:52:17,2026-09-29 21:24:16,0,109.5,120,0,,,0
+T00408,ACC-047,report_error,P4,Sales report shows wrong totals,2026-09-25 16:09:48,2026-10-03 22:13:38,0,198.1,120,1,,,0
+T00409,ACC-037,data_sync,P4,Offline data lost,2026-09-25 17:28:48,2026-09-28 08:47:16,0,63.3,120,0,,,0
+T00410,ACC-020,report_error,P2,Dashboard not loading,2026-09-25 18:43:10,2026-09-26 10:01:54,0,15.3,24,0,,,0
+T00411,ACC-035,configuration,P2,Territory mapping wrong,2026-09-26 03:42:29,2026-09-26 10:22:36,0,6.7,24,0,,,0
+T00412,ACC-039,billing,P2,Invoice seat count query,2026-09-26 09:36:17,2026-09-27 18:58:06,0,33.4,24,1,,,0
+T00413,ACC-040,training,P4,How to use route planning,2026-09-26 11:36:12,2026-10-04 22:26:34,0,202.8,120,1,,,0
+T00414,ACC-020,billing,P3,Invoice seat count query,2026-09-26 11:58:41,2026-09-28 04:34:05,0,40.6,72,0,,,0
+T00415,ACC-033,report_error,P1,Report export fails,2026-09-26 16:39:49,2026-09-27 04:53:15,0,12.2,8,1,,,0
+T00416,ACC-014,data_sync,P1,Orders not syncing from mobile,2026-09-26 18:25:05,2026-09-27 01:24:48,0,7.0,8,0,,,0
+T00417,ACC-008,report_error,P3,Report export fails,2026-09-26 20:36:00,2026-09-28 18:56:09,0,46.3,72,0,,,0
+T00418,ACC-042,report_error,P3,Sales report shows wrong totals,2026-09-27 01:39:41,2026-11-13 20:03:51,0,1146.4,72,1,,,0
+T00419,ACC-014,login_access,P3,Password reset not received,2026-09-27 02:47:23,2026-09-30 17:37:25,0,86.8,72,1,,,0
+T00420,ACC-008,data_sync,P3,Outlet master not updated,2026-09-27 03:46:55,2026-09-30 18:53:44,0,87.1,72,1,,,0
+T00421,ACC-019,billing,P3,Add more licences,2026-09-27 17:38:00,2026-10-02 10:44:03,0,113.1,72,1,,,0
+T00422,ACC-004,login_access,P3,New user not activated,2026-09-27 19:50:36,2026-09-29 13:01:50,0,41.2,72,0,,,0
+T00423,ACC-031,configuration,P4,Need new price list configured,2026-09-27 20:19:43,2026-09-29 14:36:50,0,42.3,120,0,,,0
+T00424,ACC-005,data_sync,P4,Offline data lost,2026-09-27 23:39:38,2026-10-01 08:10:24,0,80.5,120,0,,,0
+T00425,ACC-037,report_error,P4,Dashboard not loading,2026-09-28 15:11:48,2026-09-30 04:38:32,0,37.4,120,0,,,0
+T00426,ACC-038,training,P3,How to use route planning,2026-09-28 18:24:12,2026-10-04 01:17:55,0,126.9,72,1,,,0
+T00427,ACC-008,configuration,P3,Need new price list configured,2026-09-29 09:23:45,2026-10-02 10:57:44,0,73.6,72,1,,,0
+T00428,ACC-033,report_error,P2,Dashboard not loading,2026-09-29 11:50:08,2026-09-30 09:57:26,0,22.1,24,0,,,0
+T00429,ACC-031,training,P1,How to use route planning,2026-09-29 23:22:25,2026-09-30 07:51:15,0,8.5,8,1,,,0
+T00430,ACC-046,configuration,P3,Scheme setup help,2026-09-30 01:06:33,2026-09-30 08:59:08,0,7.9,72,0,,,0
+T00431,ACC-040,data_sync,P3,Outlet master not updated,2026-09-30 01:39:46,2026-10-02 13:36:22,0,59.9,72,0,,,0
+T00432,ACC-042,configuration,P4,Territory mapping wrong,2026-09-30 06:57:59,2026-10-08 09:22:33,0,194.4,120,1,,,0
+T00433,ACC-033,data_sync,P3,Outlet master not updated,2026-09-30 08:43:36,2026-10-01 22:29:37,0,37.8,72,0,,,0
+T00434,ACC-043,data_sync,P4,Outlet master not updated,2026-09-30 12:49:47,2026-10-06 04:02:45,0,135.2,120,1,,,0
+T00435,ACC-033,billing,P2,Add more licences,2026-09-30 15:23:42,2026-09-30 22:46:08,0,7.4,24,0,,,0
+T00436,ACC-031,training,P3,Supervisor app walkthrough,2026-09-30 19:16:25,2026-10-01 16:31:45,0,21.3,72,0,,,0
+T00437,ACC-043,data_sync,P4,Offline data lost,2026-10-01 00:05:21,2026-10-10 18:00:47,0,233.9,120,1,,,0
+T00438,ACC-018,training,P3,How to use route planning,2026-10-01 03:05:31,2026-10-06 13:43:57,0,130.6,72,1,,,0
+T00439,ACC-004,configuration,P3,Need new price list configured,2026-10-01 11:39:15,2026-10-04 10:28:04,0,70.8,72,0,,,0
+T00440,ACC-039,data_sync,P4,Offline data lost,2026-10-02 02:27:02,2026-10-04 18:13:05,0,63.8,120,0,,,0
+T00441,ACC-031,login_access,P3,Password reset not received,2026-10-02 05:06:51,2026-10-05 22:20:20,0,89.2,72,1,,,0
+T00442,ACC-015,configuration,P4,Territory mapping wrong,2026-10-02 17:40:42,2026-10-06 15:31:40,0,93.8,120,0,,,0
+T00443,ACC-047,report_error,P4,Report export fails,2026-10-02 19:49:08,2026-10-08 21:54:07,0,146.1,120,1,,,0
+T00444,ACC-023,report_error,P3,Sales report shows wrong totals,2026-10-02 22:13:48,2026-10-04 05:22:34,0,31.1,72,0,,,0
+T00445,ACC-040,configuration,P3,Need new price list configured,2026-10-03 03:16:06,2026-10-03 15:16:15,0,12.0,72,0,,,0
+T00446,ACC-014,login_access,P4,Password reset not received,2026-10-03 07:00:52,2026-10-07 04:21:27,0,93.3,120,0,,,0
+T00447,ACC-014,training,P1,Supervisor app walkthrough,2026-10-03 10:46:54,2026-10-03 13:35:57,0,2.8,8,0,,,0
+T00448,ACC-033,data_sync,P4,Outlet master not updated,2026-10-03 11:29:10,2026-10-06 23:20:40,0,83.9,120,0,,,0
+T00449,ACC-040,configuration,P3,Need new price list configured,2026-10-03 13:02:09,2026-10-04 11:41:22,0,22.7,72,0,,,0
+T00450,ACC-004,data_sync,P3,Orders not syncing from mobile,2026-10-03 16:33:01,2026-10-05 22:02:56,0,53.5,72,0,,,0
+T00451,ACC-031,training,P2,How to use route planning,2026-10-04 01:55:11,2026-10-04 08:53:15,0,7.0,24,0,,,0
+T00452,ACC-035,report_error,P4,Report export fails,2026-10-04 02:14:32,2026-10-07 06:31:40,0,76.3,120,0,,,0
+T00453,ACC-021,login_access,P2,Password reset not received,2026-10-04 04:03:30,2026-10-05 05:57:53,0,25.9,24,1,,,0
+T00454,ACC-014,data_sync,P3,Offline data lost,2026-10-04 10:55:16,2026-10-06 03:47:16,0,40.9,72,0,,,0
+T00455,ACC-014,training,P2,Supervisor app walkthrough,2026-10-04 12:17:23,2026-10-04 23:52:08,0,11.6,24,0,,,0
+T00456,ACC-035,report_error,P3,Sales report shows wrong totals,2026-10-04 16:18:01,2026-10-09 15:51:22,0,119.6,72,1,,,0
+T00457,ACC-043,data_sync,P2,Offline data lost,2026-10-04 16:45:42,2026-10-05 05:52:44,0,13.1,24,0,,,0
+T00458,ACC-033,login_access,P3,Password reset not received,2026-10-04 18:11:01,2026-10-22 08:15:35,0,422.1,72,1,,,0
+T00459,ACC-020,login_access,P1,Password reset not received,2026-10-05 01:19:14,2026-10-05 03:54:43,0,2.6,8,0,,,0
+T00460,ACC-040,billing,P3,Add more licences,2026-10-05 06:31:13,2026-10-06 21:22:44,0,38.9,72,0,,,0
+T00461,ACC-005,configuration,P3,Scheme setup help,2026-10-05 10:53:04,2026-10-07 08:22:38,0,45.5,72,0,,,0
+T00462,ACC-030,login_access,P3,Password reset not received,2026-10-05 11:05:16,2026-10-07 23:40:25,0,60.6,72,0,,,0
+T00463,ACC-038,configuration,P3,Scheme setup help,2026-10-05 13:04:56,2026-10-08 12:15:40,0,71.2,72,0,,,0
+T00464,ACC-028,report_error,P2,Report export fails,2026-10-05 13:45:13,2026-10-06 19:48:36,0,30.1,24,1,,,0
+T00465,ACC-030,data_sync,P4,Orders not syncing from mobile,2026-10-05 17:26:32,2026-10-07 21:08:28,0,51.7,120,0,,,0
+T00466,ACC-014,training,P3,Supervisor app walkthrough,2026-10-05 23:47:26,2026-10-08 16:21:19,0,64.6,72,0,,,0
+T00467,ACC-032,report_error,P4,Dashboard not loading,2026-10-06 02:40:20,2026-10-07 23:22:31,0,44.7,120,0,,,0
+T00468,ACC-031,data_sync,P4,Outlet master not updated,2026-10-07 06:49:37,2026-10-10 04:05:10,0,69.3,120,0,,,0
+T00469,ACC-032,billing,P3,Invoice seat count query,2026-10-07 16:25:52,2026-10-08 14:41:07,0,22.3,72,0,,,0
+T00470,ACC-026,training,P4,Training needed for new reps,2026-10-07 17:02:29,2026-10-09 04:37:54,0,35.6,120,0,,,0
+T00471,ACC-019,data_sync,P3,Orders not syncing from mobile,2026-10-08 06:57:55,2026-10-10 03:47:15,0,44.8,72,0,,,0
+T00472,ACC-014,login_access,P2,Rep cannot log in,2026-10-08 07:27:14,2026-10-08 18:15:18,0,10.8,24,0,,,0
+T00473,ACC-032,training,P3,How to use route planning,2026-10-08 14:06:38,2026-10-09 04:29:58,0,14.4,72,0,,,0
+T00474,ACC-033,login_access,P4,New user not activated,2026-10-08 19:03:23,2026-10-14 05:32:24,0,130.5,120,1,,,0
+T00475,ACC-037,training,P2,Supervisor app walkthrough,2026-10-08 20:32:14,2026-10-09 06:50:32,0,10.3,24,0,,,0
+T00476,ACC-040,billing,P1,Invoice seat count query,2026-10-09 00:56:48,2026-10-09 03:39:40,0,2.7,8,0,,,0
+T00477,ACC-030,report_error,P4,Report export fails,2026-10-09 02:33:21,2026-10-10 07:28:53,0,28.9,120,0,,,0
+T00478,ACC-031,report_error,P4,Report export fails,2026-10-09 03:51:55,2026-10-10 23:16:51,0,43.4,120,0,,,0
+T00479,ACC-009,training,P2,Training needed for new reps,2026-10-09 06:02:37,2026-10-10 05:24:38,0,23.4,24,0,,,0
+T00480,ACC-042,configuration,P3,Scheme setup help,2026-10-09 16:21:05,2026-10-12 00:26:22,0,56.1,72,0,,,0
+T00481,ACC-012,report_error,P4,Dashboard not loading,2026-10-09 21:14:20,2026-10-11 08:55:30,0,35.7,120,0,,,0
+T00482,ACC-040,data_sync,P2,Orders not syncing from mobile,2026-10-09 23:52:37,2026-10-10 22:58:19,0,23.1,24,0,,,0
+T00483,ACC-008,configuration,P3,Need new price list configured,2026-10-10 03:12:23,2026-10-11 17:41:28,0,38.5,72,0,,,0
+T00484,ACC-035,training,P3,Training needed for new reps,2026-10-10 04:31:09,2026-10-15 06:52:34,0,122.4,72,1,,,0
+T00485,ACC-001,billing,P4,Renewal quote request,2026-10-10 06:34:06,2026-10-12 22:23:19,0,63.8,120,0,,,0
+T00486,ACC-037,report_error,P2,Report export fails,2026-10-10 16:55:44,2026-10-11 03:16:07,0,10.3,24,0,,,0
+T00487,ACC-044,training,P2,Supervisor app walkthrough,2026-10-11 03:44:53,2026-10-12 19:30:47,0,39.8,24,1,,,0
+T00488,ACC-030,data_sync,P4,Outlet master not updated,2026-10-11 13:31:04,2026-10-12 02:58:55,0,13.5,120,0,,,0
+T00489,ACC-030,configuration,P1,Territory mapping wrong,2026-10-11 15:46:49,2026-10-12 03:26:57,0,11.7,8,1,,,0
+T00490,ACC-014,configuration,P3,Territory mapping wrong,2026-10-11 16:52:40,2026-10-13 08:16:02,0,39.4,72,0,,,0
+T00491,ACC-024,data_sync,P3,Outlet master not updated,2026-10-11 20:05:41,2026-10-12 21:11:46,0,25.1,72,0,,,0
+T00492,ACC-039,configuration,P4,Scheme setup help,2026-10-12 01:43:44,2026-10-13 23:56:14,0,46.2,120,0,,,0
+T00493,ACC-009,data_sync,P2,Offline data lost,2026-10-12 02:37:24,2026-10-13 17:22:01,0,38.7,24,1,,,0
+T00494,ACC-032,configuration,P1,Scheme setup help,2026-10-12 07:06:59,2026-10-13 06:14:14,0,23.1,8,1,,,0
+T00495,ACC-001,report_error,P3,Sales report shows wrong totals,2026-10-12 13:20:08,2026-10-13 16:31:29,0,27.2,72,0,,,0
+T00496,ACC-032,report_error,P3,Sales report shows wrong totals,2026-10-12 17:16:28,2026-10-16 06:04:47,0,84.8,72,1,,,0
+T00497,ACC-035,login_access,P4,Rep cannot log in,2026-10-12 19:45:59,2026-10-15 01:22:32,0,53.6,120,0,,,0
+T00498,ACC-001,training,P4,Training needed for new reps,2026-10-12 21:44:31,2026-10-15 04:37:16,0,54.9,120,0,,,0
+T00499,ACC-047,billing,P3,Add more licences,2026-10-12 22:49:41,2026-10-14 16:06:37,0,41.3,72,0,,,0
+T00500,ACC-039,configuration,P3,Need new price list configured,2026-10-13 03:59:39,2026-10-15 03:42:13,0,47.7,72,0,,,0
+T00501,ACC-014,configuration,P3,Scheme setup help,2026-10-13 10:23:28,2026-10-17 16:47:43,0,102.4,72,1,,,0
+T00502,ACC-027,data_sync,P3,Offline data lost,2026-10-13 14:49:01,2026-10-15 18:08:25,0,51.3,72,0,,,0
+T00503,ACC-010,billing,P3,Add more licences,2026-10-13 15:17:14,2026-10-14 21:54:15,0,30.6,72,0,,,0
+T00504,ACC-040,data_sync,P2,Orders not syncing from mobile,2026-10-13 16:30:24,2026-10-14 06:58:54,0,14.5,24,0,,,0
+T00505,ACC-043,data_sync,P3,Offline data lost,2026-10-13 17:31:35,2026-10-14 11:52:43,0,18.4,72,0,,,0
+T00506,ACC-047,report_error,P3,Dashboard not loading,2026-10-13 17:39:46,2026-10-15 20:02:26,0,50.4,72,0,,,0
+T00507,ACC-040,configuration,P2,Territory mapping wrong,2026-10-13 17:53:49,2026-10-14 14:39:17,0,20.8,24,0,,,0
+T00508,ACC-035,data_sync,P4,Offline data lost,2026-10-13 21:19:26,2026-10-15 08:13:51,0,34.9,120,0,,,0
+T00509,ACC-040,training,P3,Supervisor app walkthrough,2026-10-14 03:50:13,2026-10-17 13:24:19,0,81.6,72,1,,,0
+T00510,ACC-026,billing,P3,Add more licences,2026-10-14 12:53:25,2026-10-15 17:29:49,0,28.6,72,0,,,0
+T00511,ACC-004,training,P3,Supervisor app walkthrough,2026-10-14 19:18:59,2026-11-08 13:03:31,0,593.7,72,1,,,0
+T00512,ACC-043,login_access,P3,Password reset not received,2026-10-14 20:26:27,2026-10-18 12:04:23,0,87.6,72,1,,,0
+T00513,ACC-028,configuration,P3,Territory mapping wrong,2026-10-14 21:35:40,2026-10-16 22:59:02,0,49.4,72,0,,,0
+T00514,ACC-014,data_sync,P3,Offline data lost,2026-10-15 05:24:08,2026-10-18 19:12:36,0,85.8,72,1,,,0
+T00515,ACC-013,login_access,P1,Password reset not received,2026-10-15 06:20:43,2026-10-15 09:01:41,0,2.7,8,0,,,0
+T00516,ACC-028,report_error,P3,Report export fails,2026-10-15 11:18:15,2026-10-16 18:43:44,0,31.4,72,0,,,0
+T00517,ACC-021,data_sync,P3,Outlet master not updated,2026-10-15 15:15:08,2026-10-19 06:06:11,0,86.9,72,1,,,0
+T00518,ACC-016,training,P4,Training needed for new reps,2026-10-15 16:51:38,2026-10-17 01:37:56,0,32.8,120,0,,,0
+T00519,ACC-026,data_sync,P4,Orders not syncing from mobile,2026-10-15 17:11:54,2026-10-18 00:17:54,0,55.1,120,0,,,0
+T00520,ACC-008,billing,P3,Renewal quote request,2026-10-15 20:04:40,2026-11-05 20:17:51,0,504.2,72,1,,,0
+T00521,ACC-029,report_error,P4,Report export fails,2026-10-15 23:41:37,2026-11-05 23:04:14,0,503.4,120,1,,,0
+T00522,ACC-031,configuration,P4,Territory mapping wrong,2026-10-16 02:57:54,2026-10-22 20:30:33,0,161.5,120,1,,,0
+T00523,ACC-010,login_access,P4,Password reset not received,2026-10-16 03:27:37,2026-10-22 00:21:41,0,140.9,120,1,,,0
+T00524,ACC-006,report_error,P1,Sales report shows wrong totals,2026-10-16 05:22:31,2026-10-16 07:31:07,0,2.1,8,0,,,0
+T00525,ACC-040,login_access,P4,Rep cannot log in,2026-10-16 07:32:33,2026-10-20 16:42:46,0,105.2,120,0,,,0
+T00526,ACC-048,data_sync,P3,Offline data lost,2026-10-16 07:36:37,2026-10-18 04:30:35,0,44.9,72,0,,,0
+T00527,ACC-040,login_access,P3,Password reset not received,2026-10-16 09:05:02,2026-10-20 09:23:47,0,96.3,72,1,,,0
+T00528,ACC-031,report_error,P3,Sales report shows wrong totals,2026-10-16 18:06:10,2026-10-17 14:38:47,0,20.5,72,0,,,0
+T00529,ACC-008,training,P3,Supervisor app walkthrough,2026-10-16 23:30:56,2026-10-17 17:47:12,0,18.3,72,0,,,0
+T00530,ACC-027,report_error,P2,Dashboard not loading,2026-10-17 03:10:14,2026-10-17 23:03:22,0,19.9,24,0,,,0
+T00531,ACC-043,billing,P4,Renewal quote request,2026-10-17 06:57:11,2026-10-19 14:04:07,0,55.1,120,0,,,0
+T00532,ACC-047,login_access,P3,New user not activated,2026-10-17 16:10:51,2026-10-19 07:31:15,0,39.3,72,0,,,0
+T00533,ACC-035,data_sync,P1,Offline data lost,2026-10-18 01:55:16,2026-10-19 15:36:29,0,37.7,8,1,,,0
+T00534,ACC-006,report_error,P4,Dashboard not loading,2026-10-18 12:28:06,2026-10-20 20:04:06,0,55.6,120,0,,,0
+T00535,ACC-040,login_access,P4,New user not activated,2026-10-18 17:20:28,2026-10-20 07:52:02,0,38.5,120,0,,,0
+T00536,ACC-022,report_error,P4,Sales report shows wrong totals,2026-10-18 18:32:23,2026-10-19 17:40:18,0,23.1,120,0,,,0
+T00537,ACC-031,training,P4,Supervisor app walkthrough,2026-10-18 18:47:39,2026-11-06 21:08:17,0,458.3,120,1,,,0
+T00538,ACC-040,configuration,P4,Scheme setup help,2026-10-19 01:08:22,2026-10-20 07:29:46,0,30.4,120,0,,,0
+T00539,ACC-031,login_access,P3,Rep cannot log in,2026-10-19 01:32:06,2026-10-22 01:03:42,0,71.5,72,0,,,0
+T00540,ACC-036,data_sync,P3,Offline data lost,2026-10-19 03:58:40,2026-10-20 15:49:34,0,35.8,72,0,,,0
+T00541,ACC-014,billing,P2,Add more licences,2026-10-19 09:19:23,2026-10-22 06:16:18,0,68.9,24,1,,,0
+T00542,ACC-044,login_access,P3,Password reset not received,2026-10-19 12:50:16,2026-10-20 15:47:55,0,27.0,72,0,,,0
+T00543,ACC-001,login_access,P4,Rep cannot log in,2026-10-19 19:28:04,2026-10-22 21:10:47,0,73.7,120,0,,,0
+T00544,ACC-031,billing,P3,Renewal quote request,2026-10-19 19:57:51,2026-10-22 17:33:30,0,69.6,72,0,,,0
+T00545,ACC-035,training,P3,Supervisor app walkthrough,2026-10-19 22:59:16,2026-10-31 10:37:44,0,275.6,72,1,,,0
+T00546,ACC-009,configuration,P4,Scheme setup help,2026-10-20 06:56:33,2026-11-06 22:19:17,0,423.4,120,1,,,0
+T00547,ACC-005,billing,P3,Add more licences,2026-10-20 08:26:21,2026-10-21 17:19:00,0,32.9,72,0,,,0
+T00548,ACC-033,configuration,P4,Scheme setup help,2026-10-20 16:07:14,2026-10-26 21:29:57,0,149.4,120,1,,,0
+T00549,ACC-030,report_error,P3,Sales report shows wrong totals,2026-10-20 18:04:36,2026-10-21 17:49:17,0,23.7,72,0,,,0
+T00550,ACC-033,data_sync,P1,Offline data lost,2026-10-20 19:23:26,2026-10-21 03:09:20,0,7.8,8,0,,,0
+T00551,ACC-020,configuration,P4,Territory mapping wrong,2026-10-21 01:48:02,2026-10-27 11:45:27,0,154.0,120,1,,,0
+T00552,ACC-033,report_error,P4,Report export fails,2026-10-21 06:06:10,2026-10-23 04:26:35,0,46.3,120,0,,,0
+T00553,ACC-031,data_sync,P4,Orders not syncing from mobile,2026-10-21 08:52:57,2026-10-26 05:37:46,0,116.7,120,0,,,0
+T00554,ACC-030,data_sync,P2,Outlet master not updated,2026-10-21 12:47:16,2026-10-22 03:42:33,0,14.9,24,0,,,0
+T00555,ACC-043,billing,P4,Add more licences,2026-10-21 17:34:01,2026-10-28 17:30:26,0,167.9,120,1,,,0
+T00556,ACC-040,training,P3,Supervisor app walkthrough,2026-10-21 17:47:59,2026-10-22 23:46:29,0,30.0,72,0,,,0
+T00557,ACC-033,configuration,P4,Need new price list configured,2026-10-21 20:43:23,2026-10-23 07:25:27,0,34.7,120,0,,,0
+T00558,ACC-028,report_error,P3,Report export fails,2026-10-22 03:04:56,2026-10-23 12:52:34,0,33.8,72,0,,,0
+T00559,ACC-042,report_error,P4,Sales report shows wrong totals,2026-10-22 15:38:37,2026-10-28 15:20:42,0,143.7,120,1,,,0
+T00560,ACC-010,login_access,P2,New user not activated,2026-10-22 18:04:51,2026-10-23 12:59:55,0,18.9,24,0,,,0
+T00561,ACC-040,login_access,P1,Password reset not received,2026-10-22 22:35:10,2026-10-23 01:32:09,0,2.9,8,0,,,0
+T00562,ACC-004,data_sync,P3,Offline data lost,2026-10-22 22:51:38,2026-10-24 05:21:06,0,30.5,72,0,,,0
+T00563,ACC-009,data_sync,P3,Outlet master not updated,2026-10-23 02:32:59,2026-10-24 03:40:07,0,25.1,72,0,,,0
+T00564,ACC-021,data_sync,P3,Outlet master not updated,2026-10-23 08:41:07,2026-10-26 00:19:16,0,63.6,72,0,,,0
+T00565,ACC-037,report_error,P1,Dashboard not loading,2026-10-23 10:07:32,2026-10-23 11:57:18,0,1.8,8,0,,,0
+T00566,ACC-041,report_error,P2,Dashboard not loading,2026-10-23 10:14:46,2026-10-23 21:06:48,0,10.9,24,0,,,0
+T00567,ACC-009,data_sync,P2,Orders not syncing from mobile,2026-10-23 12:19:11,2026-10-25 04:52:53,0,40.6,24,1,,,0
+T00568,ACC-041,report_error,P1,Dashboard not loading,2026-10-23 12:27:09,2026-10-24 01:57:14,0,13.5,8,1,,,0
+T00569,ACC-036,report_error,P3,Dashboard not loading,2026-10-23 13:44:20,2026-10-26 12:25:01,0,70.7,72,0,,,0
+T00570,ACC-004,training,P3,Training needed for new reps,2026-10-23 23:39:56,2026-10-25 09:32:18,0,33.9,72,0,,,0
+T00571,ACC-013,training,P3,Training needed for new reps,2026-10-24 07:42:12,2026-10-26 20:03:00,0,60.3,72,0,,,0
+T00572,ACC-033,data_sync,P3,Offline data lost,2026-10-24 08:09:35,2026-11-01 04:46:31,0,188.6,72,1,,,0
+T00573,ACC-040,report_error,P4,Report export fails,2026-10-24 09:28:44,2026-10-28 04:34:49,0,91.1,120,0,,,0
+T00574,ACC-014,data_sync,P4,Orders not syncing from mobile,2026-10-24 14:39:14,2026-10-29 10:19:07,0,115.7,120,0,,,0
+T00575,ACC-009,configuration,P4,Scheme setup help,2026-10-24 20:36:07,2026-10-27 17:47:38,0,69.2,120,0,,,0
+T00576,ACC-043,billing,P3,Invoice seat count query,2026-10-25 00:35:24,2026-10-28 09:48:01,0,81.2,72,1,,,0
+T00577,ACC-041,login_access,P1,Rep cannot log in,2026-10-25 01:22:15,2026-10-25 05:48:28,0,4.4,8,0,,,0
+T00578,ACC-033,login_access,P4,Rep cannot log in,2026-10-25 06:29:32,,1,641.5,120,1,>14d,Account health Red,1
+T00579,ACC-028,data_sync,P4,Offline data lost,2026-10-25 06:39:46,2026-11-03 03:00:00,0,212.3,120,1,,,0
+T00580,ACC-047,data_sync,P1,Orders not syncing from mobile,2026-10-25 15:10:57,2026-10-27 07:43:52,0,40.5,8,1,,,0
+T00581,ACC-029,report_error,P2,Report export fails,2026-10-25 17:00:11,2026-10-26 04:05:13,0,11.1,24,0,,,0
+T00582,ACC-047,data_sync,P3,Orders not syncing from mobile,2026-10-25 17:04:05,2026-10-26 23:35:59,0,30.5,72,0,,,0
+T00583,ACC-031,configuration,P3,Need new price list configured,2026-10-25 22:11:34,2026-10-27 03:38:03,0,29.4,72,0,,,0
+T00584,ACC-037,configuration,P4,Scheme setup help,2026-10-26 01:08:16,,1,622.9,120,1,>14d,,0
+T00585,ACC-014,configuration,P4,Territory mapping wrong,2026-10-26 03:36:22,2026-10-26 17:36:52,0,14.0,120,0,,,0
+T00586,ACC-033,data_sync,P2,Orders not syncing from mobile,2026-10-27 00:13:40,2026-10-27 06:30:52,0,6.3,24,0,,,0
+T00587,ACC-037,login_access,P2,Rep cannot log in,2026-10-27 03:15:19,2026-10-28 01:52:46,0,22.6,24,0,,,0
+T00588,ACC-020,login_access,P4,Password reset not received,2026-10-27 05:17:15,2026-10-28 14:02:10,0,32.7,120,0,,,0
+T00589,ACC-010,training,P4,Supervisor app walkthrough,2026-10-27 06:50:19,2026-11-14 23:24:27,0,448.6,120,1,,,0
+T00590,ACC-005,login_access,P4,Rep cannot log in,2026-10-27 10:42:37,2026-10-29 11:13:02,0,48.5,120,0,,,0
+T00591,ACC-033,data_sync,P2,Outlet master not updated,2026-10-27 12:41:48,2026-10-29 02:19:38,0,37.6,24,1,,,0
+T00592,ACC-031,configuration,P3,Need new price list configured,2026-10-27 15:34:37,2026-10-31 15:11:22,0,95.6,72,1,,,0
+T00593,ACC-010,login_access,P4,New user not activated,2026-10-27 16:17:35,2026-10-29 15:25:39,0,47.1,120,0,,,0
+T00594,ACC-024,login_access,P4,New user not activated,2026-10-28 00:36:55,2026-10-31 19:20:54,0,90.7,120,0,,,0
+T00595,ACC-040,configuration,P3,Territory mapping wrong,2026-10-28 06:48:09,2026-10-30 20:53:07,0,62.1,72,0,,,0
+T00596,ACC-037,report_error,P3,Report export fails,2026-10-28 08:31:37,2026-10-28 17:13:46,0,8.7,72,0,,,0
+T00597,ACC-044,login_access,P3,New user not activated,2026-10-28 11:14:39,2026-10-30 11:53:59,0,48.7,72,0,,,0
+T00598,ACC-033,configuration,P4,Need new price list configured,2026-10-28 12:42:13,2026-10-30 05:31:12,0,40.8,120,0,,,0
+T00599,ACC-039,report_error,P3,Dashboard not loading,2026-10-28 20:57:55,2026-10-30 13:50:17,0,40.9,72,0,,,0
+T00600,ACC-016,training,P3,How to use route planning,2026-10-29 04:10:41,2026-10-30 03:06:48,0,22.9,72,0,,,0
+T00601,ACC-008,training,P3,Training needed for new reps,2026-10-29 10:26:52,2026-10-30 07:57:15,0,21.5,72,0,,,0
+T00602,ACC-040,report_error,P3,Dashboard not loading,2026-10-29 11:29:11,2026-10-31 15:15:55,0,51.8,72,0,,,0
+T00603,ACC-033,report_error,P2,Dashboard not loading,2026-10-30 01:00:59,2026-10-30 07:14:00,0,6.2,24,0,,,0
+T00604,ACC-024,report_error,P2,Sales report shows wrong totals,2026-10-30 09:34:59,2026-10-31 07:11:12,0,21.6,24,0,,,0
+T00605,ACC-047,report_error,P1,Sales report shows wrong totals,2026-10-30 18:04:15,2026-10-30 20:27:14,0,2.4,8,0,,,0
+T00606,ACC-013,configuration,P3,Territory mapping wrong,2026-10-30 19:05:58,2026-11-01 07:02:36,0,35.9,72,0,,,0
+T00607,ACC-047,report_error,P3,Dashboard not loading,2026-10-30 19:54:56,2026-10-31 11:31:42,0,15.6,72,0,,,0
+T00608,ACC-022,login_access,P3,Password reset not received,2026-10-30 21:36:56,2026-10-31 18:40:58,0,21.1,72,0,,,0
+T00609,ACC-009,data_sync,P2,Offline data lost,2026-10-30 23:36:15,2026-10-31 16:08:55,0,16.5,24,0,,,0
+T00610,ACC-031,data_sync,P2,Offline data lost,2026-10-31 12:36:59,2026-11-01 02:22:03,0,13.8,24,0,,,0
+T00611,ACC-014,report_error,P3,Dashboard not loading,2026-10-31 22:03:13,2026-11-10 12:40:08,0,230.6,72,1,,,0
+T00612,ACC-047,login_access,P1,Password reset not received,2026-10-31 23:53:38,2026-11-01 08:20:21,0,8.4,8,1,,,0
+T00613,ACC-022,configuration,P4,Territory mapping wrong,2026-11-01 00:31:26,2026-11-02 16:40:57,0,40.2,120,0,,,0
+T00614,ACC-029,data_sync,P2,Orders not syncing from mobile,2026-11-01 03:17:13,2026-11-02 06:12:23,0,26.9,24,1,,,0
+T00615,ACC-005,training,P2,Supervisor app walkthrough,2026-11-01 04:56:06,2026-11-01 19:06:12,0,14.2,24,0,,,0
+T00616,ACC-035,report_error,P3,Report export fails,2026-11-01 09:50:47,2026-11-05 17:32:38,0,103.7,72,1,,,0
+T00617,ACC-027,data_sync,P4,Orders not syncing from mobile,2026-11-01 17:27:06,2026-11-05 00:43:03,0,79.3,120,0,,,0
+T00618,ACC-021,configuration,P1,Territory mapping wrong,2026-11-01 21:06:10,2026-11-01 23:23:07,0,2.3,8,0,,,0
+T00619,ACC-031,training,P3,Supervisor app walkthrough,2026-11-02 00:22:04,2026-11-03 15:30:42,0,39.1,72,0,,,0
+T00620,ACC-031,login_access,P3,Rep cannot log in,2026-11-02 00:48:13,2026-11-04 14:24:57,0,61.6,72,0,,,0
+T00621,ACC-043,configuration,P1,Territory mapping wrong,2026-11-02 04:22:36,2026-11-02 11:24:35,0,7.0,8,0,,,0
+T00622,ACC-031,training,P3,Training needed for new reps,2026-11-02 05:25:05,2026-11-08 00:53:59,0,139.5,72,1,,,0
+T00623,ACC-012,configuration,P3,Territory mapping wrong,2026-11-02 06:54:27,2026-11-04 10:58:02,0,52.1,72,0,,,0
+T00624,ACC-043,data_sync,P1,Outlet master not updated,2026-11-02 16:39:36,2026-11-02 20:35:55,0,3.9,8,0,,,0
+T00625,ACC-002,report_error,P3,Sales report shows wrong totals,2026-11-02 18:13:01,2026-11-05 03:02:23,0,56.8,72,0,,,0
+T00626,ACC-027,data_sync,P1,Offline data lost,2026-11-02 21:53:25,2026-11-02 23:34:03,0,1.7,8,0,,,0
+T00627,ACC-014,configuration,P1,Scheme setup help,2026-11-02 22:12:31,2026-11-03 03:18:57,0,5.1,8,0,,,0
+T00628,ACC-040,configuration,P3,Scheme setup help,2026-11-03 01:28:13,2026-11-04 15:49:06,0,38.3,72,0,,,0
+T00629,ACC-039,training,P3,How to use route planning,2026-11-03 07:31:58,2026-11-03 20:07:50,0,12.6,72,0,,,0
+T00630,ACC-026,configuration,P2,Scheme setup help,2026-11-03 14:03:09,2026-11-04 01:06:19,0,11.1,24,0,,,0
+T00631,ACC-025,configuration,P3,Need new price list configured,2026-11-03 14:16:55,2026-11-06 02:12:28,0,59.9,72,0,,,0
+T00632,ACC-014,configuration,P3,Scheme setup help,2026-11-03 14:48:24,2026-11-05 11:30:06,0,44.7,72,0,,,0
+T00633,ACC-040,data_sync,P2,Outlet master not updated,2026-11-03 17:52:13,2026-11-04 05:44:39,0,11.9,24,0,,,0
+T00634,ACC-033,data_sync,P2,Outlet master not updated,2026-11-03 19:06:54,2026-11-04 00:58:27,0,5.9,24,0,,,0
+T00635,ACC-010,training,P4,Training needed for new reps,2026-11-03 19:36:50,2026-11-08 22:09:48,0,122.5,120,1,,,0
+T00636,ACC-037,data_sync,P2,Outlet master not updated,2026-11-04 14:26:21,2026-11-05 02:53:28,0,12.5,24,0,,,0
+T00637,ACC-025,login_access,P2,Password reset not received,2026-11-04 15:34:39,2026-11-04 23:52:52,0,8.3,24,0,,,0
+T00638,ACC-009,billing,P4,Renewal quote request,2026-11-04 17:03:17,2026-11-08 01:19:14,0,80.3,120,0,,,0
+T00639,ACC-041,configuration,P3,Scheme setup help,2026-11-04 20:04:49,2026-11-07 15:19:17,0,67.2,72,0,,,0
+T00640,ACC-038,data_sync,P2,Offline data lost,2026-11-04 21:32:22,2026-11-05 07:20:16,0,9.8,24,0,,,0
+T00641,ACC-001,data_sync,P2,Outlet master not updated,2026-11-04 22:33:38,2026-11-05 13:19:32,0,14.8,24,0,,,0
+T00642,ACC-040,training,P3,Training needed for new reps,2026-11-05 02:52:31,2026-11-11 12:30:46,0,153.6,72,1,,,0
+T00643,ACC-025,training,P3,Training needed for new reps,2026-11-05 03:41:18,2026-11-10 05:02:24,0,121.4,72,1,,,0
+T00644,ACC-039,configuration,P2,Scheme setup help,2026-11-05 04:41:20,2026-11-05 17:10:39,0,12.5,24,0,,,0
+T00645,ACC-046,billing,P4,Invoice seat count query,2026-11-05 05:57:53,2026-11-09 08:50:16,0,98.9,120,0,,,0
+T00646,ACC-031,configuration,P3,Scheme setup help,2026-11-05 07:23:28,2026-11-06 01:55:17,0,18.5,72,0,,,0
+T00647,ACC-026,login_access,P3,New user not activated,2026-11-05 16:49:55,2026-11-06 15:57:28,0,23.1,72,0,,,0
+T00648,ACC-025,data_sync,P3,Orders not syncing from mobile,2026-11-06 02:55:49,2026-11-06 16:12:56,0,13.3,72,0,,,0
+T00649,ACC-029,report_error,P4,Report export fails,2026-11-06 03:56:44,2026-11-08 18:56:17,0,63.0,120,0,,,0
+T00650,ACC-040,configuration,P3,Need new price list configured,2026-11-06 04:33:22,2026-11-08 08:00:13,0,51.4,72,0,,,0
+T00651,ACC-014,training,P2,Supervisor app walkthrough,2026-11-06 05:14:11,2026-11-06 11:56:39,0,6.7,24,0,,,0
+T00652,ACC-041,data_sync,P1,Outlet master not updated,2026-11-06 07:08:47,2026-11-06 09:37:13,0,2.5,8,0,,,0
+T00653,ACC-047,training,P4,How to use route planning,2026-11-06 09:39:12,2026-11-08 16:12:35,0,54.6,120,0,,,0
+T00654,ACC-035,report_error,P3,Report export fails,2026-11-06 12:46:22,2026-11-12 07:07:12,0,138.3,72,1,,,0
+T00655,ACC-010,login_access,P4,Password reset not received,2026-11-06 13:50:34,,1,346.2,120,1,>14d,,0
+T00656,ACC-018,login_access,P2,New user not activated,2026-11-07 01:41:59,2026-11-07 05:21:56,0,3.7,24,0,,,0
+T00657,ACC-023,login_access,P4,New user not activated,2026-11-07 04:25:37,2026-11-12 20:42:58,0,136.3,120,1,,,0
+T00658,ACC-047,data_sync,P2,Offline data lost,2026-11-07 05:51:53,2026-11-11 17:28:14,0,107.6,24,1,,,0
+T00659,ACC-035,report_error,P3,Sales report shows wrong totals,2026-11-07 06:11:21,2026-11-08 06:55:09,0,24.7,72,0,,,0
+T00660,ACC-031,training,P1,Training needed for new reps,2026-11-07 11:59:42,2026-11-07 13:32:51,0,1.6,8,0,,,0
+T00661,ACC-041,configuration,P3,Scheme setup help,2026-11-07 19:52:16,2026-11-08 23:40:15,0,27.8,72,0,,,0
+T00662,ACC-040,configuration,P3,Need new price list configured,2026-11-07 21:57:33,2026-11-08 20:23:47,0,22.4,72,0,,,0
+T00663,ACC-008,configuration,P2,Scheme setup help,2026-11-07 22:48:51,2026-11-09 03:21:22,0,28.5,24,1,,,0
+T00664,ACC-017,data_sync,P4,Outlet master not updated,2026-11-08 06:33:22,2026-11-13 07:19:23,0,120.8,120,1,,,0
+T00665,ACC-021,report_error,P3,Dashboard not loading,2026-11-08 10:05:58,2026-11-10 18:09:17,0,56.1,72,0,,,0
+T00666,ACC-002,report_error,P3,Report export fails,2026-11-08 11:17:57,2026-11-10 03:38:58,0,40.4,72,0,,,0
+T00667,ACC-039,login_access,P2,Password reset not received,2026-11-08 13:59:16,2026-11-08 18:38:55,0,4.7,24,0,,,0
+T00668,ACC-017,login_access,P3,Password reset not received,2026-11-08 17:23:06,2026-11-09 17:57:11,0,24.6,72,0,,,0
+T00669,ACC-017,data_sync,P1,Orders not syncing from mobile,2026-11-08 19:12:00,2026-11-08 20:41:09,0,1.5,8,0,,,0
+T00670,ACC-035,login_access,P2,Password reset not received,2026-11-08 19:21:00,2026-11-09 20:14:24,0,24.9,24,1,,,0
+T00671,ACC-021,data_sync,P1,Offline data lost,2026-11-08 23:36:46,2026-11-09 23:43:48,0,24.1,8,1,,,0
+T00672,ACC-040,configuration,P3,Territory mapping wrong,2026-11-09 03:14:12,2026-11-09 14:19:28,0,11.1,72,0,,,0
+T00673,ACC-014,configuration,P3,Need new price list configured,2026-11-09 11:18:23,2026-11-11 12:05:30,0,48.8,72,0,,,0
+T00674,ACC-009,billing,P2,Renewal quote request,2026-11-09 11:59:20,2026-11-09 23:00:53,0,11.0,24,0,,,0
+T00675,ACC-017,login_access,P2,Rep cannot log in,2026-11-09 16:52:48,2026-11-10 12:34:42,0,19.7,24,0,,,0
+T00676,ACC-016,billing,P3,Renewal quote request,2026-11-09 17:18:23,2026-11-14 19:52:02,0,122.6,72,1,,,0
+T00677,ACC-039,training,P2,Training needed for new reps,2026-11-09 19:05:16,2026-11-10 05:54:17,0,10.8,24,0,,,0
+T00678,ACC-015,data_sync,P3,Offline data lost,2026-11-09 20:13:18,2026-11-11 03:45:09,0,31.5,72,0,,,0
+T00679,ACC-017,training,P3,Training needed for new reps,2026-11-09 20:28:00,2026-11-12 13:21:49,0,64.9,72,0,,,0
+T00680,ACC-040,login_access,P3,Password reset not received,2026-11-09 20:43:57,2026-11-10 21:06:31,0,24.4,72,0,,,0
+T00681,ACC-031,configuration,P4,Need new price list configured,2026-11-09 23:56:03,2026-11-11 11:37:45,0,35.7,120,0,,,0
+T00682,ACC-019,report_error,P2,Dashboard not loading,2026-11-10 03:44:05,2026-11-11 16:41:53,0,37.0,24,1,,,0
+T00683,ACC-033,data_sync,P3,Outlet master not updated,2026-11-10 04:19:16,2026-11-10 16:09:05,0,11.8,72,0,,,0
+T00684,ACC-025,report_error,P3,Dashboard not loading,2026-11-10 04:54:22,2026-11-11 22:32:42,0,41.6,72,0,,,0
+T00685,ACC-027,data_sync,P2,Orders not syncing from mobile,2026-11-10 06:55:24,,1,257.1,24,1,7-14d,P2 SLA breached,1
+T00686,ACC-017,report_error,P3,Dashboard not loading,2026-11-10 08:36:48,2026-11-12 05:54:53,0,45.3,72,0,,,0
+T00687,ACC-005,report_error,P1,Sales report shows wrong totals,2026-11-10 12:24:35,2026-11-10 18:11:01,0,5.8,8,0,,,0
+T00688,ACC-011,training,P3,Supervisor app walkthrough,2026-11-10 15:35:53,,1,248.4,72,1,7-14d,,0
+T00689,ACC-043,data_sync,P2,Offline data lost,2026-11-10 16:10:10,2026-11-11 11:42:32,0,19.5,24,0,,,0
+T00690,ACC-012,training,P4,How to use route planning,2026-11-10 17:44:02,2026-11-12 05:17:47,0,35.6,120,0,,,0
+T00691,ACC-031,configuration,P4,Scheme setup help,2026-11-10 19:19:22,2026-11-11 13:36:19,0,18.3,120,0,,,0
+T00692,ACC-028,data_sync,P4,Outlet master not updated,2026-11-10 20:35:33,2026-11-17 05:38:03,0,153.0,120,1,,,0
+T00693,ACC-047,data_sync,P1,Outlet master not updated,2026-11-11 01:36:33,2026-11-11 04:26:27,0,2.8,8,0,,,0
+T00694,ACC-009,data_sync,P3,Offline data lost,2026-11-11 05:24:19,2026-11-14 03:06:19,0,69.7,72,0,,,0
+T00695,ACC-013,billing,P2,Add more licences,2026-11-11 06:10:35,2026-11-12 05:23:05,0,23.2,24,0,,,0
+T00696,ACC-033,report_error,P4,Report export fails,2026-11-11 07:23:35,2026-11-12 01:19:57,0,17.9,120,0,,,0
+T00697,ACC-016,report_error,P1,Sales report shows wrong totals,2026-11-11 12:35:46,2026-11-11 19:34:12,0,7.0,8,0,,,0
+T00698,ACC-019,data_sync,P3,Offline data lost,2026-11-11 16:14:14,2026-11-15 00:03:53,0,79.8,72,1,,,0
+T00699,ACC-017,report_error,P4,Report export fails,2026-11-11 18:33:33,2026-11-18 04:20:26,0,153.8,120,1,,,0
+T00700,ACC-039,training,P4,How to use route planning,2026-11-11 20:05:16,2026-11-14 13:49:15,0,65.7,120,0,,,0
+T00701,ACC-033,data_sync,P1,Offline data lost,2026-11-11 20:12:29,2026-11-12 09:32:15,0,13.3,8,1,,,0
+T00702,ACC-038,billing,P3,Invoice seat count query,2026-11-11 20:24:49,2026-11-14 03:38:32,0,55.2,72,0,,,0
+T00703,ACC-008,login_access,P3,New user not activated,2026-11-11 20:34:11,2026-11-13 02:20:07,0,29.8,72,0,,,0
+T00704,ACC-034,login_access,P3,Password reset not received,2026-11-12 00:19:36,2026-11-13 14:43:26,0,38.4,72,0,,,0
+T00705,ACC-022,configuration,P3,Territory mapping wrong,2026-11-12 06:42:59,2026-11-13 17:36:50,0,34.9,72,0,,,0
+T00706,ACC-033,login_access,P4,Password reset not received,2026-11-12 11:33:21,2026-11-16 18:26:51,0,102.9,120,0,,,0
+T00707,ACC-028,configuration,P3,Need new price list configured,2026-11-12 12:31:54,2026-11-13 20:40:55,0,32.2,72,0,,,0
+T00708,ACC-010,configuration,P3,Territory mapping wrong,2026-11-12 13:30:03,2026-11-18 23:09:16,0,153.7,72,1,,,0
+T00709,ACC-043,data_sync,P1,Outlet master not updated,2026-11-12 20:03:21,2026-11-13 00:31:18,0,4.5,8,0,,,0
+T00710,ACC-040,training,P3,Training needed for new reps,2026-11-13 00:51:36,2026-11-14 04:17:56,0,27.4,72,0,,,0
+T00711,ACC-025,training,P4,How to use route planning,2026-11-13 01:03:51,2026-11-15 15:29:41,0,62.4,120,0,,,0
+T00712,ACC-014,data_sync,P3,Outlet master not updated,2026-11-13 03:08:56,2026-11-14 12:14:58,0,33.1,72,0,,,0
+T00713,ACC-014,configuration,P4,Scheme setup help,2026-11-13 03:20:28,2026-11-16 02:42:51,0,71.4,120,0,,,0
+T00714,ACC-021,data_sync,P3,Outlet master not updated,2026-11-13 06:16:00,2026-11-15 13:22:17,0,55.1,72,0,,,0
+T00715,ACC-025,billing,P4,Renewal quote request,2026-11-13 13:39:26,2026-11-17 15:40:54,0,98.0,120,0,,,0
+T00716,ACC-043,configuration,P2,Scheme setup help,2026-11-13 17:42:27,2026-11-14 23:57:30,0,30.3,24,1,,,0
+T00717,ACC-039,login_access,P4,New user not activated,2026-11-13 19:19:11,2026-11-15 12:54:30,0,41.6,120,0,,,0
+T00718,ACC-031,configuration,P4,Need new price list configured,2026-11-13 19:37:07,2026-11-16 05:16:39,0,57.7,120,0,,,0
+T00719,ACC-041,data_sync,P2,Offline data lost,2026-11-13 21:25:54,2026-11-15 06:40:58,0,33.3,24,1,,,0
+T00720,ACC-028,report_error,P2,Report export fails,2026-11-14 00:19:04,2026-11-16 00:15:34,0,47.9,24,1,,,0
+T00721,ACC-008,report_error,P3,Report export fails,2026-11-14 07:59:55,2026-11-15 11:02:18,0,27.0,72,0,,,0
+T00722,ACC-041,report_error,P1,Dashboard not loading,2026-11-14 21:16:33,2026-11-15 03:54:21,0,6.6,8,0,,,0
+T00723,ACC-004,configuration,P2,Need new price list configured,2026-11-14 22:27:58,2026-11-15 04:36:45,0,6.1,24,0,,,0
+T00724,ACC-025,data_sync,P4,Orders not syncing from mobile,2026-11-14 22:47:34,2026-11-19 08:36:51,0,105.8,120,0,,,0
+T00725,ACC-014,data_sync,P3,Offline data lost,2026-11-15 00:13:02,2026-11-16 10:58:21,0,34.8,72,0,,,0
+T00726,ACC-047,training,P2,Training needed for new reps,2026-11-15 03:42:54,2026-11-15 07:46:41,0,4.1,24,0,,,0
+T00727,ACC-033,data_sync,P2,Outlet master not updated,2026-11-15 06:11:10,2026-11-16 08:23:19,0,26.2,24,1,,,0
+T00728,ACC-013,billing,P4,Add more licences,2026-11-15 15:30:27,2026-11-18 14:22:03,0,70.9,120,0,,,0
+T00729,ACC-031,login_access,P3,Password reset not received,2026-11-16 03:40:45,2026-11-17 01:00:34,0,21.3,72,0,,,0
+T00730,ACC-037,training,P2,How to use route planning,2026-11-16 03:50:56,2026-11-16 16:40:46,0,12.8,24,0,,,0
+T00731,ACC-033,report_error,P2,Sales report shows wrong totals,2026-11-16 06:37:35,2026-11-16 10:39:17,0,4.0,24,0,,,0
+T00732,ACC-021,data_sync,P1,Offline data lost,2026-11-16 08:53:59,2026-11-17 11:48:19,0,26.9,8,1,,,0
+T00733,ACC-031,report_error,P1,Sales report shows wrong totals,2026-11-16 10:40:06,2026-11-16 17:25:46,0,6.8,8,0,,,0
+T00734,ACC-028,configuration,P2,Need new price list configured,2026-11-16 11:12:33,2026-11-17 06:00:01,0,18.8,24,0,,,0
+T00735,ACC-015,login_access,P4,Rep cannot log in,2026-11-16 13:15:47,,1,106.7,120,0,3-7d,,0
+T00736,ACC-010,data_sync,P4,Orders not syncing from mobile,2026-11-16 14:56:00,2026-11-19 14:09:28,0,71.2,120,0,,,0
+T00737,ACC-037,data_sync,P1,Orders not syncing from mobile,2026-11-16 18:31:29,2026-11-16 21:17:29,0,2.8,8,0,,,0
+T00738,ACC-039,configuration,P4,Territory mapping wrong,2026-11-16 18:39:28,,1,101.3,120,0,3-7d,,0
+T00739,ACC-027,data_sync,P1,Offline data lost,2026-11-17 00:05:15,2026-11-17 03:36:02,0,3.5,8,0,,,0
+T00740,ACC-028,report_error,P3,Sales report shows wrong totals,2026-11-17 06:38:13,2026-11-19 01:07:59,0,42.5,72,0,,,0
+T00741,ACC-009,report_error,P4,Dashboard not loading,2026-11-17 21:31:59,2026-11-19 09:39:00,0,36.1,120,0,,,0
+T00742,ACC-017,report_error,P3,Report export fails,2026-11-18 01:15:59,2026-11-20 05:30:10,0,52.2,72,0,,,0
+T00743,ACC-041,configuration,P4,Territory mapping wrong,2026-11-18 05:38:34,2026-11-19 16:16:35,0,34.6,120,0,,,0
+T00744,ACC-043,login_access,P1,Rep cannot log in,2026-11-18 05:43:37,2026-11-18 09:51:31,0,4.1,8,0,,,0
+T00745,ACC-014,login_access,P4,Password reset not received,2026-11-18 07:10:46,,1,64.8,120,0,1-3d,,0
+T00746,ACC-017,billing,P3,Add more licences,2026-11-18 07:50:09,2026-11-20 06:32:59,0,46.7,72,0,,,0
+T00747,ACC-004,training,P3,Supervisor app walkthrough,2026-11-18 14:29:12,,1,57.5,72,0,1-3d,,0
+T00748,ACC-009,billing,P2,Invoice seat count query,2026-11-18 15:39:04,2026-11-19 00:41:03,0,9.0,24,0,,,0
+T00749,ACC-015,billing,P4,Renewal quote request,2026-11-18 17:12:48,2026-11-19 22:01:18,0,28.8,120,0,,,0
+T00750,ACC-021,training,P4,How to use route planning,2026-11-18 17:42:46,,1,54.3,120,0,1-3d,,0
+T00751,ACC-017,training,P3,Training needed for new reps,2026-11-18 18:24:52,2026-11-20 08:01:32,0,37.6,72,0,,,0
+T00752,ACC-022,data_sync,P4,Offline data lost,2026-11-18 18:42:55,,1,53.3,120,0,1-3d,,0
+T00753,ACC-010,data_sync,P2,Offline data lost,2026-11-18 20:47:05,2026-11-19 12:12:10,0,15.4,24,0,,,0
+T00754,ACC-033,data_sync,P4,Offline data lost,2026-11-19 01:23:36,,1,46.6,120,0,1-3d,Account health Red,1
+T00755,ACC-006,data_sync,P4,Offline data lost,2026-11-19 01:28:31,,1,46.5,120,0,1-3d,,0
+T00756,ACC-032,data_sync,P2,Outlet master not updated,2026-11-19 03:08:50,2026-11-20 00:19:09,0,21.2,24,0,,,0
+T00757,ACC-036,report_error,P3,Sales report shows wrong totals,2026-11-19 05:14:01,2026-11-19 23:59:55,0,18.8,72,0,,,0
+T00758,ACC-028,report_error,P1,Dashboard not loading,2026-11-19 06:37:10,2026-11-20 05:02:27,0,22.4,8,1,,,0
+T00759,ACC-037,report_error,P2,Dashboard not loading,2026-11-19 09:20:07,2026-11-20 05:39:44,0,20.3,24,0,,,0
+T00760,ACC-031,training,P2,Training needed for new reps,2026-11-19 15:35:49,,1,32.4,24,1,1-3d,P2 SLA breached,1
+T00761,ACC-021,login_access,P3,New user not activated,2026-11-19 16:42:11,,1,31.3,72,0,1-3d,,0
+T00762,ACC-025,login_access,P4,Password reset not received,2026-11-19 18:37:57,,1,29.4,120,0,1-3d,,0
+T00763,ACC-014,training,P2,How to use route planning,2026-11-19 21:11:54,,1,26.8,24,1,1-3d,P2 SLA breached,1
+T00764,ACC-010,login_access,P3,Rep cannot log in,2026-11-20 00:43:17,,1,23.3,72,0,0-1d,,0
+T00765,ACC-009,data_sync,P4,Offline data lost,2026-11-20 01:40:44,,1,22.3,120,0,0-1d,,0
+T00766,ACC-029,data_sync,P1,Offline data lost,2026-11-20 07:02:12,2026-11-20 09:20:32,0,2.3,8,0,,,0
+T00767,ACC-039,data_sync,P4,Orders not syncing from mobile,2026-11-20 09:18:19,,1,14.7,120,0,0-1d,,0
+T00768,ACC-041,data_sync,P4,Outlet master not updated,2026-11-20 09:21:29,,1,14.6,120,0,0-1d,,0
+T00769,ACC-002,billing,P3,Renewal quote request,2026-11-20 15:33:27,,1,8.4,72,0,0-1d,,0
+T00770,ACC-025,configuration,P3,Scheme setup help,2026-11-20 22:37:17,,1,1.4,72,0,0-1d,,0
+T00771,ACC-010,data_sync,P3,Outlet master not updated,2026-11-20 23:01:11,,1,1.0,72,0,0-1d,,0
