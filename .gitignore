@@ -15,3 +15,6 @@ data/*.db-journal
 
 # Scratch output from screenshot/video capture
 scripts/_video/
+
+# local tool config
+.claude/
